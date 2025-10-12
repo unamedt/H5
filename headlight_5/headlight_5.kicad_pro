@@ -490,10 +490,13 @@
         "wire_width": 6
       },
       {
+        "bus_width": 12,
+        "line_style": 0,
         "name": "power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
-        "schematic_color": "rgba(0, 0, 0, 0.000)"
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "wire_width": 9
       }
     ],
     "meta": {
@@ -503,8 +506,8 @@
     "netclass_assignments": null,
     "netclass_patterns": [
       {
-        "netclass": "Default",
-        "pattern": ""
+        "netclass": "power",
+        "pattern": "GNDPWR"
       }
     ]
   },
