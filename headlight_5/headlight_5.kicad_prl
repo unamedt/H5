@@ -34,6 +34,7 @@
       "footprint_text",
       "footprint_anchors",
       "ratsnest",
+      "grid",
       "footprints_front",
       "footprints_back",
       "footprint_values",
@@ -47,7 +48,7 @@
       "drc_warnings",
       "shapes"
     ],
-    "visible_layers": "ffffffff_ffffffff_fffffff5_f7555555",
+    "visible_layers": "ffffffff_ffffffff_fffffff5_f75d5555",
     "zone_display_mode": 0
   },
   "git": {
