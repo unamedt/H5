@@ -1,4 +1,4 @@
-25782143541107778
+25783903895600988
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -67892,6 +67892,13 @@ Yellow 5381 Series LED
 0
 2
 2
+Library
+PinHeader_1x17_P1.00mm_Vertical_round
+Through hole straight pin header, 1x18, 1.00mm pitch, single row
+Through hole pin header THT 1x18 1.00mm single row
+0
+17
+17
 Library
 PinHeader_1x18_P1.00mm_Vertical_round
 Through hole straight pin header, 1x18, 1.00mm pitch, single row
