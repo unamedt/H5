@@ -1,4 +1,4 @@
-ARM GAS  /tmp/cclqZ0bq.s 			page 1
+ARM GAS  /tmp/ccOaOn4X.s 			page 1
 
 
    1              		.cpu cortex-m0plus
@@ -58,7 +58,7 @@ ARM GAS  /tmp/cclqZ0bq.s 			page 1
   29:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
   30:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** /** @defgroup PCDEx PCDEx
   31:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @brief PCD Extended HAL module driver
-ARM GAS  /tmp/cclqZ0bq.s 			page 2
+ARM GAS  /tmp/ccOaOn4X.s 			page 2
 
 
   32:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @{
@@ -118,7 +118,7 @@ ARM GAS  /tmp/cclqZ0bq.s 			page 1
   31              		@ frame_needed = 0, uses_anonymous_args = 0
   32              		.loc 1 82 1 is_stmt 0 view .LVU1
   33 0000 10B5     		push	{r4, lr}
-ARM GAS  /tmp/cclqZ0bq.s 			page 3
+ARM GAS  /tmp/ccOaOn4X.s 			page 3
 
 
   34              	.LCFI0:
@@ -178,7 +178,7 @@ ARM GAS  /tmp/cclqZ0bq.s 			page 1
  102:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   }
  103:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #if (USE_USB_DOUBLE_BUFFER == 1U)
  104:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   else /* USB_DBL_BUF */
-ARM GAS  /tmp/cclqZ0bq.s 			page 4
+ARM GAS  /tmp/ccOaOn4X.s 			page 4
 
 
  105:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   {
@@ -238,7 +238,7 @@ ARM GAS  /tmp/cclqZ0bq.s 			page 1
  110:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   }
  102              		.loc 1 110 20 is_stmt 0 view .LVU28
  103 0034 1B0C     		lsrs	r3, r3, #16
-ARM GAS  /tmp/cclqZ0bq.s 			page 5
+ARM GAS  /tmp/ccOaOn4X.s 			page 5
 
 
  104              	.LVL9:
@@ -298,7 +298,7 @@ ARM GAS  /tmp/cclqZ0bq.s 			page 1
  146 0014 D152     		strh	r1, [r2, r3]
  129:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
  130:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   /* Enable DCD : Data Contact Detect */
-ARM GAS  /tmp/cclqZ0bq.s 			page 6
+ARM GAS  /tmp/ccOaOn4X.s 			page 6
 
 
  131:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USBx->BCDR &= ~(USB_BCDR_PDEN);
@@ -358,7 +358,7 @@ ARM GAS  /tmp/cclqZ0bq.s 			page 1
  189              		@ args = 0, pretend = 0, frame = 0
  190              		@ frame_needed = 0, uses_anonymous_args = 0
  191              		@ link register save eliminated.
-ARM GAS  /tmp/cclqZ0bq.s 			page 7
+ARM GAS  /tmp/ccOaOn4X.s 			page 7
 
 
  145:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USB_TypeDef *USBx = hpcd->Instance;
@@ -418,7 +418,7 @@ ARM GAS  /tmp/cclqZ0bq.s 			page 1
  163:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
  164:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   /* Wait for Min DCD Timeout */
  165:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   HAL_Delay(300U);
-ARM GAS  /tmp/cclqZ0bq.s 			page 8
+ARM GAS  /tmp/ccOaOn4X.s 			page 8
 
 
  166:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
@@ -478,7 +478,7 @@ ARM GAS  /tmp/cclqZ0bq.s 			page 1
  220:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #endif /* USE_HAL_PCD_REGISTER_CALLBACKS */
  221:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   }
  222:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
-ARM GAS  /tmp/cclqZ0bq.s 			page 9
+ARM GAS  /tmp/ccOaOn4X.s 			page 9
 
 
  223:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   /* Battery Charging capability discovery finished Start Enumeration */
@@ -538,7 +538,7 @@ ARM GAS  /tmp/cclqZ0bq.s 			page 1
  257:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USBx->LPMCSR |= USB_LPMCSR_LMPEN;
  250              		.loc 1 257 3 is_stmt 1 view .LVU68
  251              		.loc 1 257 7 is_stmt 0 view .LVU69
-ARM GAS  /tmp/cclqZ0bq.s 			page 10
+ARM GAS  /tmp/ccOaOn4X.s 			page 10
 
 
  252 0010 5432     		adds	r2, r2, #84
@@ -598,7 +598,7 @@ ARM GAS  /tmp/cclqZ0bq.s 			page 1
  295              	.LVL20:
  271:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
  272:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   hpcd->lpm_active = 0U;
-ARM GAS  /tmp/cclqZ0bq.s 			page 11
+ARM GAS  /tmp/ccOaOn4X.s 			page 11
 
 
  296              		.loc 1 272 3 is_stmt 1 view .LVU80
@@ -658,7 +658,7 @@ ARM GAS  /tmp/cclqZ0bq.s 			page 1
  288:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** {
  337              		.loc 1 288 1 is_stmt 1 view -0
  338              		.cfi_startproc
-ARM GAS  /tmp/cclqZ0bq.s 			page 12
+ARM GAS  /tmp/ccOaOn4X.s 			page 12
 
 
  339              		@ args = 0, pretend = 0, frame = 0
@@ -718,7 +718,7 @@ ARM GAS  /tmp/cclqZ0bq.s 			page 1
  370              		.cfi_endproc
  371              	.LFE54:
  373              		.section	.text.HAL_PCDEx_BCD_VBUSDetect,"ax",%progbits
-ARM GAS  /tmp/cclqZ0bq.s 			page 13
+ARM GAS  /tmp/ccOaOn4X.s 			page 13
 
 
  374              		.align	1
@@ -778,7 +778,7 @@ ARM GAS  /tmp/cclqZ0bq.s 			page 1
  418 0014 5823     		movs	r3, #88
  419 0016 E35A     		ldrh	r3, [r4, r3]
  168:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   {
-ARM GAS  /tmp/cclqZ0bq.s 			page 14
+ARM GAS  /tmp/ccOaOn4X.s 			page 14
 
 
  420              		.loc 1 168 6 view .LVU110
@@ -838,7 +838,7 @@ ARM GAS  /tmp/cclqZ0bq.s 			page 1
  460 0048 A353     		strh	r3, [r4, r6]
  189:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     USBx->BCDR |= (USB_BCDR_SDEN);
  461              		.loc 1 189 5 is_stmt 1 view .LVU125
-ARM GAS  /tmp/cclqZ0bq.s 			page 15
+ARM GAS  /tmp/ccOaOn4X.s 			page 15
 
 
  462 004a 3220     		movs	r0, #50
@@ -898,7 +898,7 @@ ARM GAS  /tmp/cclqZ0bq.s 			page 1
  505 0084 FD21     		movs	r1, #253
  506 0086 2800     		movs	r0, r5
  507 0088 FFF7FEFF 		bl	HAL_PCDEx_BCD_Callback
-ARM GAS  /tmp/cclqZ0bq.s 			page 16
+ARM GAS  /tmp/ccOaOn4X.s 			page 16
 
 
  508              	.LVL37:
@@ -958,34 +958,34 @@ ARM GAS  /tmp/cclqZ0bq.s 			page 1
  552              	.Letext0:
  553              		.file 2 "/usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h"
  554              		.file 3 "Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l052xx.h"
-ARM GAS  /tmp/cclqZ0bq.s 			page 17
+ARM GAS  /tmp/ccOaOn4X.s 			page 17
 
 
  555              		.file 4 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_def.h"
  556              		.file 5 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_ll_usb.h"
  557              		.file 6 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_pcd.h"
  558              		.file 7 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal.h"
-ARM GAS  /tmp/cclqZ0bq.s 			page 18
+ARM GAS  /tmp/ccOaOn4X.s 			page 18
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32l0xx_hal_pcd_ex.c
-     /tmp/cclqZ0bq.s:19     .text.HAL_PCDEx_PMAConfig:00000000 $t
-     /tmp/cclqZ0bq.s:25     .text.HAL_PCDEx_PMAConfig:00000000 HAL_PCDEx_PMAConfig
-     /tmp/cclqZ0bq.s:112    .text.HAL_PCDEx_ActivateBCD:00000000 $t
-     /tmp/cclqZ0bq.s:118    .text.HAL_PCDEx_ActivateBCD:00000000 HAL_PCDEx_ActivateBCD
-     /tmp/cclqZ0bq.s:178    .text.HAL_PCDEx_DeActivateBCD:00000000 $t
-     /tmp/cclqZ0bq.s:184    .text.HAL_PCDEx_DeActivateBCD:00000000 HAL_PCDEx_DeActivateBCD
-     /tmp/cclqZ0bq.s:221    .text.HAL_PCDEx_ActivateLPM:00000000 $t
-     /tmp/cclqZ0bq.s:227    .text.HAL_PCDEx_ActivateLPM:00000000 HAL_PCDEx_ActivateLPM
-     /tmp/cclqZ0bq.s:278    .text.HAL_PCDEx_DeActivateLPM:00000000 $t
-     /tmp/cclqZ0bq.s:284    .text.HAL_PCDEx_DeActivateLPM:00000000 HAL_PCDEx_DeActivateLPM
-     /tmp/cclqZ0bq.s:328    .text.HAL_PCDEx_LPM_Callback:00000000 $t
-     /tmp/cclqZ0bq.s:334    .text.HAL_PCDEx_LPM_Callback:00000000 HAL_PCDEx_LPM_Callback
-     /tmp/cclqZ0bq.s:351    .text.HAL_PCDEx_BCD_Callback:00000000 $t
-     /tmp/cclqZ0bq.s:357    .text.HAL_PCDEx_BCD_Callback:00000000 HAL_PCDEx_BCD_Callback
-     /tmp/cclqZ0bq.s:374    .text.HAL_PCDEx_BCD_VBUSDetect:00000000 $t
-     /tmp/cclqZ0bq.s:380    .text.HAL_PCDEx_BCD_VBUSDetect:00000000 HAL_PCDEx_BCD_VBUSDetect
+     /tmp/ccOaOn4X.s:19     .text.HAL_PCDEx_PMAConfig:00000000 $t
+     /tmp/ccOaOn4X.s:25     .text.HAL_PCDEx_PMAConfig:00000000 HAL_PCDEx_PMAConfig
+     /tmp/ccOaOn4X.s:112    .text.HAL_PCDEx_ActivateBCD:00000000 $t
+     /tmp/ccOaOn4X.s:118    .text.HAL_PCDEx_ActivateBCD:00000000 HAL_PCDEx_ActivateBCD
+     /tmp/ccOaOn4X.s:178    .text.HAL_PCDEx_DeActivateBCD:00000000 $t
+     /tmp/ccOaOn4X.s:184    .text.HAL_PCDEx_DeActivateBCD:00000000 HAL_PCDEx_DeActivateBCD
+     /tmp/ccOaOn4X.s:221    .text.HAL_PCDEx_ActivateLPM:00000000 $t
+     /tmp/ccOaOn4X.s:227    .text.HAL_PCDEx_ActivateLPM:00000000 HAL_PCDEx_ActivateLPM
+     /tmp/ccOaOn4X.s:278    .text.HAL_PCDEx_DeActivateLPM:00000000 $t
+     /tmp/ccOaOn4X.s:284    .text.HAL_PCDEx_DeActivateLPM:00000000 HAL_PCDEx_DeActivateLPM
+     /tmp/ccOaOn4X.s:328    .text.HAL_PCDEx_LPM_Callback:00000000 $t
+     /tmp/ccOaOn4X.s:334    .text.HAL_PCDEx_LPM_Callback:00000000 HAL_PCDEx_LPM_Callback
+     /tmp/ccOaOn4X.s:351    .text.HAL_PCDEx_BCD_Callback:00000000 $t
+     /tmp/ccOaOn4X.s:357    .text.HAL_PCDEx_BCD_Callback:00000000 HAL_PCDEx_BCD_Callback
+     /tmp/ccOaOn4X.s:374    .text.HAL_PCDEx_BCD_VBUSDetect:00000000 $t
+     /tmp/ccOaOn4X.s:380    .text.HAL_PCDEx_BCD_VBUSDetect:00000000 HAL_PCDEx_BCD_VBUSDetect
 
 UNDEFINED SYMBOLS
 HAL_GetTick

@@ -1,4 +1,4 @@
-ARM GAS  /tmp/cc4td0gk.s 			page 1
+ARM GAS  /tmp/ccFP6lnQ.s 			page 1
 
 
    1              		.cpu cortex-m0plus
@@ -58,7 +58,7 @@ ARM GAS  /tmp/cc4td0gk.s 			page 1
   30:Core/Src/stm32l0xx_it.c **** /* USER CODE END TD */
   31:Core/Src/stm32l0xx_it.c **** 
   32:Core/Src/stm32l0xx_it.c **** /* Private define ------------------------------------------------------------*/
-ARM GAS  /tmp/cc4td0gk.s 			page 2
+ARM GAS  /tmp/ccFP6lnQ.s 			page 2
 
 
   33:Core/Src/stm32l0xx_it.c **** /* USER CODE BEGIN PD */
@@ -87,40 +87,41 @@ ARM GAS  /tmp/cc4td0gk.s 			page 1
   56:Core/Src/stm32l0xx_it.c **** 
   57:Core/Src/stm32l0xx_it.c **** /* External variables --------------------------------------------------------*/
   58:Core/Src/stm32l0xx_it.c **** extern PCD_HandleTypeDef hpcd_USB_FS;
-  59:Core/Src/stm32l0xx_it.c **** /* USER CODE BEGIN EV */
-  60:Core/Src/stm32l0xx_it.c **** 
-  61:Core/Src/stm32l0xx_it.c **** /* USER CODE END EV */
-  62:Core/Src/stm32l0xx_it.c **** 
-  63:Core/Src/stm32l0xx_it.c **** /******************************************************************************/
-  64:Core/Src/stm32l0xx_it.c **** /*           Cortex-M0+ Processor Interruption and Exception Handlers          */
-  65:Core/Src/stm32l0xx_it.c **** /******************************************************************************/
-  66:Core/Src/stm32l0xx_it.c **** /**
-  67:Core/Src/stm32l0xx_it.c ****   * @brief This function handles Non maskable interrupt.
-  68:Core/Src/stm32l0xx_it.c ****   */
-  69:Core/Src/stm32l0xx_it.c **** void NMI_Handler(void)
-  70:Core/Src/stm32l0xx_it.c **** {
-  27              		.loc 1 70 1 view -0
+  59:Core/Src/stm32l0xx_it.c **** extern TIM_HandleTypeDef htim21;
+  60:Core/Src/stm32l0xx_it.c **** /* USER CODE BEGIN EV */
+  61:Core/Src/stm32l0xx_it.c **** 
+  62:Core/Src/stm32l0xx_it.c **** /* USER CODE END EV */
+  63:Core/Src/stm32l0xx_it.c **** 
+  64:Core/Src/stm32l0xx_it.c **** /******************************************************************************/
+  65:Core/Src/stm32l0xx_it.c **** /*           Cortex-M0+ Processor Interruption and Exception Handlers          */
+  66:Core/Src/stm32l0xx_it.c **** /******************************************************************************/
+  67:Core/Src/stm32l0xx_it.c **** /**
+  68:Core/Src/stm32l0xx_it.c ****   * @brief This function handles Non maskable interrupt.
+  69:Core/Src/stm32l0xx_it.c ****   */
+  70:Core/Src/stm32l0xx_it.c **** void NMI_Handler(void)
+  71:Core/Src/stm32l0xx_it.c **** {
+  27              		.loc 1 71 1 view -0
   28              		.cfi_startproc
   29              		@ Volatile: function does not return.
   30              		@ args = 0, pretend = 0, frame = 0
   31              		@ frame_needed = 0, uses_anonymous_args = 0
   32              		@ link register save eliminated.
   33              	.L2:
-  71:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN NonMaskableInt_IRQn 0 */
-  72:Core/Src/stm32l0xx_it.c **** 
-  73:Core/Src/stm32l0xx_it.c ****   /* USER CODE END NonMaskableInt_IRQn 0 */
-  74:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN NonMaskableInt_IRQn 1 */
-  75:Core/Src/stm32l0xx_it.c ****    while (1)
-  34              		.loc 1 75 4 view .LVU1
+  72:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN NonMaskableInt_IRQn 0 */
+  73:Core/Src/stm32l0xx_it.c **** 
+  74:Core/Src/stm32l0xx_it.c ****   /* USER CODE END NonMaskableInt_IRQn 0 */
+  75:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN NonMaskableInt_IRQn 1 */
+  76:Core/Src/stm32l0xx_it.c ****    while (1)
+  34              		.loc 1 76 4 view .LVU1
+  77:Core/Src/stm32l0xx_it.c ****   {
+  78:Core/Src/stm32l0xx_it.c ****   }
+  35              		.loc 1 78 3 view .LVU2
   76:Core/Src/stm32l0xx_it.c ****   {
-  77:Core/Src/stm32l0xx_it.c ****   }
-  35              		.loc 1 77 3 view .LVU2
-  75:Core/Src/stm32l0xx_it.c ****   {
-  36              		.loc 1 75 10 view .LVU3
+  36              		.loc 1 76 10 view .LVU3
+ARM GAS  /tmp/ccFP6lnQ.s 			page 3
+
+
   37 0000 FEE7     		b	.L2
-ARM GAS  /tmp/cc4td0gk.s 			page 3
-
-
   38              		.cfi_endproc
   39              	.LFE47:
   41              		.section	.text.HardFault_Handler,"ax",%progbits
@@ -131,33 +132,33 @@ ARM GAS  /tmp/cc4td0gk.s 			page 1
   46              		.thumb_func
   48              	HardFault_Handler:
   49              	.LFB48:
-  78:Core/Src/stm32l0xx_it.c ****   /* USER CODE END NonMaskableInt_IRQn 1 */
-  79:Core/Src/stm32l0xx_it.c **** }
-  80:Core/Src/stm32l0xx_it.c **** 
-  81:Core/Src/stm32l0xx_it.c **** /**
-  82:Core/Src/stm32l0xx_it.c ****   * @brief This function handles Hard fault interrupt.
-  83:Core/Src/stm32l0xx_it.c ****   */
-  84:Core/Src/stm32l0xx_it.c **** void HardFault_Handler(void)
-  85:Core/Src/stm32l0xx_it.c **** {
-  50              		.loc 1 85 1 view -0
+  79:Core/Src/stm32l0xx_it.c ****   /* USER CODE END NonMaskableInt_IRQn 1 */
+  80:Core/Src/stm32l0xx_it.c **** }
+  81:Core/Src/stm32l0xx_it.c **** 
+  82:Core/Src/stm32l0xx_it.c **** /**
+  83:Core/Src/stm32l0xx_it.c ****   * @brief This function handles Hard fault interrupt.
+  84:Core/Src/stm32l0xx_it.c ****   */
+  85:Core/Src/stm32l0xx_it.c **** void HardFault_Handler(void)
+  86:Core/Src/stm32l0xx_it.c **** {
+  50              		.loc 1 86 1 view -0
   51              		.cfi_startproc
   52              		@ Volatile: function does not return.
   53              		@ args = 0, pretend = 0, frame = 0
   54              		@ frame_needed = 0, uses_anonymous_args = 0
   55              		@ link register save eliminated.
   56              	.L4:
-  86:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN HardFault_IRQn 0 */
-  87:Core/Src/stm32l0xx_it.c **** 
-  88:Core/Src/stm32l0xx_it.c ****   /* USER CODE END HardFault_IRQn 0 */
-  89:Core/Src/stm32l0xx_it.c ****   while (1)
-  57              		.loc 1 89 3 view .LVU5
+  87:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN HardFault_IRQn 0 */
+  88:Core/Src/stm32l0xx_it.c **** 
+  89:Core/Src/stm32l0xx_it.c ****   /* USER CODE END HardFault_IRQn 0 */
+  90:Core/Src/stm32l0xx_it.c ****   while (1)
+  57              		.loc 1 90 3 view .LVU5
+  91:Core/Src/stm32l0xx_it.c ****   {
+  92:Core/Src/stm32l0xx_it.c ****     /* USER CODE BEGIN W1_HardFault_IRQn 0 */
+  93:Core/Src/stm32l0xx_it.c ****     /* USER CODE END W1_HardFault_IRQn 0 */
+  94:Core/Src/stm32l0xx_it.c ****   }
+  58              		.loc 1 94 3 view .LVU6
   90:Core/Src/stm32l0xx_it.c ****   {
-  91:Core/Src/stm32l0xx_it.c ****     /* USER CODE BEGIN W1_HardFault_IRQn 0 */
-  92:Core/Src/stm32l0xx_it.c ****     /* USER CODE END W1_HardFault_IRQn 0 */
-  93:Core/Src/stm32l0xx_it.c ****   }
-  58              		.loc 1 93 3 view .LVU6
-  89:Core/Src/stm32l0xx_it.c ****   {
-  59              		.loc 1 89 9 view .LVU7
+  59              		.loc 1 90 9 view .LVU7
   60 0000 FEE7     		b	.L4
   61              		.cfi_endproc
   62              	.LFE48:
@@ -169,29 +170,29 @@ ARM GAS  /tmp/cc4td0gk.s 			page 1
   69              		.thumb_func
   71              	SVC_Handler:
   72              	.LFB49:
-  94:Core/Src/stm32l0xx_it.c **** }
-  95:Core/Src/stm32l0xx_it.c **** 
-  96:Core/Src/stm32l0xx_it.c **** /**
-  97:Core/Src/stm32l0xx_it.c ****   * @brief This function handles System service call via SWI instruction.
-  98:Core/Src/stm32l0xx_it.c ****   */
-  99:Core/Src/stm32l0xx_it.c **** void SVC_Handler(void)
- 100:Core/Src/stm32l0xx_it.c **** {
-  73              		.loc 1 100 1 view -0
+  95:Core/Src/stm32l0xx_it.c **** }
+  96:Core/Src/stm32l0xx_it.c **** 
+  97:Core/Src/stm32l0xx_it.c **** /**
+  98:Core/Src/stm32l0xx_it.c ****   * @brief This function handles System service call via SWI instruction.
+  99:Core/Src/stm32l0xx_it.c ****   */
+ 100:Core/Src/stm32l0xx_it.c **** void SVC_Handler(void)
+ 101:Core/Src/stm32l0xx_it.c **** {
+  73              		.loc 1 101 1 view -0
+ARM GAS  /tmp/ccFP6lnQ.s 			page 4
+
+
   74              		.cfi_startproc
-ARM GAS  /tmp/cc4td0gk.s 			page 4
-
-
   75              		@ args = 0, pretend = 0, frame = 0
   76              		@ frame_needed = 0, uses_anonymous_args = 0
   77              		@ link register save eliminated.
- 101:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN SVC_IRQn 0 */
- 102:Core/Src/stm32l0xx_it.c **** 
- 103:Core/Src/stm32l0xx_it.c ****   /* USER CODE END SVC_IRQn 0 */
- 104:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN SVC_IRQn 1 */
- 105:Core/Src/stm32l0xx_it.c **** 
- 106:Core/Src/stm32l0xx_it.c ****   /* USER CODE END SVC_IRQn 1 */
- 107:Core/Src/stm32l0xx_it.c **** }
-  78              		.loc 1 107 1 view .LVU9
+ 102:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN SVC_IRQn 0 */
+ 103:Core/Src/stm32l0xx_it.c **** 
+ 104:Core/Src/stm32l0xx_it.c ****   /* USER CODE END SVC_IRQn 0 */
+ 105:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN SVC_IRQn 1 */
+ 106:Core/Src/stm32l0xx_it.c **** 
+ 107:Core/Src/stm32l0xx_it.c ****   /* USER CODE END SVC_IRQn 1 */
+ 108:Core/Src/stm32l0xx_it.c **** }
+  78              		.loc 1 108 1 view .LVU9
   79              		@ sp needed
   80 0000 7047     		bx	lr
   81              		.cfi_endproc
@@ -204,25 +205,25 @@ ARM GAS  /tmp/cc4td0gk.s 			page 1
   89              		.thumb_func
   91              	PendSV_Handler:
   92              	.LFB50:
- 108:Core/Src/stm32l0xx_it.c **** 
- 109:Core/Src/stm32l0xx_it.c **** /**
- 110:Core/Src/stm32l0xx_it.c ****   * @brief This function handles Pendable request for system service.
- 111:Core/Src/stm32l0xx_it.c ****   */
- 112:Core/Src/stm32l0xx_it.c **** void PendSV_Handler(void)
- 113:Core/Src/stm32l0xx_it.c **** {
-  93              		.loc 1 113 1 view -0
+ 109:Core/Src/stm32l0xx_it.c **** 
+ 110:Core/Src/stm32l0xx_it.c **** /**
+ 111:Core/Src/stm32l0xx_it.c ****   * @brief This function handles Pendable request for system service.
+ 112:Core/Src/stm32l0xx_it.c ****   */
+ 113:Core/Src/stm32l0xx_it.c **** void PendSV_Handler(void)
+ 114:Core/Src/stm32l0xx_it.c **** {
+  93              		.loc 1 114 1 view -0
   94              		.cfi_startproc
   95              		@ args = 0, pretend = 0, frame = 0
   96              		@ frame_needed = 0, uses_anonymous_args = 0
   97              		@ link register save eliminated.
- 114:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN PendSV_IRQn 0 */
- 115:Core/Src/stm32l0xx_it.c **** 
- 116:Core/Src/stm32l0xx_it.c ****   /* USER CODE END PendSV_IRQn 0 */
- 117:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN PendSV_IRQn 1 */
- 118:Core/Src/stm32l0xx_it.c **** 
- 119:Core/Src/stm32l0xx_it.c ****   /* USER CODE END PendSV_IRQn 1 */
- 120:Core/Src/stm32l0xx_it.c **** }
-  98              		.loc 1 120 1 view .LVU11
+ 115:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN PendSV_IRQn 0 */
+ 116:Core/Src/stm32l0xx_it.c **** 
+ 117:Core/Src/stm32l0xx_it.c ****   /* USER CODE END PendSV_IRQn 0 */
+ 118:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN PendSV_IRQn 1 */
+ 119:Core/Src/stm32l0xx_it.c **** 
+ 120:Core/Src/stm32l0xx_it.c ****   /* USER CODE END PendSV_IRQn 1 */
+ 121:Core/Src/stm32l0xx_it.c **** }
+  98              		.loc 1 121 1 view .LVU11
   99              		@ sp needed
  100 0000 7047     		bx	lr
  101              		.cfi_endproc
@@ -235,16 +236,16 @@ ARM GAS  /tmp/cc4td0gk.s 			page 1
  109              		.thumb_func
  111              	SysTick_Handler:
  112              	.LFB51:
- 121:Core/Src/stm32l0xx_it.c **** 
- 122:Core/Src/stm32l0xx_it.c **** /**
- 123:Core/Src/stm32l0xx_it.c ****   * @brief This function handles System tick timer.
-ARM GAS  /tmp/cc4td0gk.s 			page 5
+ 122:Core/Src/stm32l0xx_it.c **** 
+ 123:Core/Src/stm32l0xx_it.c **** /**
+ARM GAS  /tmp/ccFP6lnQ.s 			page 5
 
 
- 124:Core/Src/stm32l0xx_it.c ****   */
- 125:Core/Src/stm32l0xx_it.c **** void SysTick_Handler(void)
- 126:Core/Src/stm32l0xx_it.c **** {
- 113              		.loc 1 126 1 view -0
+ 124:Core/Src/stm32l0xx_it.c ****   * @brief This function handles System tick timer.
+ 125:Core/Src/stm32l0xx_it.c ****   */
+ 126:Core/Src/stm32l0xx_it.c **** void SysTick_Handler(void)
+ 127:Core/Src/stm32l0xx_it.c **** {
+ 113              		.loc 1 127 1 view -0
  114              		.cfi_startproc
  115              		@ args = 0, pretend = 0, frame = 0
  116              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -253,18 +254,18 @@ ARM GAS  /tmp/cc4td0gk.s 			page 1
  119              		.cfi_def_cfa_offset 8
  120              		.cfi_offset 4, -8
  121              		.cfi_offset 14, -4
- 127:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN SysTick_IRQn 0 */
- 128:Core/Src/stm32l0xx_it.c **** 
- 129:Core/Src/stm32l0xx_it.c ****   /* USER CODE END SysTick_IRQn 0 */
- 130:Core/Src/stm32l0xx_it.c ****   HAL_IncTick();
- 122              		.loc 1 130 3 view .LVU13
+ 128:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN SysTick_IRQn 0 */
+ 129:Core/Src/stm32l0xx_it.c **** 
+ 130:Core/Src/stm32l0xx_it.c ****   /* USER CODE END SysTick_IRQn 0 */
+ 131:Core/Src/stm32l0xx_it.c ****   HAL_IncTick();
+ 122              		.loc 1 131 3 view .LVU13
  123 0002 FFF7FEFF 		bl	HAL_IncTick
  124              	.LVL0:
- 131:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN SysTick_IRQn 1 */
- 132:Core/Src/stm32l0xx_it.c **** 
- 133:Core/Src/stm32l0xx_it.c ****   /* USER CODE END SysTick_IRQn 1 */
- 134:Core/Src/stm32l0xx_it.c **** }
- 125              		.loc 1 134 1 is_stmt 0 view .LVU14
+ 132:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN SysTick_IRQn 1 */
+ 133:Core/Src/stm32l0xx_it.c **** 
+ 134:Core/Src/stm32l0xx_it.c ****   /* USER CODE END SysTick_IRQn 1 */
+ 135:Core/Src/stm32l0xx_it.c **** }
+ 125              		.loc 1 135 1 is_stmt 0 view .LVU14
  126              		@ sp needed
  127 0006 10BD     		pop	{r4, pc}
  128              		.cfi_endproc
@@ -277,74 +278,74 @@ ARM GAS  /tmp/cc4td0gk.s 			page 1
  136              		.thumb_func
  138              	EXTI4_15_IRQHandler:
  139              	.LFB52:
- 135:Core/Src/stm32l0xx_it.c **** 
- 136:Core/Src/stm32l0xx_it.c **** /******************************************************************************/
- 137:Core/Src/stm32l0xx_it.c **** /* STM32L0xx Peripheral Interrupt Handlers                                    */
- 138:Core/Src/stm32l0xx_it.c **** /* Add here the Interrupt Handlers for the used peripherals.                  */
- 139:Core/Src/stm32l0xx_it.c **** /* For the available peripheral interrupt handler names,                      */
- 140:Core/Src/stm32l0xx_it.c **** /* please refer to the startup file (startup_stm32l0xx.s).                    */
- 141:Core/Src/stm32l0xx_it.c **** /******************************************************************************/
- 142:Core/Src/stm32l0xx_it.c **** 
- 143:Core/Src/stm32l0xx_it.c **** /**
- 144:Core/Src/stm32l0xx_it.c ****   * @brief This function handles EXTI line 4 to 15 interrupts.
- 145:Core/Src/stm32l0xx_it.c ****   */
- 146:Core/Src/stm32l0xx_it.c **** void EXTI4_15_IRQHandler(void)
- 147:Core/Src/stm32l0xx_it.c **** {
- 140              		.loc 1 147 1 is_stmt 1 view -0
+ 136:Core/Src/stm32l0xx_it.c **** 
+ 137:Core/Src/stm32l0xx_it.c **** /******************************************************************************/
+ 138:Core/Src/stm32l0xx_it.c **** /* STM32L0xx Peripheral Interrupt Handlers                                    */
+ 139:Core/Src/stm32l0xx_it.c **** /* Add here the Interrupt Handlers for the used peripherals.                  */
+ 140:Core/Src/stm32l0xx_it.c **** /* For the available peripheral interrupt handler names,                      */
+ 141:Core/Src/stm32l0xx_it.c **** /* please refer to the startup file (startup_stm32l0xx.s).                    */
+ 142:Core/Src/stm32l0xx_it.c **** /******************************************************************************/
+ 143:Core/Src/stm32l0xx_it.c **** 
+ 144:Core/Src/stm32l0xx_it.c **** /**
+ 145:Core/Src/stm32l0xx_it.c ****   * @brief This function handles EXTI line 4 to 15 interrupts.
+ 146:Core/Src/stm32l0xx_it.c ****   */
+ 147:Core/Src/stm32l0xx_it.c **** void EXTI4_15_IRQHandler(void)
+ 148:Core/Src/stm32l0xx_it.c **** {
+ 140              		.loc 1 148 1 is_stmt 1 view -0
  141              		.cfi_startproc
  142              		@ args = 0, pretend = 0, frame = 0
  143              		@ frame_needed = 0, uses_anonymous_args = 0
  144 0000 10B5     		push	{r4, lr}
  145              	.LCFI1:
  146              		.cfi_def_cfa_offset 8
+ARM GAS  /tmp/ccFP6lnQ.s 			page 6
+
+
  147              		.cfi_offset 4, -8
-ARM GAS  /tmp/cc4td0gk.s 			page 6
-
-
  148              		.cfi_offset 14, -4
- 148:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN EXTI4_15_IRQn 0 */
- 149:Core/Src/stm32l0xx_it.c **** 
- 150:Core/Src/stm32l0xx_it.c ****   /* USER CODE END EXTI4_15_IRQn 0 */
- 151:Core/Src/stm32l0xx_it.c ****   HAL_GPIO_EXTI_IRQHandler(BUTT_1_Pin);
- 149              		.loc 1 151 3 view .LVU16
+ 149:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN EXTI4_15_IRQn 0 */
+ 150:Core/Src/stm32l0xx_it.c **** 
+ 151:Core/Src/stm32l0xx_it.c ****   /* USER CODE END EXTI4_15_IRQn 0 */
+ 152:Core/Src/stm32l0xx_it.c ****   HAL_GPIO_EXTI_IRQHandler(BUTT_1_Pin);
+ 149              		.loc 1 152 3 view .LVU16
  150 0002 1020     		movs	r0, #16
  151 0004 FFF7FEFF 		bl	HAL_GPIO_EXTI_IRQHandler
  152              	.LVL1:
- 152:Core/Src/stm32l0xx_it.c ****   HAL_GPIO_EXTI_IRQHandler(BUTT_2_Pin);
- 153              		.loc 1 152 3 view .LVU17
+ 153:Core/Src/stm32l0xx_it.c ****   HAL_GPIO_EXTI_IRQHandler(BUTT_2_Pin);
+ 153              		.loc 1 153 3 view .LVU17
  154 0008 2020     		movs	r0, #32
  155 000a FFF7FEFF 		bl	HAL_GPIO_EXTI_IRQHandler
  156              	.LVL2:
- 153:Core/Src/stm32l0xx_it.c ****   HAL_GPIO_EXTI_IRQHandler(VBUS_DETECT_Pin);
- 157              		.loc 1 153 3 view .LVU18
+ 154:Core/Src/stm32l0xx_it.c ****   HAL_GPIO_EXTI_IRQHandler(VBUS_DETECT_Pin);
+ 157              		.loc 1 154 3 view .LVU18
  158 000e 8020     		movs	r0, #128
  159 0010 0002     		lsls	r0, r0, #8
  160 0012 FFF7FEFF 		bl	HAL_GPIO_EXTI_IRQHandler
  161              	.LVL3:
- 154:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN EXTI4_15_IRQn 1 */
- 155:Core/Src/stm32l0xx_it.c **** 
- 156:Core/Src/stm32l0xx_it.c ****   /* USER CODE END EXTI4_15_IRQn 1 */
- 157:Core/Src/stm32l0xx_it.c **** }
- 162              		.loc 1 157 1 is_stmt 0 view .LVU19
+ 155:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN EXTI4_15_IRQn 1 */
+ 156:Core/Src/stm32l0xx_it.c **** 
+ 157:Core/Src/stm32l0xx_it.c ****   /* USER CODE END EXTI4_15_IRQn 1 */
+ 158:Core/Src/stm32l0xx_it.c **** }
+ 162              		.loc 1 158 1 is_stmt 0 view .LVU19
  163              		@ sp needed
  164 0016 10BD     		pop	{r4, pc}
  165              		.cfi_endproc
  166              	.LFE52:
- 168              		.section	.text.USB_IRQHandler,"ax",%progbits
+ 168              		.section	.text.TIM21_IRQHandler,"ax",%progbits
  169              		.align	1
- 170              		.global	USB_IRQHandler
+ 170              		.global	TIM21_IRQHandler
  171              		.syntax unified
  172              		.code	16
  173              		.thumb_func
- 175              	USB_IRQHandler:
+ 175              	TIM21_IRQHandler:
  176              	.LFB53:
- 158:Core/Src/stm32l0xx_it.c **** 
- 159:Core/Src/stm32l0xx_it.c **** /**
- 160:Core/Src/stm32l0xx_it.c ****   * @brief This function handles USB event interrupt / USB wake-up interrupt through EXTI line 18.
- 161:Core/Src/stm32l0xx_it.c ****   */
- 162:Core/Src/stm32l0xx_it.c **** void USB_IRQHandler(void)
- 163:Core/Src/stm32l0xx_it.c **** {
- 177              		.loc 1 163 1 is_stmt 1 view -0
+ 159:Core/Src/stm32l0xx_it.c **** 
+ 160:Core/Src/stm32l0xx_it.c **** /**
+ 161:Core/Src/stm32l0xx_it.c ****   * @brief This function handles TIM21 global interrupt.
+ 162:Core/Src/stm32l0xx_it.c ****   */
+ 163:Core/Src/stm32l0xx_it.c **** void TIM21_IRQHandler(void)
+ 164:Core/Src/stm32l0xx_it.c **** {
+ 177              		.loc 1 164 1 is_stmt 1 view -0
  178              		.cfi_startproc
  179              		@ args = 0, pretend = 0, frame = 0
  180              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -353,62 +354,116 @@ ARM GAS  /tmp/cc4td0gk.s 			page 1
  183              		.cfi_def_cfa_offset 8
  184              		.cfi_offset 4, -8
  185              		.cfi_offset 14, -4
- 164:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN USB_IRQn 0 */
- 165:Core/Src/stm32l0xx_it.c **** 
- 166:Core/Src/stm32l0xx_it.c ****   /* USER CODE END USB_IRQn 0 */
- 167:Core/Src/stm32l0xx_it.c ****   HAL_PCD_IRQHandler(&hpcd_USB_FS);
- 186              		.loc 1 167 3 view .LVU21
-ARM GAS  /tmp/cc4td0gk.s 			page 7
+ 165:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN TIM21_IRQn 0 */
+ 166:Core/Src/stm32l0xx_it.c **** 
+ 167:Core/Src/stm32l0xx_it.c ****   /* USER CODE END TIM21_IRQn 0 */
+ 168:Core/Src/stm32l0xx_it.c ****   HAL_TIM_IRQHandler(&htim21);
+ARM GAS  /tmp/ccFP6lnQ.s 			page 7
 
 
+ 186              		.loc 1 168 3 view .LVU21
  187 0002 0248     		ldr	r0, .L10
- 188 0004 FFF7FEFF 		bl	HAL_PCD_IRQHandler
+ 188 0004 FFF7FEFF 		bl	HAL_TIM_IRQHandler
  189              	.LVL4:
- 168:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN USB_IRQn 1 */
- 169:Core/Src/stm32l0xx_it.c **** 
- 170:Core/Src/stm32l0xx_it.c ****   /* USER CODE END USB_IRQn 1 */
- 171:Core/Src/stm32l0xx_it.c **** }
- 190              		.loc 1 171 1 is_stmt 0 view .LVU22
+ 169:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN TIM21_IRQn 1 */
+ 170:Core/Src/stm32l0xx_it.c **** 
+ 171:Core/Src/stm32l0xx_it.c ****   /* USER CODE END TIM21_IRQn 1 */
+ 172:Core/Src/stm32l0xx_it.c **** }
+ 190              		.loc 1 172 1 is_stmt 0 view .LVU22
  191              		@ sp needed
  192 0008 10BD     		pop	{r4, pc}
  193              	.L11:
  194 000a C046     		.align	2
  195              	.L10:
- 196 000c 00000000 		.word	hpcd_USB_FS
+ 196 000c 00000000 		.word	htim21
  197              		.cfi_endproc
  198              	.LFE53:
- 200              		.text
- 201              	.Letext0:
- 202              		.file 2 "/usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h"
- 203              		.file 3 "Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l052xx.h"
- 204              		.file 4 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_def.h"
- 205              		.file 5 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_ll_usb.h"
- 206              		.file 6 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_pcd.h"
- 207              		.file 7 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_gpio.h"
- 208              		.file 8 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal.h"
-ARM GAS  /tmp/cc4td0gk.s 			page 8
+ 200              		.section	.text.USB_IRQHandler,"ax",%progbits
+ 201              		.align	1
+ 202              		.global	USB_IRQHandler
+ 203              		.syntax unified
+ 204              		.code	16
+ 205              		.thumb_func
+ 207              	USB_IRQHandler:
+ 208              	.LFB54:
+ 173:Core/Src/stm32l0xx_it.c **** 
+ 174:Core/Src/stm32l0xx_it.c **** /**
+ 175:Core/Src/stm32l0xx_it.c ****   * @brief This function handles USB event interrupt / USB wake-up interrupt through EXTI line 18.
+ 176:Core/Src/stm32l0xx_it.c ****   */
+ 177:Core/Src/stm32l0xx_it.c **** void USB_IRQHandler(void)
+ 178:Core/Src/stm32l0xx_it.c **** {
+ 209              		.loc 1 178 1 is_stmt 1 view -0
+ 210              		.cfi_startproc
+ 211              		@ args = 0, pretend = 0, frame = 0
+ 212              		@ frame_needed = 0, uses_anonymous_args = 0
+ 213 0000 10B5     		push	{r4, lr}
+ 214              	.LCFI3:
+ 215              		.cfi_def_cfa_offset 8
+ 216              		.cfi_offset 4, -8
+ 217              		.cfi_offset 14, -4
+ 179:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN USB_IRQn 0 */
+ 180:Core/Src/stm32l0xx_it.c **** 
+ 181:Core/Src/stm32l0xx_it.c ****   /* USER CODE END USB_IRQn 0 */
+ 182:Core/Src/stm32l0xx_it.c ****   HAL_PCD_IRQHandler(&hpcd_USB_FS);
+ 218              		.loc 1 182 3 view .LVU24
+ 219 0002 0248     		ldr	r0, .L13
+ 220 0004 FFF7FEFF 		bl	HAL_PCD_IRQHandler
+ 221              	.LVL5:
+ 183:Core/Src/stm32l0xx_it.c ****   /* USER CODE BEGIN USB_IRQn 1 */
+ 184:Core/Src/stm32l0xx_it.c **** 
+ 185:Core/Src/stm32l0xx_it.c ****   /* USER CODE END USB_IRQn 1 */
+ 186:Core/Src/stm32l0xx_it.c **** }
+ 222              		.loc 1 186 1 is_stmt 0 view .LVU25
+ 223              		@ sp needed
+ 224 0008 10BD     		pop	{r4, pc}
+ 225              	.L14:
+ 226 000a C046     		.align	2
+ARM GAS  /tmp/ccFP6lnQ.s 			page 8
+
+
+ 227              	.L13:
+ 228 000c 00000000 		.word	hpcd_USB_FS
+ 229              		.cfi_endproc
+ 230              	.LFE54:
+ 232              		.text
+ 233              	.Letext0:
+ 234              		.file 2 "/usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h"
+ 235              		.file 3 "Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l052xx.h"
+ 236              		.file 4 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_def.h"
+ 237              		.file 5 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_dma.h"
+ 238              		.file 6 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_tim.h"
+ 239              		.file 7 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_ll_usb.h"
+ 240              		.file 8 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_pcd.h"
+ 241              		.file 9 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_gpio.h"
+ 242              		.file 10 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal.h"
+ARM GAS  /tmp/ccFP6lnQ.s 			page 9
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32l0xx_it.c
-     /tmp/cc4td0gk.s:19     .text.NMI_Handler:00000000 $t
-     /tmp/cc4td0gk.s:25     .text.NMI_Handler:00000000 NMI_Handler
-     /tmp/cc4td0gk.s:42     .text.HardFault_Handler:00000000 $t
-     /tmp/cc4td0gk.s:48     .text.HardFault_Handler:00000000 HardFault_Handler
-     /tmp/cc4td0gk.s:65     .text.SVC_Handler:00000000 $t
-     /tmp/cc4td0gk.s:71     .text.SVC_Handler:00000000 SVC_Handler
-     /tmp/cc4td0gk.s:85     .text.PendSV_Handler:00000000 $t
-     /tmp/cc4td0gk.s:91     .text.PendSV_Handler:00000000 PendSV_Handler
-     /tmp/cc4td0gk.s:105    .text.SysTick_Handler:00000000 $t
-     /tmp/cc4td0gk.s:111    .text.SysTick_Handler:00000000 SysTick_Handler
-     /tmp/cc4td0gk.s:132    .text.EXTI4_15_IRQHandler:00000000 $t
-     /tmp/cc4td0gk.s:138    .text.EXTI4_15_IRQHandler:00000000 EXTI4_15_IRQHandler
-     /tmp/cc4td0gk.s:169    .text.USB_IRQHandler:00000000 $t
-     /tmp/cc4td0gk.s:175    .text.USB_IRQHandler:00000000 USB_IRQHandler
-     /tmp/cc4td0gk.s:196    .text.USB_IRQHandler:0000000c $d
+     /tmp/ccFP6lnQ.s:19     .text.NMI_Handler:00000000 $t
+     /tmp/ccFP6lnQ.s:25     .text.NMI_Handler:00000000 NMI_Handler
+     /tmp/ccFP6lnQ.s:42     .text.HardFault_Handler:00000000 $t
+     /tmp/ccFP6lnQ.s:48     .text.HardFault_Handler:00000000 HardFault_Handler
+     /tmp/ccFP6lnQ.s:65     .text.SVC_Handler:00000000 $t
+     /tmp/ccFP6lnQ.s:71     .text.SVC_Handler:00000000 SVC_Handler
+     /tmp/ccFP6lnQ.s:85     .text.PendSV_Handler:00000000 $t
+     /tmp/ccFP6lnQ.s:91     .text.PendSV_Handler:00000000 PendSV_Handler
+     /tmp/ccFP6lnQ.s:105    .text.SysTick_Handler:00000000 $t
+     /tmp/ccFP6lnQ.s:111    .text.SysTick_Handler:00000000 SysTick_Handler
+     /tmp/ccFP6lnQ.s:132    .text.EXTI4_15_IRQHandler:00000000 $t
+     /tmp/ccFP6lnQ.s:138    .text.EXTI4_15_IRQHandler:00000000 EXTI4_15_IRQHandler
+     /tmp/ccFP6lnQ.s:169    .text.TIM21_IRQHandler:00000000 $t
+     /tmp/ccFP6lnQ.s:175    .text.TIM21_IRQHandler:00000000 TIM21_IRQHandler
+     /tmp/ccFP6lnQ.s:196    .text.TIM21_IRQHandler:0000000c $d
+     /tmp/ccFP6lnQ.s:201    .text.USB_IRQHandler:00000000 $t
+     /tmp/ccFP6lnQ.s:207    .text.USB_IRQHandler:00000000 USB_IRQHandler
+     /tmp/ccFP6lnQ.s:228    .text.USB_IRQHandler:0000000c $d
 
 UNDEFINED SYMBOLS
 HAL_IncTick
 HAL_GPIO_EXTI_IRQHandler
+HAL_TIM_IRQHandler
+htim21
 HAL_PCD_IRQHandler
 hpcd_USB_FS

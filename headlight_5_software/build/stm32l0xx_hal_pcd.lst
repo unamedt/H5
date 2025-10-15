@@ -1,4 +1,4 @@
-ARM GAS  /tmp/ccHVO5Pq.s 			page 1
+ARM GAS  /tmp/ccXNbv3K.s 			page 1
 
 
    1              		.cpu cortex-m0plus
@@ -58,7 +58,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
   30:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
   31:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****      (#) Declare a PCD_HandleTypeDef handle structure, for example:
   32:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****          PCD_HandleTypeDef  hpcd;
-ARM GAS  /tmp/ccHVO5Pq.s 			page 2
+ARM GAS  /tmp/ccXNbv3K.s 			page 2
 
 
   33:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
@@ -118,7 +118,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
   87:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   * @{
   88:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   */
   89:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
-ARM GAS  /tmp/ccHVO5Pq.s 			page 3
+ARM GAS  /tmp/ccXNbv3K.s 			page 3
 
 
   90:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** static HAL_StatusTypeDef PCD_EP_ISR_Handler(PCD_HandleTypeDef *hpcd);
@@ -178,7 +178,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  144:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     hpcd->SetupStageCallback = HAL_PCD_SetupStageCallback;
  145:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     hpcd->ResetCallback = HAL_PCD_ResetCallback;
  146:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     hpcd->SuspendCallback = HAL_PCD_SuspendCallback;
-ARM GAS  /tmp/ccHVO5Pq.s 			page 4
+ARM GAS  /tmp/ccXNbv3K.s 			page 4
 
 
  147:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     hpcd->ResumeCallback = HAL_PCD_ResumeCallback;
@@ -238,7 +238,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  201:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  202:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   hpcd->USB_Address = 0U;
  203:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   hpcd->State = HAL_PCD_STATE_READY;
-ARM GAS  /tmp/ccHVO5Pq.s 			page 5
+ARM GAS  /tmp/ccXNbv3K.s 			page 5
 
 
  204:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
@@ -298,7 +298,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  258:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** __weak void HAL_PCD_MspInit(PCD_HandleTypeDef *hpcd)
  259:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** {
  260:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   /* Prevent unused argument(s) compilation warning */
-ARM GAS  /tmp/ccHVO5Pq.s 			page 6
+ARM GAS  /tmp/ccXNbv3K.s 			page 6
 
 
  261:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   UNUSED(hpcd);
@@ -358,7 +358,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  315:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   __HAL_LOCK(hpcd);
  316:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  317:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   if (hpcd->State == HAL_PCD_STATE_READY)
-ARM GAS  /tmp/ccHVO5Pq.s 			page 7
+ARM GAS  /tmp/ccXNbv3K.s 			page 7
 
 
  318:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   {
@@ -418,7 +418,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  372:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  373:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****       case HAL_PCD_MSPDEINIT_CB_ID :
  374:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         hpcd->MspDeInitCallback = pCallback;
-ARM GAS  /tmp/ccHVO5Pq.s 			page 8
+ARM GAS  /tmp/ccXNbv3K.s 			page 8
 
 
  375:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         break;
@@ -478,7 +478,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  429:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         break;
  430:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  431:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****       case HAL_PCD_SETUPSTAGE_CB_ID :
-ARM GAS  /tmp/ccHVO5Pq.s 			page 9
+ARM GAS  /tmp/ccXNbv3K.s 			page 9
 
 
  432:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         hpcd->SetupStageCallback = HAL_PCD_SetupStageCallback;
@@ -538,7 +538,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  486:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         hpcd->ErrorCode |= HAL_PCD_ERROR_INVALID_CALLBACK;
  487:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  488:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         /* Return error status */
-ARM GAS  /tmp/ccHVO5Pq.s 			page 10
+ARM GAS  /tmp/ccXNbv3K.s 			page 10
 
 
  489:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         status =  HAL_ERROR;
@@ -598,7 +598,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  543:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   /* Release Lock */
  544:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   __HAL_UNLOCK(hpcd);
  545:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
-ARM GAS  /tmp/ccHVO5Pq.s 			page 11
+ARM GAS  /tmp/ccXNbv3K.s 			page 11
 
 
  546:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   return status;
@@ -658,7 +658,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  600:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  601:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   /* Process locked */
  602:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   __HAL_LOCK(hpcd);
-ARM GAS  /tmp/ccHVO5Pq.s 			page 12
+ARM GAS  /tmp/ccXNbv3K.s 			page 12
 
 
  603:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
@@ -718,7 +718,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  657:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   *         To be used instead of the weak HAL_PCD_ISOOUTIncompleteCallback() predefined callback
  658:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   * @param  hpcd PCD handle
  659:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   * @param  pCallback pointer to the USB PCD Iso OUT incomplete Callback function
-ARM GAS  /tmp/ccHVO5Pq.s 			page 13
+ARM GAS  /tmp/ccXNbv3K.s 			page 13
 
 
  660:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   * @retval HAL status
@@ -778,7 +778,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  714:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   }
  715:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   else
  716:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   {
-ARM GAS  /tmp/ccHVO5Pq.s 			page 14
+ARM GAS  /tmp/ccXNbv3K.s 			page 14
 
 
  717:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     /* Update the error code */
@@ -838,7 +838,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  771:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  772:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** /**
  773:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   * @brief  Unregister the USB PCD Iso IN incomplete Callback
-ARM GAS  /tmp/ccHVO5Pq.s 			page 15
+ARM GAS  /tmp/ccXNbv3K.s 			page 15
 
 
  774:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   *         USB PCD Iso IN incomplete Callback is redirected
@@ -898,7 +898,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  828:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   {
  829:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     hpcd->BCDCallback = pCallback;
  830:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   }
-ARM GAS  /tmp/ccHVO5Pq.s 			page 16
+ARM GAS  /tmp/ccXNbv3K.s 			page 16
 
 
  831:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   else
@@ -958,7 +958,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  885:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** HAL_StatusTypeDef HAL_PCD_RegisterLpmCallback(PCD_HandleTypeDef *hpcd, pPCD_LpmCallbackTypeDef pCal
  886:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** {
  887:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   HAL_StatusTypeDef status = HAL_OK;
-ARM GAS  /tmp/ccHVO5Pq.s 			page 17
+ARM GAS  /tmp/ccXNbv3K.s 			page 17
 
 
  888:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
@@ -1018,7 +1018,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  942:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     status =  HAL_ERROR;
  943:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   }
  944:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
-ARM GAS  /tmp/ccHVO5Pq.s 			page 18
+ARM GAS  /tmp/ccXNbv3K.s 			page 18
 
 
  945:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   /* Release Lock */
@@ -1078,7 +1078,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  999:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** }
 1000:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
 1001:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
-ARM GAS  /tmp/ccHVO5Pq.s 			page 19
+ARM GAS  /tmp/ccXNbv3K.s 			page 19
 
 
 1002:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** /**
@@ -1138,7 +1138,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1056:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****       hpcd->LPM_State = LPM_L0;
 1057:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** #if (USE_HAL_PCD_REGISTER_CALLBACKS == 1U)
 1058:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****       hpcd->LPMCallback(hpcd, PCD_LPM_L0_ACTIVE);
-ARM GAS  /tmp/ccHVO5Pq.s 			page 20
+ARM GAS  /tmp/ccXNbv3K.s 			page 20
 
 
 1059:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** #else
@@ -1198,7 +1198,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1113:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     {
 1114:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** #if (USE_HAL_PCD_REGISTER_CALLBACKS == 1U)
 1115:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****       hpcd->SuspendCallback(hpcd);
-ARM GAS  /tmp/ccHVO5Pq.s 			page 21
+ARM GAS  /tmp/ccXNbv3K.s 			page 21
 
 
 1116:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** #else
@@ -1258,7 +1258,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1170:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** __weak void HAL_PCD_DataInStageCallback(PCD_HandleTypeDef *hpcd, uint8_t epnum)
 1171:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** {
 1172:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   /* Prevent unused argument(s) compilation warning */
-ARM GAS  /tmp/ccHVO5Pq.s 			page 22
+ARM GAS  /tmp/ccXNbv3K.s 			page 22
 
 
 1173:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   UNUSED(hpcd);
@@ -1318,7 +1318,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1227:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   * @param  hpcd PCD handle
 1228:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   * @retval None
 1229:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   */
-ARM GAS  /tmp/ccHVO5Pq.s 			page 23
+ARM GAS  /tmp/ccXNbv3K.s 			page 23
 
 
 1230:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** __weak void HAL_PCD_SuspendCallback(PCD_HandleTypeDef *hpcd)
@@ -1378,7 +1378,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1284:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   /* NOTE : This function should not be modified, when the callback is needed,
 1285:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****             the HAL_PCD_ISOINIncompleteCallback could be implemented in the user file
 1286:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****    */
-ARM GAS  /tmp/ccHVO5Pq.s 			page 24
+ARM GAS  /tmp/ccXNbv3K.s 			page 24
 
 
 1287:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** }
@@ -1438,7 +1438,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1341:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   * @retval HAL status
 1342:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   */
 1343:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** HAL_StatusTypeDef HAL_PCD_DevConnect(PCD_HandleTypeDef *hpcd)
-ARM GAS  /tmp/ccHVO5Pq.s 			page 25
+ARM GAS  /tmp/ccXNbv3K.s 			page 25
 
 
 1344:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** {
@@ -1498,7 +1498,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1398:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     ep->is_in = 1U;
 1399:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   }
 1400:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   else
-ARM GAS  /tmp/ccHVO5Pq.s 			page 26
+ARM GAS  /tmp/ccXNbv3K.s 			page 26
 
 
 1401:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   {
@@ -1558,7 +1558,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1455:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   * @param  ep_addr endpoint address
 1456:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   * @param  pBuf pointer to the reception buffer
 1457:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   * @param  len amount of data to be received
-ARM GAS  /tmp/ccHVO5Pq.s 			page 27
+ARM GAS  /tmp/ccXNbv3K.s 			page 27
 
 
 1458:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   * @retval HAL status
@@ -1618,7 +1618,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1512:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
 1513:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   return HAL_OK;
 1514:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** }
-ARM GAS  /tmp/ccHVO5Pq.s 			page 28
+ARM GAS  /tmp/ccXNbv3K.s 			page 28
 
 
 1515:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
@@ -1678,7 +1678,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1569:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   if ((0x80U & ep_addr) == 0x80U)
 1570:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   {
 1571:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     ep = &hpcd->IN_ep[ep_addr & EP_ADDR_MSK];
-ARM GAS  /tmp/ccHVO5Pq.s 			page 29
+ARM GAS  /tmp/ccXNbv3K.s 			page 29
 
 
 1572:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     ep->is_in = 1U;
@@ -1738,7 +1738,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1626:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   if ((ep_addr & 0x80U) == 0x80U)
 1627:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   {
 1628:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     (void)USB_FlushTxFifo(hpcd->Instance, (uint32_t)ep_addr & EP_ADDR_MSK);
-ARM GAS  /tmp/ccHVO5Pq.s 			page 30
+ARM GAS  /tmp/ccXNbv3K.s 			page 30
 
 
 1629:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   }
@@ -1798,7 +1798,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1683:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   */
 1684:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** PCD_StateTypeDef HAL_PCD_GetState(PCD_HandleTypeDef const *hpcd)
 1685:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** {
-ARM GAS  /tmp/ccHVO5Pq.s 			page 31
+ARM GAS  /tmp/ccXNbv3K.s 			page 31
 
 
 1686:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   return hpcd->State;
@@ -1858,7 +1858,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1740:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         PCD_CLEAR_TX_EP_CTR(hpcd->Instance, PCD_ENDP0);
 1741:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         ep = &hpcd->IN_ep[0];
 1742:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
-ARM GAS  /tmp/ccHVO5Pq.s 			page 32
+ARM GAS  /tmp/ccXNbv3K.s 			page 32
 
 
 1743:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         ep->xfer_count = PCD_GET_EP_TX_CNT(hpcd->Instance, ep->num);
@@ -1918,7 +1918,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1797:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         }
 1798:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         else if ((wEPVal & USB_EP_CTR_RX) != 0U)
 1799:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         {
-ARM GAS  /tmp/ccHVO5Pq.s 			page 33
+ARM GAS  /tmp/ccXNbv3K.s 			page 33
 
 
 1800:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****           PCD_CLEAR_RX_EP_CTR(hpcd->Instance, PCD_ENDP0);
@@ -1978,7 +1978,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1854:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         {
 1855:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****           /* manage double buffer bulk out */
 1856:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****           if (ep->type == EP_TYPE_BULK)
-ARM GAS  /tmp/ccHVO5Pq.s 			page 34
+ARM GAS  /tmp/ccXNbv3K.s 			page 34
 
 
 1857:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****           {
@@ -2038,7 +2038,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1911:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
 1912:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         /* clear int flag */
 1913:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         PCD_CLEAR_TX_EP_CTR(hpcd->Instance, epindex);
-ARM GAS  /tmp/ccHVO5Pq.s 			page 35
+ARM GAS  /tmp/ccXNbv3K.s 			page 35
 
 
 1914:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
@@ -2098,7 +2098,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1968:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****             {
 1969:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****               /* Transfer is not yet Done */
 1970:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****               ep->xfer_buff += TxPctSize;
-ARM GAS  /tmp/ccHVO5Pq.s 			page 36
+ARM GAS  /tmp/ccXNbv3K.s 			page 36
 
 
 1971:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****               ep->xfer_count += TxPctSize;
@@ -2158,7 +2158,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 2008:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     count = (uint16_t)PCD_GET_EP_DBUF0_CNT(hpcd->Instance, ep->num);
   44              		.loc 1 2008 5 is_stmt 1 view .LVU5
   45              		.loc 1 2008 23 is_stmt 0 view .LVU6
-ARM GAS  /tmp/ccHVO5Pq.s 			page 37
+ARM GAS  /tmp/ccXNbv3K.s 			page 37
 
 
   46 0006 0468     		ldr	r4, [r0]
@@ -2218,7 +2218,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
   86 0038 304E     		ldr	r6, .L15+4
   87 003a 3340     		ands	r3, r6
   88              	.LVL2:
-ARM GAS  /tmp/ccHVO5Pq.s 			page 38
+ARM GAS  /tmp/ccXNbv3K.s 			page 38
 
 
   89              		.loc 1 2022 7 view .LVU19
@@ -2278,7 +2278,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 2030:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
 2031:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     if (count != 0U)
  136              		.loc 1 2031 5 view .LVU36
-ARM GAS  /tmp/ccHVO5Pq.s 			page 39
+ARM GAS  /tmp/ccXNbv3K.s 			page 39
 
 
  137              		.loc 1 2031 8 is_stmt 0 view .LVU37
@@ -2338,7 +2338,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  151              		.loc 1 2016 7 is_stmt 1 view .LVU41
 2016:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     }
  152              		.loc 1 2016 20 is_stmt 0 view .LVU42
-ARM GAS  /tmp/ccHVO5Pq.s 			page 40
+ARM GAS  /tmp/ccXNbv3K.s 			page 40
 
 
  153 006c 0023     		movs	r3, #0
@@ -2398,7 +2398,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  196              		.loc 1 2044 7 is_stmt 1 view .LVU53
 2044:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     }
  197              		.loc 1 2044 20 is_stmt 0 view .LVU54
-ARM GAS  /tmp/ccHVO5Pq.s 			page 41
+ARM GAS  /tmp/ccXNbv3K.s 			page 41
 
 
  198 00a0 1B1B     		subs	r3, r3, r4
@@ -2458,7 +2458,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  238 00c6 0AD4     		bmi	.L11
  239              	.LVL20:
 2060:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     }
-ARM GAS  /tmp/ccHVO5Pq.s 			page 42
+ARM GAS  /tmp/ccXNbv3K.s 			page 42
 
 
  240              		.loc 1 2060 7 is_stmt 1 view .LVU69
@@ -2518,7 +2518,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  280              	.LVL25:
  281 00ee BBE7     		b	.L7
  282              	.LVL26:
-ARM GAS  /tmp/ccHVO5Pq.s 			page 43
+ARM GAS  /tmp/ccXNbv3K.s 			page 43
 
 
  283              	.L8:
@@ -2578,7 +2578,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  335              		@ args = 0, pretend = 0, frame = 0
  336              		@ frame_needed = 0, uses_anonymous_args = 0
  125:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   uint8_t i;
-ARM GAS  /tmp/ccHVO5Pq.s 			page 44
+ARM GAS  /tmp/ccXNbv3K.s 			page 44
 
 
  337              		.loc 1 125 1 is_stmt 0 view .LVU90
@@ -2638,7 +2638,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  140:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  377              		.loc 1 140 16 is_stmt 0 view .LVU105
  378 001e A423     		movs	r3, #164
-ARM GAS  /tmp/ccHVO5Pq.s 			page 45
+ARM GAS  /tmp/ccXNbv3K.s 			page 45
 
 
  379 0020 9B00     		lsls	r3, r3, #2
@@ -2698,7 +2698,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  417              		.loc 1 185 29 view .LVU121
  418 0046 9B18     		adds	r3, r3, r2
  419 0048 DB00     		lsls	r3, r3, #3
-ARM GAS  /tmp/ccHVO5Pq.s 			page 46
+ARM GAS  /tmp/ccXNbv3K.s 			page 46
 
 
  420 004a 1951     		str	r1, [r3, r4]
@@ -2758,7 +2758,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  460              		.loc 1 195 5 is_stmt 1 view .LVU135
  195:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     hpcd->OUT_ep[i].xfer_len = 0U;
  461              		.loc 1 195 31 is_stmt 0 view .LVU136
-ARM GAS  /tmp/ccHVO5Pq.s 			page 47
+ARM GAS  /tmp/ccXNbv3K.s 			page 47
 
 
  462 0076 6533     		adds	r3, r3, #101
@@ -2818,7 +2818,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  502              		.loc 1 206 3 is_stmt 1 view .LVU150
  206:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   {
  503              		.loc 1 206 17 is_stmt 0 view .LVU151
-ARM GAS  /tmp/ccHVO5Pq.s 			page 48
+ARM GAS  /tmp/ccXNbv3K.s 			page 48
 
 
  504 00a4 A37A     		ldrb	r3, [r4, #10]
@@ -2878,7 +2878,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  274:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   /* Prevent unused argument(s) compilation warning */
  551              		.loc 1 274 1 is_stmt 1 view -0
  552              		.cfi_startproc
-ARM GAS  /tmp/ccHVO5Pq.s 			page 49
+ARM GAS  /tmp/ccXNbv3K.s 			page 49
 
 
  553              		@ args = 0, pretend = 0, frame = 0
@@ -2938,7 +2938,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  598              		.loc 1 230 7 view .LVU172
  599 000e FFF7FEFF 		bl	USB_StopDevice
  600              	.LVL52:
-ARM GAS  /tmp/ccHVO5Pq.s 			page 50
+ARM GAS  /tmp/ccXNbv3K.s 			page 50
 
 
  601 0012 051E     		subs	r5, r0, #0
@@ -2998,7 +2998,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  647              	.LVL57:
  648              	.LFB51:
  977:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   __HAL_LOCK(hpcd);
-ARM GAS  /tmp/ccHVO5Pq.s 			page 51
+ARM GAS  /tmp/ccXNbv3K.s 			page 51
 
 
  649              		.loc 1 977 1 is_stmt 1 view -0
@@ -3058,7 +3058,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  981:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  691              		.loc 1 981 3 view .LVU196
  983:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** }
-ARM GAS  /tmp/ccHVO5Pq.s 			page 52
+ARM GAS  /tmp/ccXNbv3K.s 			page 52
 
 
  692              		.loc 1 983 3 view .LVU197
@@ -3118,7 +3118,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  739 000a 012B     		cmp	r3, #1
  740 000c 0DD0     		beq	.L44
  993:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   __HAL_PCD_DISABLE(hpcd);
-ARM GAS  /tmp/ccHVO5Pq.s 			page 53
+ARM GAS  /tmp/ccXNbv3K.s 			page 53
 
 
  741              		.loc 1 993 3 discriminator 2 view .LVU207
@@ -3178,7 +3178,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  780              		.cfi_endproc
  781              	.LFE52:
  783              		.section	.text.HAL_PCD_DataOutStageCallback,"ax",%progbits
-ARM GAS  /tmp/ccHVO5Pq.s 			page 54
+ARM GAS  /tmp/ccXNbv3K.s 			page 54
 
 
  784              		.align	1
@@ -3238,7 +3238,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  835              	HAL_PCD_EP_DB_Transmit:
  836              	.LVL73:
  837              	.LFB82:
-ARM GAS  /tmp/ccHVO5Pq.s 			page 55
+ARM GAS  /tmp/ccXNbv3K.s 			page 55
 
 
 2071:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
@@ -3298,7 +3298,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  872              	.LVL76:
  873              		.loc 1 2090 27 view .LVU241
  874 0018 1B18     		adds	r3, r3, r0
-ARM GAS  /tmp/ccHVO5Pq.s 			page 56
+ARM GAS  /tmp/ccXNbv3K.s 			page 56
 
 
  875 001a 9B18     		adds	r3, r3, r2
@@ -3358,7 +3358,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 2119:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
 2120:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****       if ((wEPVal & USB_EP_DTOG_RX) != 0U)
 2121:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****       {
-ARM GAS  /tmp/ccHVO5Pq.s 			page 57
+ARM GAS  /tmp/ccXNbv3K.s 			page 57
 
 
 2122:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         PCD_FREE_USER_BUFFER(hpcd->Instance, ep->num, 1U);
@@ -3418,7 +3418,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  940              	.LVL81:
  941              	.L60:
 2137:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****       {
-ARM GAS  /tmp/ccHVO5Pq.s 			page 58
+ARM GAS  /tmp/ccXNbv3K.s 			page 58
 
 
 2138:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         ep->xfer_buff += TxPctSize;
@@ -3478,7 +3478,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 2192:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****       }
 2193:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
 2194:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****       /* TX COMPLETE */
-ARM GAS  /tmp/ccHVO5Pq.s 			page 59
+ARM GAS  /tmp/ccXNbv3K.s 			page 59
 
 
 2195:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** #if (USE_HAL_PCD_REGISTER_CALLBACKS == 1U)
@@ -3538,7 +3538,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 2249:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
 2250:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   /* Enable endpoint IN */
 2251:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   PCD_SET_EP_TX_STATUS(hpcd->Instance, ep->num, USB_EP_TX_VALID);
-ARM GAS  /tmp/ccHVO5Pq.s 			page 60
+ARM GAS  /tmp/ccXNbv3K.s 			page 60
 
 
  942              		.loc 1 2251 3 is_stmt 1 view .LVU266
@@ -3598,7 +3598,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 2104:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****       PCD_SET_EP_DBUF1_CNT(hpcd->Instance, ep->num, ep->is_in, 0U);
  991              		.loc 1 2104 7 is_stmt 1 view .LVU282
 2104:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****       PCD_SET_EP_DBUF1_CNT(hpcd->Instance, ep->num, ep->is_in, 0U);
-ARM GAS  /tmp/ccHVO5Pq.s 			page 61
+ARM GAS  /tmp/ccXNbv3K.s 			page 61
 
 
  992              		.loc 1 2104 7 view .LVU283
@@ -3658,7 +3658,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  1033 00a6 1A80     		strh	r2, [r3]
 2104:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****       PCD_SET_EP_DBUF1_CNT(hpcd->Instance, ep->num, ep->is_in, 0U);
  1034              		.loc 1 2104 7 discriminator 15 view .LVU297
-ARM GAS  /tmp/ccHVO5Pq.s 			page 62
+ARM GAS  /tmp/ccXNbv3K.s 			page 62
 
 
  1035              	.LBE9:
@@ -3718,7 +3718,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  1074              	.LVL102:
 2105:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  1075              		.loc 1 2105 7 is_stmt 1 discriminator 1 view .LVU313
-ARM GAS  /tmp/ccHVO5Pq.s 			page 63
+ARM GAS  /tmp/ccXNbv3K.s 			page 63
 
 
  1076              	.LBB12:
@@ -3778,7 +3778,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 2120:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****       {
  1115              		.loc 1 2120 10 is_stmt 0 view .LVU329
  1116 00e2 7604     		lsls	r6, r6, #17
-ARM GAS  /tmp/ccHVO5Pq.s 			page 64
+ARM GAS  /tmp/ccXNbv3K.s 			page 64
 
 
  1117 00e4 C7D5     		bpl	.L58
@@ -3838,7 +3838,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  1155              		.loc 1 2104 7 discriminator 16 view .LVU345
  1156 0104 5022     		movs	r2, #80
  1157              	.LVL109:
-ARM GAS  /tmp/ccHVO5Pq.s 			page 65
+ARM GAS  /tmp/ccXNbv3K.s 			page 65
 
 
 2104:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****       PCD_SET_EP_DBUF1_CNT(hpcd->Instance, ep->num, ep->is_in, 0U);
@@ -3898,7 +3898,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  1201 0130 1A80     		strh	r2, [r3]
 2105:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  1202              		.loc 1 2105 7 is_stmt 0 discriminator 16 view .LVU357
-ARM GAS  /tmp/ccHVO5Pq.s 			page 66
+ARM GAS  /tmp/ccXNbv3K.s 			page 66
 
 
  1203 0132 CFE7     		b	.L55
@@ -3958,7 +3958,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 2138:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         ep->xfer_count += TxPctSize;
  1244              		.loc 1 2138 23 view .LVU371
  1245 0154 9B18     		adds	r3, r3, r2
-ARM GAS  /tmp/ccHVO5Pq.s 			page 67
+ARM GAS  /tmp/ccXNbv3K.s 			page 67
 
 
  1246 0156 6361     		str	r3, [r4, #20]
@@ -4018,7 +4018,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  1284              	.LVL127:
 2161:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  1285              		.loc 1 2161 9 discriminator 1 view .LVU388
-ARM GAS  /tmp/ccHVO5Pq.s 			page 68
+ARM GAS  /tmp/ccXNbv3K.s 			page 68
 
 
  1286 0178 2278     		ldrb	r2, [r4]
@@ -4078,7 +4078,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 2149:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****           ep->xfer_fill_db = 0U;
  1328              		.loc 1 2149 15 view .LVU401
  1329 01a4 1300     		movs	r3, r2
-ARM GAS  /tmp/ccHVO5Pq.s 			page 69
+ARM GAS  /tmp/ccXNbv3K.s 			page 69
 
 
  1330 01a6 E0E7     		b	.L62
@@ -4138,7 +4138,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  1370              		.loc 1 2161 9 is_stmt 0 discriminator 10 view .LVU415
  1371 01c4 89B2     		uxth	r1, r1
  1372 01c6 0143     		orrs	r1, r0
-ARM GAS  /tmp/ccHVO5Pq.s 			page 70
+ARM GAS  /tmp/ccXNbv3K.s 			page 70
 
 
  1373 01c8 1180     		strh	r1, [r2]
@@ -4198,7 +4198,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  1414 01ea 2868     		ldr	r0, [r5]
 2164:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****       }
  1415              		.loc 1 2164 9 view .LVU429
-ARM GAS  /tmp/ccHVO5Pq.s 			page 71
+ARM GAS  /tmp/ccXNbv3K.s 			page 71
 
 
  1416 01ec 9BB2     		uxth	r3, r3
@@ -4258,7 +4258,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  1458 0212 0268     		ldr	r2, [r0]
  1459              	.LVL152:
 2171:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
-ARM GAS  /tmp/ccHVO5Pq.s 			page 72
+ARM GAS  /tmp/ccXNbv3K.s 			page 72
 
 
  1460              		.loc 1 2171 27 view .LVU442
@@ -4318,7 +4318,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 2214:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****       }
  1501              		.loc 1 2214 9 is_stmt 1 view .LVU456
 2214:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****       }
-ARM GAS  /tmp/ccHVO5Pq.s 			page 73
+ARM GAS  /tmp/ccXNbv3K.s 			page 73
 
 
  1502              		.loc 1 2214 9 view .LVU457
@@ -4378,7 +4378,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  1541              		.loc 1 2221 9 is_stmt 1 view .LVU472
 2221:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  1542              		.loc 1 2221 11 is_stmt 0 view .LVU473
-ARM GAS  /tmp/ccHVO5Pq.s 			page 74
+ARM GAS  /tmp/ccXNbv3K.s 			page 74
 
 
  1543 0264 E369     		ldr	r3, [r4, #28]
@@ -4438,7 +4438,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 2242:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  1582              		.loc 1 2242 9 discriminator 1 view .LVU489
  1583 0282 5031     		adds	r1, r1, #80
-ARM GAS  /tmp/ccHVO5Pq.s 			page 75
+ARM GAS  /tmp/ccXNbv3K.s 			page 75
 
 
  1584 0284 515A     		ldrh	r1, [r2, r1]
@@ -4498,7 +4498,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  1628 02b2 C0E7     		b	.L71
  1629              	.L105:
  1630              		.align	2
-ARM GAS  /tmp/ccHVO5Pq.s 			page 76
+ARM GAS  /tmp/ccXNbv3K.s 			page 76
 
 
  1631              	.L104:
@@ -4558,7 +4558,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  1672 02e6 1A88     		ldrh	r2, [r3]
  1673 02e8 9205     		lsls	r2, r2, #22
  1674 02ea 920D     		lsrs	r2, r2, #22
-ARM GAS  /tmp/ccHVO5Pq.s 			page 77
+ARM GAS  /tmp/ccXNbv3K.s 			page 77
 
 
  1675 02ec 1A80     		strh	r2, [r3]
@@ -4618,7 +4618,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  1713 0306 2278     		ldrb	r2, [r4]
  1714 0308 D200     		lsls	r2, r2, #3
  1715 030a 9B18     		adds	r3, r3, r2
-ARM GAS  /tmp/ccHVO5Pq.s 			page 78
+ARM GAS  /tmp/ccXNbv3K.s 			page 78
 
 
  1716              	.LVL178:
@@ -4678,7 +4678,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  1755              		.loc 1 2191 9 is_stmt 1 discriminator 7 view .LVU543
 2198:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** #endif /* USE_HAL_PCD_REGISTER_CALLBACKS */
  1756              		.loc 1 2198 7 view .LVU544
-ARM GAS  /tmp/ccHVO5Pq.s 			page 79
+ARM GAS  /tmp/ccXNbv3K.s 			page 79
 
 
  1757 032a 2178     		ldrb	r1, [r4]
@@ -4738,7 +4738,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  1797 0352 D1D1     		bne	.L74
 2185:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****       PCD_SET_EP_DBUF1_CNT(hpcd->Instance, ep->num, ep->is_in, 0U);
  1798              		.loc 1 2185 7 discriminator 16 view .LVU559
-ARM GAS  /tmp/ccHVO5Pq.s 			page 80
+ARM GAS  /tmp/ccXNbv3K.s 			page 80
 
 
  1799              	.LBB34:
@@ -4798,7 +4798,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  1840 0374 2278     		ldrb	r2, [r4]
  1841 0376 D200     		lsls	r2, r2, #3
  1842 0378 9B18     		adds	r3, r3, r2
-ARM GAS  /tmp/ccHVO5Pq.s 			page 81
+ARM GAS  /tmp/ccXNbv3K.s 			page 81
 
 
  1843              	.LVL193:
@@ -4858,7 +4858,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  1884 039e 9BB2     		uxth	r3, r3
  1885 03a0 0B80     		strh	r3, [r1]
  1886 03a2 C2E7     		b	.L77
-ARM GAS  /tmp/ccHVO5Pq.s 			page 82
+ARM GAS  /tmp/ccXNbv3K.s 			page 82
 
 
  1887              	.LVL200:
@@ -4918,7 +4918,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  1926 03bc 3E2B     		cmp	r3, #62
  1927 03be 09D8     		bhi	.L86
 2242:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
-ARM GAS  /tmp/ccHVO5Pq.s 			page 83
+ARM GAS  /tmp/ccXNbv3K.s 			page 83
 
 
  1928              		.loc 1 2242 9 discriminator 6 view .LVU601
@@ -4978,7 +4978,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  1970 03e6 0143     		orrs	r1, r0
  1971 03e8 89B2     		uxth	r1, r1
  1972 03ea 1180     		strh	r1, [r2]
-ARM GAS  /tmp/ccHVO5Pq.s 			page 84
+ARM GAS  /tmp/ccXNbv3K.s 			page 84
 
 
  1973 03ec 01E0     		b	.L85
@@ -5038,7 +5038,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  2016              	.LVL219:
 2242:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  2017              		.loc 1 2242 9 is_stmt 1 discriminator 16 view .LVU625
-ARM GAS  /tmp/ccHVO5Pq.s 			page 85
+ARM GAS  /tmp/ccXNbv3K.s 			page 85
 
 
  2018 0412 99B2     		uxth	r1, r3
@@ -5098,7 +5098,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1709:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   PCD_EPTypeDef *ep;
  2071              		.loc 1 1709 1 is_stmt 0 view .LVU631
  2072 0000 F8B5     		push	{r3, r4, r5, r6, r7, lr}
-ARM GAS  /tmp/ccHVO5Pq.s 			page 86
+ARM GAS  /tmp/ccXNbv3K.s 			page 86
 
 
  2073              	.LCFI6:
@@ -5158,7 +5158,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  2114 0018 0380     		strh	r3, [r0]
  2115              	.LBE39:
 1740:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         ep = &hpcd->IN_ep[0];
-ARM GAS  /tmp/ccHVO5Pq.s 			page 87
+ARM GAS  /tmp/ccXNbv3K.s 			page 87
 
 
  2116              		.loc 1 1740 9 view .LVU645
@@ -5218,7 +5218,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1753:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         {
  2157              		.loc 1 1753 38 discriminator 1 view .LVU659
  2158 004c 002B     		cmp	r3, #0
-ARM GAS  /tmp/ccHVO5Pq.s 			page 88
+ARM GAS  /tmp/ccXNbv3K.s 			page 88
 
 
  2159 004e 2ED1     		bne	.L110
@@ -5278,7 +5278,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  2199 0076 9BB2     		uxth	r3, r3
  2200 0078 0380     		strh	r3, [r0]
  2201              	.LBE40:
-ARM GAS  /tmp/ccHVO5Pq.s 			page 89
+ARM GAS  /tmp/ccXNbv3K.s 			page 89
 
 
 1776:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****             PCD_SET_EP_TX_STATUS(hpcd->Instance, PCD_ENDP0, USB_EP_TX_STALL);
@@ -5338,7 +5338,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  2241              	.LVL237:
 1780:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  2242              		.loc 1 1780 13 is_stmt 0 view .LVU689
-ARM GAS  /tmp/ccHVO5Pq.s 			page 90
+ARM GAS  /tmp/ccXNbv3K.s 			page 90
 
 
  2243 009a 9BB2     		uxth	r3, r3
@@ -5398,7 +5398,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  2284              	.LVL242:
 1727:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  2285              		.loc 1 1727 5 is_stmt 1 view .LVU703
-ARM GAS  /tmp/ccHVO5Pq.s 			page 91
+ARM GAS  /tmp/ccXNbv3K.s 			page 91
 
 
 1727:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
@@ -5458,7 +5458,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  2326 00ea 6344     		add	r3, r3, ip
  2327 00ec 1B88     		ldrh	r3, [r3]
  2328 00ee 9B05     		lsls	r3, r3, #22
-ARM GAS  /tmp/ccHVO5Pq.s 			page 92
+ARM GAS  /tmp/ccXNbv3K.s 			page 92
 
 
  2329 00f0 9B0D     		lsrs	r3, r3, #22
@@ -5518,7 +5518,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  2370 0120 2000     		movs	r0, r4
  2371 0122 FFF7FEFF 		bl	HAL_PCD_SetupStageCallback
  2372              	.LVL251:
-ARM GAS  /tmp/ccHVO5Pq.s 			page 93
+ARM GAS  /tmp/ccXNbv3K.s 			page 93
 
 
  2373 0126 C2E7     		b	.L110
@@ -5578,7 +5578,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1805:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****           {
  2417              		.loc 1 1805 11 is_stmt 1 view .LVU741
 1805:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****           {
-ARM GAS  /tmp/ccHVO5Pq.s 			page 94
+ARM GAS  /tmp/ccXNbv3K.s 			page 94
 
 
  2418              		.loc 1 1805 14 is_stmt 0 view .LVU742
@@ -5638,7 +5638,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1814:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****                           ep->pmaadress, (uint16_t)ep->xfer_count);  /* max 64bytes */
  2459              		.loc 1 1814 15 is_stmt 0 view .LVU756
  2460 0184 D288     		ldrh	r2, [r2, #6]
-ARM GAS  /tmp/ccHVO5Pq.s 			page 95
+ARM GAS  /tmp/ccXNbv3K.s 			page 95
 
 
  2461 0186 FFF7FEFF 		bl	USB_ReadPMA
@@ -5698,7 +5698,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  2501              		.loc 1 1910 9 is_stmt 1 view .LVU770
 1910:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  2502              		.loc 1 1910 12 is_stmt 0 view .LVU771
-ARM GAS  /tmp/ccHVO5Pq.s 			page 96
+ARM GAS  /tmp/ccXNbv3K.s 			page 96
 
 
  2503 01b0 AB00     		lsls	r3, r5, #2
@@ -5758,7 +5758,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  2545 01e0 2068     		ldr	r0, [r4]
  2546 01e2 5023     		movs	r3, #80
  2547 01e4 C35A     		ldrh	r3, [r0, r3]
-ARM GAS  /tmp/ccHVO5Pq.s 			page 97
+ARM GAS  /tmp/ccXNbv3K.s 			page 97
 
 
  2548 01e6 AA00     		lsls	r2, r5, #2
@@ -5818,7 +5818,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  2592 0220 BA00     		lsls	r2, r7, #2
  2593 0222 D219     		adds	r2, r2, r7
  2594 0224 D200     		lsls	r2, r2, #3
-ARM GAS  /tmp/ccHVO5Pq.s 			page 98
+ARM GAS  /tmp/ccXNbv3K.s 			page 98
 
 
  2595 0226 1259     		ldr	r2, [r2, r4]
@@ -5878,7 +5878,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  2637              	.LVL275:
 1843:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         {
  2638              		.loc 1 1843 9 is_stmt 1 view .LVU806
-ARM GAS  /tmp/ccHVO5Pq.s 			page 99
+ARM GAS  /tmp/ccXNbv3K.s 			page 99
 
 
 1843:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         {
@@ -5938,7 +5938,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  2684 0294 1000     		movs	r0, r2
  2685 0296 6D30     		adds	r0, r0, #109
  2686 0298 FF30     		adds	r0, r0, #255
-ARM GAS  /tmp/ccHVO5Pq.s 			page 100
+ARM GAS  /tmp/ccXNbv3K.s 			page 100
 
 
  2687 029a 0368     		ldr	r3, [r0]
@@ -5998,7 +5998,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  2733 02de 5732     		adds	r2, r2, #87
  2734 02e0 FF32     		adds	r2, r2, #255
  2735 02e2 1288     		ldrh	r2, [r2]
-ARM GAS  /tmp/ccHVO5Pq.s 			page 101
+ARM GAS  /tmp/ccXNbv3K.s 			page 101
 
 
  2736 02e4 6533     		adds	r3, r3, #101
@@ -6058,7 +6058,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  2780 032a 5B19     		adds	r3, r3, r5
  2781 032c DB00     		lsls	r3, r3, #3
  2782 032e E318     		adds	r3, r4, r3
-ARM GAS  /tmp/ccHVO5Pq.s 			page 102
+ARM GAS  /tmp/ccXNbv3K.s 			page 102
 
 
  2783 0330 5133     		adds	r3, r3, #81
@@ -6118,7 +6118,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  2826 036a 9A0D     		lsrs	r2, r3, #22
  2827 036c 9146     		mov	r9, r2
  2828              	.LVL286:
-ARM GAS  /tmp/ccHVO5Pq.s 			page 103
+ARM GAS  /tmp/ccXNbv3K.s 			page 103
 
 
 1870:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****               {
@@ -6178,7 +6178,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  2874 03aa 9446     		mov	ip, r2
  2875 03ac 6344     		add	r3, r3, ip
  2876 03ae 1B88     		ldrh	r3, [r3]
-ARM GAS  /tmp/ccHVO5Pq.s 			page 104
+ARM GAS  /tmp/ccXNbv3K.s 			page 104
 
 
 1878:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
@@ -6238,7 +6238,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  2923              		.loc 1 1904 11 is_stmt 1 view .LVU861
 1904:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****         }
  2924              		.loc 1 1904 37 is_stmt 0 view .LVU862
-ARM GAS  /tmp/ccHVO5Pq.s 			page 105
+ARM GAS  /tmp/ccXNbv3K.s 			page 105
 
 
  2925 03f6 2068     		ldr	r0, [r4]
@@ -6298,7 +6298,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  2967              		.loc 1 1924 15 discriminator 1 view .LVU874
  2968 042c 2368     		ldr	r3, [r4]
  2969              	.LVL299:
-ARM GAS  /tmp/ccHVO5Pq.s 			page 106
+ARM GAS  /tmp/ccXNbv3K.s 			page 106
 
 
 1924:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****             }
@@ -6358,7 +6358,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  3011              		.loc 1 1924 15 discriminator 15 view .LVU887
  3012              	.LVL304:
  3013              	.L126:
-ARM GAS  /tmp/ccHVO5Pq.s 			page 107
+ARM GAS  /tmp/ccXNbv3K.s 			page 107
 
 
 1928:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****             }
@@ -6418,7 +6418,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1924:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****             }
  3058              		.loc 1 1924 15 is_stmt 0 discriminator 16 view .LVU898
  3059 0490 E3E7     		b	.L126
-ARM GAS  /tmp/ccHVO5Pq.s 			page 108
+ARM GAS  /tmp/ccXNbv3K.s 			page 108
 
 
  3060              	.LVL311:
@@ -6478,7 +6478,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  3102              		.loc 1 1928 15 is_stmt 1 discriminator 1 view .LVU910
  3103              	.LBB54:
 1928:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****             }
-ARM GAS  /tmp/ccHVO5Pq.s 			page 109
+ARM GAS  /tmp/ccXNbv3K.s 			page 109
 
 
  3104              		.loc 1 1928 15 discriminator 1 view .LVU911
@@ -6538,7 +6538,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  3147 04e4 DB00     		lsls	r3, r3, #3
  3148 04e6 9B18     		adds	r3, r3, r2
  3149 04e8 164A     		ldr	r2, .L145+12
-ARM GAS  /tmp/ccHVO5Pq.s 			page 110
+ARM GAS  /tmp/ccXNbv3K.s 			page 110
 
 
  3150              	.LVL321:
@@ -6598,7 +6598,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  3192 0518 A619     		adds	r6, r4, r6
  3193 051a 7668     		ldr	r6, [r6, #4]
 1971:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****               (void)USB_EPStartXfer(hpcd->Instance, ep);
-ARM GAS  /tmp/ccHVO5Pq.s 			page 111
+ARM GAS  /tmp/ccXNbv3K.s 			page 111
 
 
  3194              		.loc 1 1971 30 view .LVU935
@@ -6658,7 +6658,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  3242              		@ frame_needed = 0, uses_anonymous_args = 0
  3243              		@ link register save eliminated.
 1203:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
-ARM GAS  /tmp/ccHVO5Pq.s 			page 112
+ARM GAS  /tmp/ccXNbv3K.s 			page 112
 
 
  3244              		.loc 1 1203 3 view .LVU944
@@ -6718,7 +6718,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  3296              		.align	1
  3297              		.weak	HAL_PCD_ResumeCallback
  3298              		.syntax unified
-ARM GAS  /tmp/ccHVO5Pq.s 			page 113
+ARM GAS  /tmp/ccXNbv3K.s 			page 113
 
 
  3299              		.code	16
@@ -6778,7 +6778,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  3350              		.loc 1 1279 1 is_stmt 1 view -0
  3351              		.cfi_startproc
  3352              		@ args = 0, pretend = 0, frame = 0
-ARM GAS  /tmp/ccHVO5Pq.s 			page 114
+ARM GAS  /tmp/ccXNbv3K.s 			page 114
 
 
  3353              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -6838,7 +6838,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  3402              		@ sp needed
  3403 0000 7047     		bx	lr
  3404              		.cfi_endproc
-ARM GAS  /tmp/ccHVO5Pq.s 			page 115
+ARM GAS  /tmp/ccXNbv3K.s 			page 115
 
 
  3405              	.LFE64:
@@ -6898,7 +6898,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1347:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  3451              		.loc 1 1347 3 view .LVU979
  3452 001c 0023     		movs	r3, #0
-ARM GAS  /tmp/ccHVO5Pq.s 			page 116
+ARM GAS  /tmp/ccXNbv3K.s 			page 116
 
 
  3453 001e 6355     		strb	r3, [r4, r5]
@@ -6958,7 +6958,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  3498              		.loc 1 1359 3 view .LVU990
  3499 0004 A423     		movs	r3, #164
  3500 0006 9B00     		lsls	r3, r3, #2
-ARM GAS  /tmp/ccHVO5Pq.s 			page 117
+ARM GAS  /tmp/ccXNbv3K.s 			page 117
 
 
  3501 0008 C35C     		ldrb	r3, [r0, r3]
@@ -7018,7 +7018,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  3542              		.align	1
  3543              		.global	HAL_PCD_SetAddress
  3544              		.syntax unified
-ARM GAS  /tmp/ccHVO5Pq.s 			page 118
+ARM GAS  /tmp/ccXNbv3K.s 			page 118
 
 
  3545              		.code	16
@@ -7078,7 +7078,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1377:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  3588              		.loc 1 1377 3 view .LVU1017
  3589 001e 0023     		movs	r3, #0
-ARM GAS  /tmp/ccHVO5Pq.s 			page 119
+ARM GAS  /tmp/ccXNbv3K.s 			page 119
 
 
  3590 0020 6355     		strb	r3, [r4, r5]
@@ -7138,7 +7138,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  3635              		.loc 1 1009 43 is_stmt 0 view .LVU1028
  3636 0004 0068     		ldr	r0, [r0]
  3637              	.LVL356:
-ARM GAS  /tmp/ccHVO5Pq.s 			page 120
+ARM GAS  /tmp/ccXNbv3K.s 			page 120
 
 
 1009:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
@@ -7198,7 +7198,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  3675 002c 90E0     		b	.L185	@long jump
  3676              	.LCB3611:
 1137:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   {
-ARM GAS  /tmp/ccHVO5Pq.s 			page 121
+ARM GAS  /tmp/ccXNbv3K.s 			page 121
 
 
  3677              		.loc 1 1137 3 is_stmt 1 view .LVU1046
@@ -7258,7 +7258,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  3719 005a 0021     		movs	r1, #0
  3720 005c 2000     		movs	r0, r4
  3721 005e FFF7FEFF 		bl	HAL_PCD_SetAddress
-ARM GAS  /tmp/ccHVO5Pq.s 			page 122
+ARM GAS  /tmp/ccXNbv3K.s 			page 122
 
 
  3722              	.LVL365:
@@ -7318,7 +7318,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1051:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     hpcd->Instance->CNTR &= (uint16_t) ~(USB_CNTR_FSUSP);
  3764              		.loc 1 1051 26 view .LVU1071
  3765 0086 0420     		movs	r0, #4
-ARM GAS  /tmp/ccHVO5Pq.s 			page 123
+ARM GAS  /tmp/ccXNbv3K.s 			page 123
 
 
  3766              	.LVL372:
@@ -7378,7 +7378,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  3807 00ba E254     		strb	r2, [r4, r3]
 1060:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** #endif /* USE_HAL_PCD_REGISTER_CALLBACKS */
  3808              		.loc 1 1060 7 is_stmt 1 view .LVU1085
-ARM GAS  /tmp/ccHVO5Pq.s 			page 124
+ARM GAS  /tmp/ccXNbv3K.s 			page 124
 
 
  3809 00bc 0021     		movs	r1, #0
@@ -7438,7 +7438,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  3851 00f2 BDE7     		b	.L164
  3852              	.LVL378:
  3853              	.L184:
-ARM GAS  /tmp/ccHVO5Pq.s 			page 125
+ARM GAS  /tmp/ccXNbv3K.s 			page 125
 
 
 1097:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     if (hpcd->LPM_State == LPM_L0)
@@ -7498,7 +7498,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  3893              		.loc 1 1104 23 is_stmt 0 view .LVU1112
  3894 0124 B223     		movs	r3, #178
  3895 0126 9B00     		lsls	r3, r3, #2
-ARM GAS  /tmp/ccHVO5Pq.s 			page 126
+ARM GAS  /tmp/ccXNbv3K.s 			page 126
 
 
  3896 0128 3F3A     		subs	r2, r2, #63
@@ -7558,7 +7558,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  3939              	.LVL384:
 1134:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   }
  3940              		.loc 1 1134 5 view .LVU1124
-ARM GAS  /tmp/ccHVO5Pq.s 			page 127
+ARM GAS  /tmp/ccXNbv3K.s 			page 127
 
 
  3941 0162 85E7     		b	.L164
@@ -7618,7 +7618,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1402:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     ep->is_in = 0U;
  3989              		.loc 1 1402 32 is_stmt 0 view .LVU1133
  3990 000c 0726     		movs	r6, #7
-ARM GAS  /tmp/ccHVO5Pq.s 			page 128
+ARM GAS  /tmp/ccXNbv3K.s 			page 128
 
 
  3991 000e 2E40     		ands	r6, r5
@@ -7678,7 +7678,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1411:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   {
  4031              		.loc 1 1411 3 is_stmt 1 view .LVU1148
 1411:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   {
-ARM GAS  /tmp/ccHVO5Pq.s 			page 129
+ARM GAS  /tmp/ccXNbv3K.s 			page 129
 
 
  4032              		.loc 1 1411 6 is_stmt 0 view .LVU1149
@@ -7738,7 +7738,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  4071              		.loc 1 1421 1 view .LVU1164
  4072 005a 70BD     		pop	{r4, r5, r6, pc}
  4073              	.LVL396:
-ARM GAS  /tmp/ccHVO5Pq.s 			page 130
+ARM GAS  /tmp/ccXNbv3K.s 			page 130
 
 
  4074              	.L195:
@@ -7798,7 +7798,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  4120              	.LVL401:
  4121              	.LFB69:
 1430:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   PCD_EPTypeDef *ep;
-ARM GAS  /tmp/ccHVO5Pq.s 			page 131
+ARM GAS  /tmp/ccXNbv3K.s 			page 131
 
 
  4122              		.loc 1 1430 1 is_stmt 1 view -0
@@ -7858,7 +7858,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  4164 0022 5233     		adds	r3, r3, #82
  4165 0024 FF33     		adds	r3, r3, #255
  4166 0026 0020     		movs	r0, #0
-ARM GAS  /tmp/ccHVO5Pq.s 			page 132
+ARM GAS  /tmp/ccXNbv3K.s 			page 132
 
 
  4167 0028 1870     		strb	r0, [r3]
@@ -7918,7 +7918,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  4205              	.LVL406:
 1449:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  4206              		.loc 1 1449 1 view .LVU1204
-ARM GAS  /tmp/ccHVO5Pq.s 			page 133
+ARM GAS  /tmp/ccXNbv3K.s 			page 133
 
 
  4207 004e 70BD     		pop	{r4, r5, r6, pc}
@@ -7978,7 +7978,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1461:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   PCD_EPTypeDef *ep;
  4254              		.loc 1 1461 1 is_stmt 0 view .LVU1214
  4255 0000 F8B5     		push	{r3, r4, r5, r6, r7, lr}
-ARM GAS  /tmp/ccHVO5Pq.s 			page 134
+ARM GAS  /tmp/ccXNbv3K.s 			page 134
 
 
  4256              	.LCFI14:
@@ -8038,7 +8038,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  4299              	.LVL415:
 1469:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   ep->is_in = 0U;
  4300              		.loc 1 1469 18 view .LVU1226
-ARM GAS  /tmp/ccHVO5Pq.s 			page 135
+ARM GAS  /tmp/ccXNbv3K.s 			page 135
 
 
  4301 002c 1360     		str	r3, [r2]
@@ -8098,7 +8098,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  4346              		@ link register save eliminated.
 1486:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** }
  4347              		.loc 1 1486 3 view .LVU1238
-ARM GAS  /tmp/ccHVO5Pq.s 			page 136
+ARM GAS  /tmp/ccXNbv3K.s 			page 136
 
 
 1486:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** }
@@ -8158,7 +8158,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  4396 0008 C0B5     		push	{r6, r7, lr}
  4397              	.LCFI16:
  4398              		.cfi_def_cfa_offset 32
-ARM GAS  /tmp/ccHVO5Pq.s 			page 137
+ARM GAS  /tmp/ccXNbv3K.s 			page 137
 
 
  4399              		.cfi_offset 8, -32
@@ -8218,7 +8218,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  4442              	.LVL427:
 1505:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   ep->xfer_len_db = len;
  4443              		.loc 1 1505 20 view .LVU1258
-ARM GAS  /tmp/ccHVO5Pq.s 			page 138
+ARM GAS  /tmp/ccXNbv3K.s 			page 138
 
 
  4444 003c 0B70     		strb	r3, [r1]
@@ -8278,7 +8278,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  4484              	.LFE72:
  4486              		.section	.text.HAL_PCD_EP_SetStall,"ax",%progbits
  4487              		.align	1
-ARM GAS  /tmp/ccHVO5Pq.s 			page 139
+ARM GAS  /tmp/ccXNbv3K.s 			page 139
 
 
  4488              		.global	HAL_PCD_EP_SetStall
@@ -8338,7 +8338,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  4531 0018 C118     		adds	r1, r0, r3
  4532 001a C900     		lsls	r1, r1, #3
  4533 001c 5131     		adds	r1, r1, #81
-ARM GAS  /tmp/ccHVO5Pq.s 			page 140
+ARM GAS  /tmp/ccXNbv3K.s 			page 140
 
 
  4534 001e FF31     		adds	r1, r1, #255
@@ -8398,7 +8398,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  4574              	.LVL437:
 1549:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
  4575              		.loc 1 1549 3 is_stmt 1 view .LVU1299
-ARM GAS  /tmp/ccHVO5Pq.s 			page 141
+ARM GAS  /tmp/ccXNbv3K.s 			page 141
 
 
 1549:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
@@ -8458,7 +8458,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  4617              	.LVL445:
  4618              	.L211:
 1545:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** 
-ARM GAS  /tmp/ccHVO5Pq.s 			page 142
+ARM GAS  /tmp/ccXNbv3K.s 			page 142
 
 
  4619              		.loc 1 1545 3 discriminator 1 view .LVU1313
@@ -8518,7 +8518,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  4665              		.loc 1 1576 5 is_stmt 1 view .LVU1323
 1576:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****     ep->is_in = 0U;
  4666              		.loc 1 1576 32 is_stmt 0 view .LVU1324
-ARM GAS  /tmp/ccHVO5Pq.s 			page 143
+ARM GAS  /tmp/ccXNbv3K.s 			page 143
 
 
  4667 0016 0720     		movs	r0, #7
@@ -8578,7 +8578,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  4709 004a AD00     		lsls	r5, r5, #2
  4710 004c 0123     		movs	r3, #1
  4711 004e 6355     		strb	r3, [r4, r5]
-ARM GAS  /tmp/ccHVO5Pq.s 			page 144
+ARM GAS  /tmp/ccXNbv3K.s 			page 144
 
 
 1583:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   (void)USB_EPClearStall(hpcd->Instance, ep);
@@ -8638,7 +8638,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
 1572:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   }
  4750              		.loc 1 1572 15 is_stmt 0 view .LVU1353
  4751 006c 1218     		adds	r2, r2, r0
-ARM GAS  /tmp/ccHVO5Pq.s 			page 145
+ARM GAS  /tmp/ccXNbv3K.s 			page 145
 
 
  4752 006e D200     		lsls	r2, r2, #3
@@ -8698,7 +8698,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  4798 0004 002B     		cmp	r3, #0
  4799 0006 0BDB     		blt	.L223
 1607:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   }
-ARM GAS  /tmp/ccHVO5Pq.s 			page 146
+ARM GAS  /tmp/ccXNbv3K.s 			page 146
 
 
  4800              		.loc 1 1607 5 is_stmt 1 view .LVU1364
@@ -8758,7 +8758,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  4841              		.loc 1 1603 8 view .LVU1377
  4842 002e F3E7     		b	.L222
  4843              		.cfi_endproc
-ARM GAS  /tmp/ccHVO5Pq.s 			page 147
+ARM GAS  /tmp/ccXNbv3K.s 			page 147
 
 
  4844              	.LFE75:
@@ -8818,7 +8818,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  4889              	.LVL469:
 1632:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c ****   }
  4890              		.loc 1 1632 11 view .LVU1389
-ARM GAS  /tmp/ccHVO5Pq.s 			page 148
+ARM GAS  /tmp/ccXNbv3K.s 			page 148
 
 
  4891 001e FFF7FEFF 		bl	USB_FlushRxFifo
@@ -8878,7 +8878,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  4932              	.LFE76:
  4934              		.section	.text.HAL_PCD_ActivateRemoteWakeup,"ax",%progbits
  4935              		.align	1
-ARM GAS  /tmp/ccHVO5Pq.s 			page 149
+ARM GAS  /tmp/ccXNbv3K.s 			page 149
 
 
  4936              		.global	HAL_PCD_ActivateRemoteWakeup
@@ -8938,7 +8938,7 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  4985              		.cfi_offset 4, -8
  4986              		.cfi_offset 14, -4
 1657:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd.c **** }
-ARM GAS  /tmp/ccHVO5Pq.s 			page 150
+ARM GAS  /tmp/ccXNbv3K.s 			page 150
 
 
  4987              		.loc 1 1657 3 is_stmt 1 view .LVU1411
@@ -8998,101 +8998,101 @@ ARM GAS  /tmp/ccHVO5Pq.s 			page 1
  5036              		.file 4 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_def.h"
  5037              		.file 5 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_ll_usb.h"
  5038              		.file 6 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_pcd.h"
-ARM GAS  /tmp/ccHVO5Pq.s 			page 151
+ARM GAS  /tmp/ccXNbv3K.s 			page 151
 
 
  5039              		.file 7 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_pcd_ex.h"
-ARM GAS  /tmp/ccHVO5Pq.s 			page 152
+ARM GAS  /tmp/ccXNbv3K.s 			page 152
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32l0xx_hal_pcd.c
-     /tmp/ccHVO5Pq.s:19     .text.HAL_PCD_EP_DB_Receive:00000000 $t
-     /tmp/ccHVO5Pq.s:24     .text.HAL_PCD_EP_DB_Receive:00000000 HAL_PCD_EP_DB_Receive
-     /tmp/ccHVO5Pq.s:292    .text.HAL_PCD_EP_DB_Receive:000000f8 $d
-     /tmp/ccHVO5Pq.s:302    .text.HAL_PCD_MspInit:00000000 $t
-     /tmp/ccHVO5Pq.s:308    .text.HAL_PCD_MspInit:00000000 HAL_PCD_MspInit
-     /tmp/ccHVO5Pq.s:324    .text.HAL_PCD_Init:00000000 $t
-     /tmp/ccHVO5Pq.s:330    .text.HAL_PCD_Init:00000000 HAL_PCD_Init
-     /tmp/ccHVO5Pq.s:537    .text.HAL_PCD_Init:000000bc $d
-     /tmp/ccHVO5Pq.s:542    .text.HAL_PCD_MspDeInit:00000000 $t
-     /tmp/ccHVO5Pq.s:548    .text.HAL_PCD_MspDeInit:00000000 HAL_PCD_MspDeInit
-     /tmp/ccHVO5Pq.s:564    .text.HAL_PCD_DeInit:00000000 $t
-     /tmp/ccHVO5Pq.s:570    .text.HAL_PCD_DeInit:00000000 HAL_PCD_DeInit
-     /tmp/ccHVO5Pq.s:635    .text.HAL_PCD_DeInit:00000030 $d
-     /tmp/ccHVO5Pq.s:640    .text.HAL_PCD_Start:00000000 $t
-     /tmp/ccHVO5Pq.s:646    .text.HAL_PCD_Start:00000000 HAL_PCD_Start
-     /tmp/ccHVO5Pq.s:712    .text.HAL_PCD_Stop:00000000 $t
-     /tmp/ccHVO5Pq.s:718    .text.HAL_PCD_Stop:00000000 HAL_PCD_Stop
-     /tmp/ccHVO5Pq.s:784    .text.HAL_PCD_DataOutStageCallback:00000000 $t
-     /tmp/ccHVO5Pq.s:790    .text.HAL_PCD_DataOutStageCallback:00000000 HAL_PCD_DataOutStageCallback
-     /tmp/ccHVO5Pq.s:807    .text.HAL_PCD_DataInStageCallback:00000000 $t
-     /tmp/ccHVO5Pq.s:813    .text.HAL_PCD_DataInStageCallback:00000000 HAL_PCD_DataInStageCallback
-     /tmp/ccHVO5Pq.s:830    .text.HAL_PCD_EP_DB_Transmit:00000000 $t
-     /tmp/ccHVO5Pq.s:835    .text.HAL_PCD_EP_DB_Transmit:00000000 HAL_PCD_EP_DB_Transmit
-     /tmp/ccHVO5Pq.s:1632   .text.HAL_PCD_EP_DB_Transmit:000002b4 $d
-     /tmp/ccHVO5Pq.s:1642   .text.HAL_PCD_EP_DB_Transmit:000002d0 $t
-     /tmp/ccHVO5Pq.s:2025   .text.HAL_PCD_EP_DB_Transmit:00000418 $d
-     /tmp/ccHVO5Pq.s:2037   .text.HAL_PCD_SetupStageCallback:00000000 $t
-     /tmp/ccHVO5Pq.s:2043   .text.HAL_PCD_SetupStageCallback:00000000 HAL_PCD_SetupStageCallback
-     /tmp/ccHVO5Pq.s:2059   .text.PCD_EP_ISR_Handler:00000000 $t
-     /tmp/ccHVO5Pq.s:2064   .text.PCD_EP_ISR_Handler:00000000 PCD_EP_ISR_Handler
-     /tmp/ccHVO5Pq.s:2748   .text.PCD_EP_ISR_Handler:000002f4 $d
-     /tmp/ccHVO5Pq.s:2760   .text.PCD_EP_ISR_Handler:00000314 $t
-     /tmp/ccHVO5Pq.s:3221   .text.PCD_EP_ISR_Handler:00000538 $d
-     /tmp/ccHVO5Pq.s:3230   .text.HAL_PCD_SOFCallback:00000000 $t
-     /tmp/ccHVO5Pq.s:3236   .text.HAL_PCD_SOFCallback:00000000 HAL_PCD_SOFCallback
-     /tmp/ccHVO5Pq.s:3252   .text.HAL_PCD_ResetCallback:00000000 $t
-     /tmp/ccHVO5Pq.s:3258   .text.HAL_PCD_ResetCallback:00000000 HAL_PCD_ResetCallback
-     /tmp/ccHVO5Pq.s:3274   .text.HAL_PCD_SuspendCallback:00000000 $t
-     /tmp/ccHVO5Pq.s:3280   .text.HAL_PCD_SuspendCallback:00000000 HAL_PCD_SuspendCallback
-     /tmp/ccHVO5Pq.s:3296   .text.HAL_PCD_ResumeCallback:00000000 $t
-     /tmp/ccHVO5Pq.s:3302   .text.HAL_PCD_ResumeCallback:00000000 HAL_PCD_ResumeCallback
-     /tmp/ccHVO5Pq.s:3318   .text.HAL_PCD_ISOOUTIncompleteCallback:00000000 $t
-     /tmp/ccHVO5Pq.s:3324   .text.HAL_PCD_ISOOUTIncompleteCallback:00000000 HAL_PCD_ISOOUTIncompleteCallback
-     /tmp/ccHVO5Pq.s:3341   .text.HAL_PCD_ISOINIncompleteCallback:00000000 $t
-     /tmp/ccHVO5Pq.s:3347   .text.HAL_PCD_ISOINIncompleteCallback:00000000 HAL_PCD_ISOINIncompleteCallback
-     /tmp/ccHVO5Pq.s:3364   .text.HAL_PCD_ConnectCallback:00000000 $t
-     /tmp/ccHVO5Pq.s:3370   .text.HAL_PCD_ConnectCallback:00000000 HAL_PCD_ConnectCallback
-     /tmp/ccHVO5Pq.s:3386   .text.HAL_PCD_DisconnectCallback:00000000 $t
-     /tmp/ccHVO5Pq.s:3392   .text.HAL_PCD_DisconnectCallback:00000000 HAL_PCD_DisconnectCallback
-     /tmp/ccHVO5Pq.s:3408   .text.HAL_PCD_DevConnect:00000000 $t
-     /tmp/ccHVO5Pq.s:3414   .text.HAL_PCD_DevConnect:00000000 HAL_PCD_DevConnect
-     /tmp/ccHVO5Pq.s:3475   .text.HAL_PCD_DevDisconnect:00000000 $t
-     /tmp/ccHVO5Pq.s:3481   .text.HAL_PCD_DevDisconnect:00000000 HAL_PCD_DevDisconnect
-     /tmp/ccHVO5Pq.s:3542   .text.HAL_PCD_SetAddress:00000000 $t
-     /tmp/ccHVO5Pq.s:3548   .text.HAL_PCD_SetAddress:00000000 HAL_PCD_SetAddress
-ARM GAS  /tmp/ccHVO5Pq.s 			page 153
+     /tmp/ccXNbv3K.s:19     .text.HAL_PCD_EP_DB_Receive:00000000 $t
+     /tmp/ccXNbv3K.s:24     .text.HAL_PCD_EP_DB_Receive:00000000 HAL_PCD_EP_DB_Receive
+     /tmp/ccXNbv3K.s:292    .text.HAL_PCD_EP_DB_Receive:000000f8 $d
+     /tmp/ccXNbv3K.s:302    .text.HAL_PCD_MspInit:00000000 $t
+     /tmp/ccXNbv3K.s:308    .text.HAL_PCD_MspInit:00000000 HAL_PCD_MspInit
+     /tmp/ccXNbv3K.s:324    .text.HAL_PCD_Init:00000000 $t
+     /tmp/ccXNbv3K.s:330    .text.HAL_PCD_Init:00000000 HAL_PCD_Init
+     /tmp/ccXNbv3K.s:537    .text.HAL_PCD_Init:000000bc $d
+     /tmp/ccXNbv3K.s:542    .text.HAL_PCD_MspDeInit:00000000 $t
+     /tmp/ccXNbv3K.s:548    .text.HAL_PCD_MspDeInit:00000000 HAL_PCD_MspDeInit
+     /tmp/ccXNbv3K.s:564    .text.HAL_PCD_DeInit:00000000 $t
+     /tmp/ccXNbv3K.s:570    .text.HAL_PCD_DeInit:00000000 HAL_PCD_DeInit
+     /tmp/ccXNbv3K.s:635    .text.HAL_PCD_DeInit:00000030 $d
+     /tmp/ccXNbv3K.s:640    .text.HAL_PCD_Start:00000000 $t
+     /tmp/ccXNbv3K.s:646    .text.HAL_PCD_Start:00000000 HAL_PCD_Start
+     /tmp/ccXNbv3K.s:712    .text.HAL_PCD_Stop:00000000 $t
+     /tmp/ccXNbv3K.s:718    .text.HAL_PCD_Stop:00000000 HAL_PCD_Stop
+     /tmp/ccXNbv3K.s:784    .text.HAL_PCD_DataOutStageCallback:00000000 $t
+     /tmp/ccXNbv3K.s:790    .text.HAL_PCD_DataOutStageCallback:00000000 HAL_PCD_DataOutStageCallback
+     /tmp/ccXNbv3K.s:807    .text.HAL_PCD_DataInStageCallback:00000000 $t
+     /tmp/ccXNbv3K.s:813    .text.HAL_PCD_DataInStageCallback:00000000 HAL_PCD_DataInStageCallback
+     /tmp/ccXNbv3K.s:830    .text.HAL_PCD_EP_DB_Transmit:00000000 $t
+     /tmp/ccXNbv3K.s:835    .text.HAL_PCD_EP_DB_Transmit:00000000 HAL_PCD_EP_DB_Transmit
+     /tmp/ccXNbv3K.s:1632   .text.HAL_PCD_EP_DB_Transmit:000002b4 $d
+     /tmp/ccXNbv3K.s:1642   .text.HAL_PCD_EP_DB_Transmit:000002d0 $t
+     /tmp/ccXNbv3K.s:2025   .text.HAL_PCD_EP_DB_Transmit:00000418 $d
+     /tmp/ccXNbv3K.s:2037   .text.HAL_PCD_SetupStageCallback:00000000 $t
+     /tmp/ccXNbv3K.s:2043   .text.HAL_PCD_SetupStageCallback:00000000 HAL_PCD_SetupStageCallback
+     /tmp/ccXNbv3K.s:2059   .text.PCD_EP_ISR_Handler:00000000 $t
+     /tmp/ccXNbv3K.s:2064   .text.PCD_EP_ISR_Handler:00000000 PCD_EP_ISR_Handler
+     /tmp/ccXNbv3K.s:2748   .text.PCD_EP_ISR_Handler:000002f4 $d
+     /tmp/ccXNbv3K.s:2760   .text.PCD_EP_ISR_Handler:00000314 $t
+     /tmp/ccXNbv3K.s:3221   .text.PCD_EP_ISR_Handler:00000538 $d
+     /tmp/ccXNbv3K.s:3230   .text.HAL_PCD_SOFCallback:00000000 $t
+     /tmp/ccXNbv3K.s:3236   .text.HAL_PCD_SOFCallback:00000000 HAL_PCD_SOFCallback
+     /tmp/ccXNbv3K.s:3252   .text.HAL_PCD_ResetCallback:00000000 $t
+     /tmp/ccXNbv3K.s:3258   .text.HAL_PCD_ResetCallback:00000000 HAL_PCD_ResetCallback
+     /tmp/ccXNbv3K.s:3274   .text.HAL_PCD_SuspendCallback:00000000 $t
+     /tmp/ccXNbv3K.s:3280   .text.HAL_PCD_SuspendCallback:00000000 HAL_PCD_SuspendCallback
+     /tmp/ccXNbv3K.s:3296   .text.HAL_PCD_ResumeCallback:00000000 $t
+     /tmp/ccXNbv3K.s:3302   .text.HAL_PCD_ResumeCallback:00000000 HAL_PCD_ResumeCallback
+     /tmp/ccXNbv3K.s:3318   .text.HAL_PCD_ISOOUTIncompleteCallback:00000000 $t
+     /tmp/ccXNbv3K.s:3324   .text.HAL_PCD_ISOOUTIncompleteCallback:00000000 HAL_PCD_ISOOUTIncompleteCallback
+     /tmp/ccXNbv3K.s:3341   .text.HAL_PCD_ISOINIncompleteCallback:00000000 $t
+     /tmp/ccXNbv3K.s:3347   .text.HAL_PCD_ISOINIncompleteCallback:00000000 HAL_PCD_ISOINIncompleteCallback
+     /tmp/ccXNbv3K.s:3364   .text.HAL_PCD_ConnectCallback:00000000 $t
+     /tmp/ccXNbv3K.s:3370   .text.HAL_PCD_ConnectCallback:00000000 HAL_PCD_ConnectCallback
+     /tmp/ccXNbv3K.s:3386   .text.HAL_PCD_DisconnectCallback:00000000 $t
+     /tmp/ccXNbv3K.s:3392   .text.HAL_PCD_DisconnectCallback:00000000 HAL_PCD_DisconnectCallback
+     /tmp/ccXNbv3K.s:3408   .text.HAL_PCD_DevConnect:00000000 $t
+     /tmp/ccXNbv3K.s:3414   .text.HAL_PCD_DevConnect:00000000 HAL_PCD_DevConnect
+     /tmp/ccXNbv3K.s:3475   .text.HAL_PCD_DevDisconnect:00000000 $t
+     /tmp/ccXNbv3K.s:3481   .text.HAL_PCD_DevDisconnect:00000000 HAL_PCD_DevDisconnect
+     /tmp/ccXNbv3K.s:3542   .text.HAL_PCD_SetAddress:00000000 $t
+     /tmp/ccXNbv3K.s:3548   .text.HAL_PCD_SetAddress:00000000 HAL_PCD_SetAddress
+ARM GAS  /tmp/ccXNbv3K.s 			page 153
 
 
-     /tmp/ccHVO5Pq.s:3612   .text.HAL_PCD_IRQHandler:00000000 $t
-     /tmp/ccHVO5Pq.s:3618   .text.HAL_PCD_IRQHandler:00000000 HAL_PCD_IRQHandler
-     /tmp/ccHVO5Pq.s:3945   .text.HAL_PCD_IRQHandler:00000164 $d
-     /tmp/ccHVO5Pq.s:3956   .text.HAL_PCD_EP_Open:00000000 $t
-     /tmp/ccHVO5Pq.s:3962   .text.HAL_PCD_EP_Open:00000000 HAL_PCD_EP_Open
-     /tmp/ccHVO5Pq.s:4113   .text.HAL_PCD_EP_Close:00000000 $t
-     /tmp/ccHVO5Pq.s:4119   .text.HAL_PCD_EP_Close:00000000 HAL_PCD_EP_Close
-     /tmp/ccHVO5Pq.s:4241   .text.HAL_PCD_EP_Receive:00000000 $t
-     /tmp/ccHVO5Pq.s:4247   .text.HAL_PCD_EP_Receive:00000000 HAL_PCD_EP_Receive
-     /tmp/ccHVO5Pq.s:4333   .text.HAL_PCD_EP_GetRxCount:00000000 $t
-     /tmp/ccHVO5Pq.s:4339   .text.HAL_PCD_EP_GetRxCount:00000000 HAL_PCD_EP_GetRxCount
-     /tmp/ccHVO5Pq.s:4371   .text.HAL_PCD_EP_Transmit:00000000 $t
-     /tmp/ccHVO5Pq.s:4377   .text.HAL_PCD_EP_Transmit:00000000 HAL_PCD_EP_Transmit
-     /tmp/ccHVO5Pq.s:4487   .text.HAL_PCD_EP_SetStall:00000000 $t
-     /tmp/ccHVO5Pq.s:4493   .text.HAL_PCD_EP_SetStall:00000000 HAL_PCD_EP_SetStall
-     /tmp/ccHVO5Pq.s:4626   .text.HAL_PCD_EP_ClrStall:00000000 $t
-     /tmp/ccHVO5Pq.s:4632   .text.HAL_PCD_EP_ClrStall:00000000 HAL_PCD_EP_ClrStall
-     /tmp/ccHVO5Pq.s:4773   .text.HAL_PCD_EP_Abort:00000000 $t
-     /tmp/ccHVO5Pq.s:4779   .text.HAL_PCD_EP_Abort:00000000 HAL_PCD_EP_Abort
-     /tmp/ccHVO5Pq.s:4847   .text.HAL_PCD_EP_Flush:00000000 $t
-     /tmp/ccHVO5Pq.s:4853   .text.HAL_PCD_EP_Flush:00000000 HAL_PCD_EP_Flush
-     /tmp/ccHVO5Pq.s:4935   .text.HAL_PCD_ActivateRemoteWakeup:00000000 $t
-     /tmp/ccHVO5Pq.s:4941   .text.HAL_PCD_ActivateRemoteWakeup:00000000 HAL_PCD_ActivateRemoteWakeup
-     /tmp/ccHVO5Pq.s:4968   .text.HAL_PCD_DeActivateRemoteWakeup:00000000 $t
-     /tmp/ccHVO5Pq.s:4974   .text.HAL_PCD_DeActivateRemoteWakeup:00000000 HAL_PCD_DeActivateRemoteWakeup
-     /tmp/ccHVO5Pq.s:5001   .text.HAL_PCD_GetState:00000000 $t
-     /tmp/ccHVO5Pq.s:5007   .text.HAL_PCD_GetState:00000000 HAL_PCD_GetState
-     /tmp/ccHVO5Pq.s:5028   .text.HAL_PCD_GetState:00000008 $d
+     /tmp/ccXNbv3K.s:3612   .text.HAL_PCD_IRQHandler:00000000 $t
+     /tmp/ccXNbv3K.s:3618   .text.HAL_PCD_IRQHandler:00000000 HAL_PCD_IRQHandler
+     /tmp/ccXNbv3K.s:3945   .text.HAL_PCD_IRQHandler:00000164 $d
+     /tmp/ccXNbv3K.s:3956   .text.HAL_PCD_EP_Open:00000000 $t
+     /tmp/ccXNbv3K.s:3962   .text.HAL_PCD_EP_Open:00000000 HAL_PCD_EP_Open
+     /tmp/ccXNbv3K.s:4113   .text.HAL_PCD_EP_Close:00000000 $t
+     /tmp/ccXNbv3K.s:4119   .text.HAL_PCD_EP_Close:00000000 HAL_PCD_EP_Close
+     /tmp/ccXNbv3K.s:4241   .text.HAL_PCD_EP_Receive:00000000 $t
+     /tmp/ccXNbv3K.s:4247   .text.HAL_PCD_EP_Receive:00000000 HAL_PCD_EP_Receive
+     /tmp/ccXNbv3K.s:4333   .text.HAL_PCD_EP_GetRxCount:00000000 $t
+     /tmp/ccXNbv3K.s:4339   .text.HAL_PCD_EP_GetRxCount:00000000 HAL_PCD_EP_GetRxCount
+     /tmp/ccXNbv3K.s:4371   .text.HAL_PCD_EP_Transmit:00000000 $t
+     /tmp/ccXNbv3K.s:4377   .text.HAL_PCD_EP_Transmit:00000000 HAL_PCD_EP_Transmit
+     /tmp/ccXNbv3K.s:4487   .text.HAL_PCD_EP_SetStall:00000000 $t
+     /tmp/ccXNbv3K.s:4493   .text.HAL_PCD_EP_SetStall:00000000 HAL_PCD_EP_SetStall
+     /tmp/ccXNbv3K.s:4626   .text.HAL_PCD_EP_ClrStall:00000000 $t
+     /tmp/ccXNbv3K.s:4632   .text.HAL_PCD_EP_ClrStall:00000000 HAL_PCD_EP_ClrStall
+     /tmp/ccXNbv3K.s:4773   .text.HAL_PCD_EP_Abort:00000000 $t
+     /tmp/ccXNbv3K.s:4779   .text.HAL_PCD_EP_Abort:00000000 HAL_PCD_EP_Abort
+     /tmp/ccXNbv3K.s:4847   .text.HAL_PCD_EP_Flush:00000000 $t
+     /tmp/ccXNbv3K.s:4853   .text.HAL_PCD_EP_Flush:00000000 HAL_PCD_EP_Flush
+     /tmp/ccXNbv3K.s:4935   .text.HAL_PCD_ActivateRemoteWakeup:00000000 $t
+     /tmp/ccXNbv3K.s:4941   .text.HAL_PCD_ActivateRemoteWakeup:00000000 HAL_PCD_ActivateRemoteWakeup
+     /tmp/ccXNbv3K.s:4968   .text.HAL_PCD_DeActivateRemoteWakeup:00000000 $t
+     /tmp/ccXNbv3K.s:4974   .text.HAL_PCD_DeActivateRemoteWakeup:00000000 HAL_PCD_DeActivateRemoteWakeup
+     /tmp/ccXNbv3K.s:5001   .text.HAL_PCD_GetState:00000000 $t
+     /tmp/ccXNbv3K.s:5007   .text.HAL_PCD_GetState:00000000 HAL_PCD_GetState
+     /tmp/ccXNbv3K.s:5028   .text.HAL_PCD_GetState:00000008 $d
 
 UNDEFINED SYMBOLS
 USB_ReadPMA

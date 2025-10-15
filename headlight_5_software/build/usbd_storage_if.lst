@@ -1,4 +1,4 @@
-ARM GAS  /tmp/ccuRVqiK.s 			page 1
+ARM GAS  /tmp/ccI6s9aR.s 			page 1
 
 
    1              		.cpu cortex-m0plus
@@ -58,7 +58,7 @@ ARM GAS  /tmp/ccuRVqiK.s 			page 1
   30:USB_DEVICE/App/usbd_storage_if.c **** /* Private macro -------------------------------------------------------------*/
   31:USB_DEVICE/App/usbd_storage_if.c **** 
   32:USB_DEVICE/App/usbd_storage_if.c **** /* USER CODE BEGIN PV */
-ARM GAS  /tmp/ccuRVqiK.s 			page 2
+ARM GAS  /tmp/ccI6s9aR.s 			page 2
 
 
   33:USB_DEVICE/App/usbd_storage_if.c **** /* Private variables ---------------------------------------------------------*/
@@ -118,7 +118,7 @@ ARM GAS  /tmp/ccuRVqiK.s 			page 1
   87:USB_DEVICE/App/usbd_storage_if.c ****   * @}
   88:USB_DEVICE/App/usbd_storage_if.c ****   */
   89:USB_DEVICE/App/usbd_storage_if.c **** 
-ARM GAS  /tmp/ccuRVqiK.s 			page 3
+ARM GAS  /tmp/ccI6s9aR.s 			page 3
 
 
   90:USB_DEVICE/App/usbd_storage_if.c **** /** @defgroup USBD_STORAGE_Private_Variables
@@ -178,7 +178,7 @@ ARM GAS  /tmp/ccuRVqiK.s 			page 1
  144:USB_DEVICE/App/usbd_storage_if.c **** static int8_t STORAGE_GetCapacity_FS(uint8_t lun, uint32_t *block_num, uint16_t *block_size);
  145:USB_DEVICE/App/usbd_storage_if.c **** static int8_t STORAGE_IsReady_FS(uint8_t lun);
  146:USB_DEVICE/App/usbd_storage_if.c **** static int8_t STORAGE_IsWriteProtected_FS(uint8_t lun);
-ARM GAS  /tmp/ccuRVqiK.s 			page 4
+ARM GAS  /tmp/ccI6s9aR.s 			page 4
 
 
  147:USB_DEVICE/App/usbd_storage_if.c **** static int8_t STORAGE_Read_FS(uint8_t lun, uint8_t *buf, uint32_t blk_addr, uint16_t blk_len);
@@ -238,7 +238,7 @@ ARM GAS  /tmp/ccuRVqiK.s 			page 1
   46              		.thumb_func
   48              	STORAGE_GetCapacity_FS:
   49              	.LVL2:
-ARM GAS  /tmp/ccuRVqiK.s 			page 5
+ARM GAS  /tmp/ccI6s9aR.s 			page 5
 
 
   50              	.LFB51:
@@ -298,7 +298,7 @@ ARM GAS  /tmp/ccuRVqiK.s 			page 1
  204:USB_DEVICE/App/usbd_storage_if.c ****   */
  205:USB_DEVICE/App/usbd_storage_if.c **** int8_t STORAGE_IsReady_FS(uint8_t lun)
  206:USB_DEVICE/App/usbd_storage_if.c **** {
-ARM GAS  /tmp/ccuRVqiK.s 			page 6
+ARM GAS  /tmp/ccI6s9aR.s 			page 6
 
 
   85              		.loc 1 206 1 is_stmt 1 view -0
@@ -358,7 +358,7 @@ ARM GAS  /tmp/ccuRVqiK.s 			page 1
  126              		.syntax unified
  127              		.code	16
  128              		.thumb_func
-ARM GAS  /tmp/ccuRVqiK.s 			page 7
+ARM GAS  /tmp/ccI6s9aR.s 			page 7
 
 
  130              	STORAGE_Read_FS:
@@ -418,7 +418,7 @@ ARM GAS  /tmp/ccuRVqiK.s 			page 1
  246:USB_DEVICE/App/usbd_storage_if.c **** }
  163              		.loc 1 246 1 is_stmt 0 view .LVU26
  164 0000 0020     		movs	r0, #0
-ARM GAS  /tmp/ccuRVqiK.s 			page 8
+ARM GAS  /tmp/ccI6s9aR.s 			page 8
 
 
  165              	.LVL11:
@@ -478,7 +478,7 @@ ARM GAS  /tmp/ccuRVqiK.s 			page 1
  213      1F000000 
  213      53544D20 
  213      20202020 
-ARM GAS  /tmp/ccuRVqiK.s 			page 9
+ARM GAS  /tmp/ccI6s9aR.s 			page 9
 
 
  213      50726F64 
@@ -491,28 +491,28 @@ ARM GAS  /tmp/ccuRVqiK.s 			page 1
  218              		.file 3 "Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc/usbd_msc.h"
  219              		.file 4 "USB_DEVICE/App/usbd_storage_if.h"
  220              		.file 5 "Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_def.h"
-ARM GAS  /tmp/ccuRVqiK.s 			page 10
+ARM GAS  /tmp/ccI6s9aR.s 			page 10
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 usbd_storage_if.c
-     /tmp/ccuRVqiK.s:19     .text.STORAGE_Init_FS:00000000 $t
-     /tmp/ccuRVqiK.s:24     .text.STORAGE_Init_FS:00000000 STORAGE_Init_FS
-     /tmp/ccuRVqiK.s:43     .text.STORAGE_GetCapacity_FS:00000000 $t
-     /tmp/ccuRVqiK.s:48     .text.STORAGE_GetCapacity_FS:00000000 STORAGE_GetCapacity_FS
-     /tmp/ccuRVqiK.s:77     .text.STORAGE_IsReady_FS:00000000 $t
-     /tmp/ccuRVqiK.s:82     .text.STORAGE_IsReady_FS:00000000 STORAGE_IsReady_FS
-     /tmp/ccuRVqiK.s:101    .text.STORAGE_IsWriteProtected_FS:00000000 $t
-     /tmp/ccuRVqiK.s:106    .text.STORAGE_IsWriteProtected_FS:00000000 STORAGE_IsWriteProtected_FS
-     /tmp/ccuRVqiK.s:125    .text.STORAGE_Read_FS:00000000 $t
-     /tmp/ccuRVqiK.s:130    .text.STORAGE_Read_FS:00000000 STORAGE_Read_FS
-     /tmp/ccuRVqiK.s:149    .text.STORAGE_Write_FS:00000000 $t
-     /tmp/ccuRVqiK.s:154    .text.STORAGE_Write_FS:00000000 STORAGE_Write_FS
-     /tmp/ccuRVqiK.s:173    .text.STORAGE_GetMaxLun_FS:00000000 $t
-     /tmp/ccuRVqiK.s:178    .text.STORAGE_GetMaxLun_FS:00000000 STORAGE_GetMaxLun_FS
-     /tmp/ccuRVqiK.s:198    .data.USBD_Storage_Interface_fops_FS:00000000 USBD_Storage_Interface_fops_FS
-     /tmp/ccuRVqiK.s:195    .data.USBD_Storage_Interface_fops_FS:00000000 $d
-     /tmp/ccuRVqiK.s:212    .rodata.STORAGE_Inquirydata_FS:00000000 STORAGE_Inquirydata_FS
-     /tmp/ccuRVqiK.s:209    .rodata.STORAGE_Inquirydata_FS:00000000 $d
+     /tmp/ccI6s9aR.s:19     .text.STORAGE_Init_FS:00000000 $t
+     /tmp/ccI6s9aR.s:24     .text.STORAGE_Init_FS:00000000 STORAGE_Init_FS
+     /tmp/ccI6s9aR.s:43     .text.STORAGE_GetCapacity_FS:00000000 $t
+     /tmp/ccI6s9aR.s:48     .text.STORAGE_GetCapacity_FS:00000000 STORAGE_GetCapacity_FS
+     /tmp/ccI6s9aR.s:77     .text.STORAGE_IsReady_FS:00000000 $t
+     /tmp/ccI6s9aR.s:82     .text.STORAGE_IsReady_FS:00000000 STORAGE_IsReady_FS
+     /tmp/ccI6s9aR.s:101    .text.STORAGE_IsWriteProtected_FS:00000000 $t
+     /tmp/ccI6s9aR.s:106    .text.STORAGE_IsWriteProtected_FS:00000000 STORAGE_IsWriteProtected_FS
+     /tmp/ccI6s9aR.s:125    .text.STORAGE_Read_FS:00000000 $t
+     /tmp/ccI6s9aR.s:130    .text.STORAGE_Read_FS:00000000 STORAGE_Read_FS
+     /tmp/ccI6s9aR.s:149    .text.STORAGE_Write_FS:00000000 $t
+     /tmp/ccI6s9aR.s:154    .text.STORAGE_Write_FS:00000000 STORAGE_Write_FS
+     /tmp/ccI6s9aR.s:173    .text.STORAGE_GetMaxLun_FS:00000000 $t
+     /tmp/ccI6s9aR.s:178    .text.STORAGE_GetMaxLun_FS:00000000 STORAGE_GetMaxLun_FS
+     /tmp/ccI6s9aR.s:198    .data.USBD_Storage_Interface_fops_FS:00000000 USBD_Storage_Interface_fops_FS
+     /tmp/ccI6s9aR.s:195    .data.USBD_Storage_Interface_fops_FS:00000000 $d
+     /tmp/ccI6s9aR.s:212    .rodata.STORAGE_Inquirydata_FS:00000000 STORAGE_Inquirydata_FS
+     /tmp/ccI6s9aR.s:209    .rodata.STORAGE_Inquirydata_FS:00000000 $d
 
 NO UNDEFINED SYMBOLS
