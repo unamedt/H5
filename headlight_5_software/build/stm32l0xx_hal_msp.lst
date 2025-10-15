@@ -1,0 +1,707 @@
+ARM GAS  /tmp/ccV7CYRG.s 			page 1
+
+
+   1              		.cpu cortex-m0plus
+   2              		.arch armv6s-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 1
+  11              		.eabi_attribute 34, 0
+  12              		.eabi_attribute 18, 4
+  13              		.file	"stm32l0xx_hal_msp.c"
+  14              		.text
+  15              	.Ltext0:
+  16              		.cfi_sections	.debug_frame
+  17              		.file 1 "Core/Src/stm32l0xx_hal_msp.c"
+  18              		.section	.text.HAL_MspInit,"ax",%progbits
+  19              		.align	1
+  20              		.global	HAL_MspInit
+  21              		.syntax unified
+  22              		.code	16
+  23              		.thumb_func
+  25              	HAL_MspInit:
+  26              	.LFB47:
+   1:Core/Src/stm32l0xx_hal_msp.c **** /* USER CODE BEGIN Header */
+   2:Core/Src/stm32l0xx_hal_msp.c **** /**
+   3:Core/Src/stm32l0xx_hal_msp.c ****   ******************************************************************************
+   4:Core/Src/stm32l0xx_hal_msp.c ****   * @file         stm32l0xx_hal_msp.c
+   5:Core/Src/stm32l0xx_hal_msp.c ****   * @brief        This file provides code for the MSP Initialization
+   6:Core/Src/stm32l0xx_hal_msp.c ****   *               and de-Initialization codes.
+   7:Core/Src/stm32l0xx_hal_msp.c ****   ******************************************************************************
+   8:Core/Src/stm32l0xx_hal_msp.c ****   * @attention
+   9:Core/Src/stm32l0xx_hal_msp.c ****   *
+  10:Core/Src/stm32l0xx_hal_msp.c ****   * Copyright (c) 2025 STMicroelectronics.
+  11:Core/Src/stm32l0xx_hal_msp.c ****   * All rights reserved.
+  12:Core/Src/stm32l0xx_hal_msp.c ****   *
+  13:Core/Src/stm32l0xx_hal_msp.c ****   * This software is licensed under terms that can be found in the LICENSE file
+  14:Core/Src/stm32l0xx_hal_msp.c ****   * in the root directory of this software component.
+  15:Core/Src/stm32l0xx_hal_msp.c ****   * If no LICENSE file comes with this software, it is provided AS-IS.
+  16:Core/Src/stm32l0xx_hal_msp.c ****   *
+  17:Core/Src/stm32l0xx_hal_msp.c ****   ******************************************************************************
+  18:Core/Src/stm32l0xx_hal_msp.c ****   */
+  19:Core/Src/stm32l0xx_hal_msp.c **** /* USER CODE END Header */
+  20:Core/Src/stm32l0xx_hal_msp.c **** 
+  21:Core/Src/stm32l0xx_hal_msp.c **** /* Includes ------------------------------------------------------------------*/
+  22:Core/Src/stm32l0xx_hal_msp.c **** #include "main.h"
+  23:Core/Src/stm32l0xx_hal_msp.c **** /* USER CODE BEGIN Includes */
+  24:Core/Src/stm32l0xx_hal_msp.c **** 
+  25:Core/Src/stm32l0xx_hal_msp.c **** /* USER CODE END Includes */
+  26:Core/Src/stm32l0xx_hal_msp.c **** 
+  27:Core/Src/stm32l0xx_hal_msp.c **** /* Private typedef -----------------------------------------------------------*/
+  28:Core/Src/stm32l0xx_hal_msp.c **** /* USER CODE BEGIN TD */
+  29:Core/Src/stm32l0xx_hal_msp.c **** 
+  30:Core/Src/stm32l0xx_hal_msp.c **** /* USER CODE END TD */
+  31:Core/Src/stm32l0xx_hal_msp.c **** 
+  32:Core/Src/stm32l0xx_hal_msp.c **** /* Private define ------------------------------------------------------------*/
+ARM GAS  /tmp/ccV7CYRG.s 			page 2
+
+
+  33:Core/Src/stm32l0xx_hal_msp.c **** /* USER CODE BEGIN Define */
+  34:Core/Src/stm32l0xx_hal_msp.c **** 
+  35:Core/Src/stm32l0xx_hal_msp.c **** /* USER CODE END Define */
+  36:Core/Src/stm32l0xx_hal_msp.c **** 
+  37:Core/Src/stm32l0xx_hal_msp.c **** /* Private macro -------------------------------------------------------------*/
+  38:Core/Src/stm32l0xx_hal_msp.c **** /* USER CODE BEGIN Macro */
+  39:Core/Src/stm32l0xx_hal_msp.c **** 
+  40:Core/Src/stm32l0xx_hal_msp.c **** /* USER CODE END Macro */
+  41:Core/Src/stm32l0xx_hal_msp.c **** 
+  42:Core/Src/stm32l0xx_hal_msp.c **** /* Private variables ---------------------------------------------------------*/
+  43:Core/Src/stm32l0xx_hal_msp.c **** /* USER CODE BEGIN PV */
+  44:Core/Src/stm32l0xx_hal_msp.c **** 
+  45:Core/Src/stm32l0xx_hal_msp.c **** /* USER CODE END PV */
+  46:Core/Src/stm32l0xx_hal_msp.c **** 
+  47:Core/Src/stm32l0xx_hal_msp.c **** /* Private function prototypes -----------------------------------------------*/
+  48:Core/Src/stm32l0xx_hal_msp.c **** /* USER CODE BEGIN PFP */
+  49:Core/Src/stm32l0xx_hal_msp.c **** 
+  50:Core/Src/stm32l0xx_hal_msp.c **** /* USER CODE END PFP */
+  51:Core/Src/stm32l0xx_hal_msp.c **** 
+  52:Core/Src/stm32l0xx_hal_msp.c **** /* External functions --------------------------------------------------------*/
+  53:Core/Src/stm32l0xx_hal_msp.c **** /* USER CODE BEGIN ExternalFunctions */
+  54:Core/Src/stm32l0xx_hal_msp.c **** 
+  55:Core/Src/stm32l0xx_hal_msp.c **** /* USER CODE END ExternalFunctions */
+  56:Core/Src/stm32l0xx_hal_msp.c **** 
+  57:Core/Src/stm32l0xx_hal_msp.c **** /* USER CODE BEGIN 0 */
+  58:Core/Src/stm32l0xx_hal_msp.c **** 
+  59:Core/Src/stm32l0xx_hal_msp.c **** /* USER CODE END 0 */
+  60:Core/Src/stm32l0xx_hal_msp.c **** 
+  61:Core/Src/stm32l0xx_hal_msp.c **** void HAL_TIM_MspPostInit(TIM_HandleTypeDef *htim);
+  62:Core/Src/stm32l0xx_hal_msp.c ****                     /**
+  63:Core/Src/stm32l0xx_hal_msp.c ****   * Initializes the Global MSP.
+  64:Core/Src/stm32l0xx_hal_msp.c ****   */
+  65:Core/Src/stm32l0xx_hal_msp.c **** void HAL_MspInit(void)
+  66:Core/Src/stm32l0xx_hal_msp.c **** {
+  27              		.loc 1 66 1 view -0
+  28              		.cfi_startproc
+  29              		@ args = 0, pretend = 0, frame = 0
+  30              		@ frame_needed = 0, uses_anonymous_args = 0
+  31              		@ link register save eliminated.
+  67:Core/Src/stm32l0xx_hal_msp.c **** 
+  68:Core/Src/stm32l0xx_hal_msp.c ****   /* USER CODE BEGIN MspInit 0 */
+  69:Core/Src/stm32l0xx_hal_msp.c **** 
+  70:Core/Src/stm32l0xx_hal_msp.c ****   /* USER CODE END MspInit 0 */
+  71:Core/Src/stm32l0xx_hal_msp.c **** 
+  72:Core/Src/stm32l0xx_hal_msp.c ****   __HAL_RCC_SYSCFG_CLK_ENABLE();
+  32              		.loc 1 72 3 view .LVU1
+  33 0000 054B     		ldr	r3, .L2
+  34 0002 5A6B     		ldr	r2, [r3, #52]
+  35 0004 0121     		movs	r1, #1
+  36 0006 0A43     		orrs	r2, r1
+  37 0008 5A63     		str	r2, [r3, #52]
+  73:Core/Src/stm32l0xx_hal_msp.c ****   __HAL_RCC_PWR_CLK_ENABLE();
+  38              		.loc 1 73 3 view .LVU2
+  39 000a 996B     		ldr	r1, [r3, #56]
+  40 000c 8022     		movs	r2, #128
+  41 000e 5205     		lsls	r2, r2, #21
+  42 0010 0A43     		orrs	r2, r1
+ARM GAS  /tmp/ccV7CYRG.s 			page 3
+
+
+  43 0012 9A63     		str	r2, [r3, #56]
+  74:Core/Src/stm32l0xx_hal_msp.c **** 
+  75:Core/Src/stm32l0xx_hal_msp.c ****   /* System interrupt init*/
+  76:Core/Src/stm32l0xx_hal_msp.c **** 
+  77:Core/Src/stm32l0xx_hal_msp.c ****   /* USER CODE BEGIN MspInit 1 */
+  78:Core/Src/stm32l0xx_hal_msp.c **** 
+  79:Core/Src/stm32l0xx_hal_msp.c ****   /* USER CODE END MspInit 1 */
+  80:Core/Src/stm32l0xx_hal_msp.c **** }
+  44              		.loc 1 80 1 is_stmt 0 view .LVU3
+  45              		@ sp needed
+  46 0014 7047     		bx	lr
+  47              	.L3:
+  48 0016 C046     		.align	2
+  49              	.L2:
+  50 0018 00100240 		.word	1073876992
+  51              		.cfi_endproc
+  52              	.LFE47:
+  54              		.section	.text.HAL_ADC_MspInit,"ax",%progbits
+  55              		.align	1
+  56              		.global	HAL_ADC_MspInit
+  57              		.syntax unified
+  58              		.code	16
+  59              		.thumb_func
+  61              	HAL_ADC_MspInit:
+  62              	.LVL0:
+  63              	.LFB48:
+  81:Core/Src/stm32l0xx_hal_msp.c **** 
+  82:Core/Src/stm32l0xx_hal_msp.c **** /**
+  83:Core/Src/stm32l0xx_hal_msp.c ****   * @brief ADC MSP Initialization
+  84:Core/Src/stm32l0xx_hal_msp.c ****   * This function configures the hardware resources used in this example
+  85:Core/Src/stm32l0xx_hal_msp.c ****   * @param hadc: ADC handle pointer
+  86:Core/Src/stm32l0xx_hal_msp.c ****   * @retval None
+  87:Core/Src/stm32l0xx_hal_msp.c ****   */
+  88:Core/Src/stm32l0xx_hal_msp.c **** void HAL_ADC_MspInit(ADC_HandleTypeDef* hadc)
+  89:Core/Src/stm32l0xx_hal_msp.c **** {
+  64              		.loc 1 89 1 is_stmt 1 view -0
+  65              		.cfi_startproc
+  66              		@ args = 0, pretend = 0, frame = 24
+  67              		@ frame_needed = 0, uses_anonymous_args = 0
+  68              		.loc 1 89 1 is_stmt 0 view .LVU5
+  69 0000 10B5     		push	{r4, lr}
+  70              	.LCFI0:
+  71              		.cfi_def_cfa_offset 8
+  72              		.cfi_offset 4, -8
+  73              		.cfi_offset 14, -4
+  74 0002 86B0     		sub	sp, sp, #24
+  75              	.LCFI1:
+  76              		.cfi_def_cfa_offset 32
+  77 0004 0400     		movs	r4, r0
+  90:Core/Src/stm32l0xx_hal_msp.c ****   GPIO_InitTypeDef GPIO_InitStruct = {0};
+  78              		.loc 1 90 3 is_stmt 1 view .LVU6
+  79              		.loc 1 90 20 is_stmt 0 view .LVU7
+  80 0006 1422     		movs	r2, #20
+  81 0008 0021     		movs	r1, #0
+  82 000a 01A8     		add	r0, sp, #4
+  83              	.LVL1:
+  84              		.loc 1 90 20 view .LVU8
+ARM GAS  /tmp/ccV7CYRG.s 			page 4
+
+
+  85 000c FFF7FEFF 		bl	memset
+  86              	.LVL2:
+  91:Core/Src/stm32l0xx_hal_msp.c ****   if(hadc->Instance==ADC1)
+  87              		.loc 1 91 3 is_stmt 1 view .LVU9
+  88              		.loc 1 91 10 is_stmt 0 view .LVU10
+  89 0010 2268     		ldr	r2, [r4]
+  90              		.loc 1 91 5 view .LVU11
+  91 0012 0E4B     		ldr	r3, .L7
+  92 0014 9A42     		cmp	r2, r3
+  93 0016 01D0     		beq	.L6
+  94              	.L4:
+  92:Core/Src/stm32l0xx_hal_msp.c ****   {
+  93:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE BEGIN ADC1_MspInit 0 */
+  94:Core/Src/stm32l0xx_hal_msp.c **** 
+  95:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE END ADC1_MspInit 0 */
+  96:Core/Src/stm32l0xx_hal_msp.c ****     /* Peripheral clock enable */
+  97:Core/Src/stm32l0xx_hal_msp.c ****     __HAL_RCC_ADC1_CLK_ENABLE();
+  98:Core/Src/stm32l0xx_hal_msp.c **** 
+  99:Core/Src/stm32l0xx_hal_msp.c ****     __HAL_RCC_GPIOA_CLK_ENABLE();
+ 100:Core/Src/stm32l0xx_hal_msp.c ****     /**ADC GPIO Configuration
+ 101:Core/Src/stm32l0xx_hal_msp.c ****     PA0     ------> ADC_IN0
+ 102:Core/Src/stm32l0xx_hal_msp.c ****     PA1     ------> ADC_IN1
+ 103:Core/Src/stm32l0xx_hal_msp.c ****     PA2     ------> ADC_IN2
+ 104:Core/Src/stm32l0xx_hal_msp.c ****     */
+ 105:Core/Src/stm32l0xx_hal_msp.c ****     GPIO_InitStruct.Pin = SENS_VBAT_Pin|SENS_PHOTO_Pin|SENS_T_Pin;
+ 106:Core/Src/stm32l0xx_hal_msp.c ****     GPIO_InitStruct.Mode = GPIO_MODE_ANALOG;
+ 107:Core/Src/stm32l0xx_hal_msp.c ****     GPIO_InitStruct.Pull = GPIO_NOPULL;
+ 108:Core/Src/stm32l0xx_hal_msp.c ****     HAL_GPIO_Init(GPIOA, &GPIO_InitStruct);
+ 109:Core/Src/stm32l0xx_hal_msp.c **** 
+ 110:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE BEGIN ADC1_MspInit 1 */
+ 111:Core/Src/stm32l0xx_hal_msp.c **** 
+ 112:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE END ADC1_MspInit 1 */
+ 113:Core/Src/stm32l0xx_hal_msp.c **** 
+ 114:Core/Src/stm32l0xx_hal_msp.c ****   }
+ 115:Core/Src/stm32l0xx_hal_msp.c **** 
+ 116:Core/Src/stm32l0xx_hal_msp.c **** }
+  95              		.loc 1 116 1 view .LVU12
+  96 0018 06B0     		add	sp, sp, #24
+  97              		@ sp needed
+  98              	.LVL3:
+  99              		.loc 1 116 1 view .LVU13
+ 100 001a 10BD     		pop	{r4, pc}
+ 101              	.LVL4:
+ 102              	.L6:
+  97:Core/Src/stm32l0xx_hal_msp.c **** 
+ 103              		.loc 1 97 5 is_stmt 1 view .LVU14
+ 104 001c 0C4B     		ldr	r3, .L7+4
+ 105 001e 596B     		ldr	r1, [r3, #52]
+ 106 0020 8022     		movs	r2, #128
+ 107 0022 9200     		lsls	r2, r2, #2
+ 108 0024 0A43     		orrs	r2, r1
+ 109 0026 5A63     		str	r2, [r3, #52]
+  99:Core/Src/stm32l0xx_hal_msp.c ****     /**ADC GPIO Configuration
+ 110              		.loc 1 99 5 view .LVU15
+ 111              	.LBB2:
+  99:Core/Src/stm32l0xx_hal_msp.c ****     /**ADC GPIO Configuration
+ 112              		.loc 1 99 5 view .LVU16
+ARM GAS  /tmp/ccV7CYRG.s 			page 5
+
+
+  99:Core/Src/stm32l0xx_hal_msp.c ****     /**ADC GPIO Configuration
+ 113              		.loc 1 99 5 view .LVU17
+ 114 0028 D96A     		ldr	r1, [r3, #44]
+ 115 002a 0122     		movs	r2, #1
+ 116 002c 1143     		orrs	r1, r2
+ 117 002e D962     		str	r1, [r3, #44]
+  99:Core/Src/stm32l0xx_hal_msp.c ****     /**ADC GPIO Configuration
+ 118              		.loc 1 99 5 view .LVU18
+ 119 0030 DB6A     		ldr	r3, [r3, #44]
+ 120 0032 1A40     		ands	r2, r3
+ 121 0034 0092     		str	r2, [sp]
+  99:Core/Src/stm32l0xx_hal_msp.c ****     /**ADC GPIO Configuration
+ 122              		.loc 1 99 5 view .LVU19
+ 123 0036 009B     		ldr	r3, [sp]
+ 124              	.LBE2:
+  99:Core/Src/stm32l0xx_hal_msp.c ****     /**ADC GPIO Configuration
+ 125              		.loc 1 99 5 view .LVU20
+ 105:Core/Src/stm32l0xx_hal_msp.c ****     GPIO_InitStruct.Mode = GPIO_MODE_ANALOG;
+ 126              		.loc 1 105 5 view .LVU21
+ 105:Core/Src/stm32l0xx_hal_msp.c ****     GPIO_InitStruct.Mode = GPIO_MODE_ANALOG;
+ 127              		.loc 1 105 25 is_stmt 0 view .LVU22
+ 128 0038 0723     		movs	r3, #7
+ 129 003a 0193     		str	r3, [sp, #4]
+ 106:Core/Src/stm32l0xx_hal_msp.c ****     GPIO_InitStruct.Pull = GPIO_NOPULL;
+ 130              		.loc 1 106 5 is_stmt 1 view .LVU23
+ 106:Core/Src/stm32l0xx_hal_msp.c ****     GPIO_InitStruct.Pull = GPIO_NOPULL;
+ 131              		.loc 1 106 26 is_stmt 0 view .LVU24
+ 132 003c 043B     		subs	r3, r3, #4
+ 133 003e 0293     		str	r3, [sp, #8]
+ 107:Core/Src/stm32l0xx_hal_msp.c ****     HAL_GPIO_Init(GPIOA, &GPIO_InitStruct);
+ 134              		.loc 1 107 5 is_stmt 1 view .LVU25
+ 108:Core/Src/stm32l0xx_hal_msp.c **** 
+ 135              		.loc 1 108 5 view .LVU26
+ 136 0040 A020     		movs	r0, #160
+ 137 0042 01A9     		add	r1, sp, #4
+ 138 0044 C005     		lsls	r0, r0, #23
+ 139 0046 FFF7FEFF 		bl	HAL_GPIO_Init
+ 140              	.LVL5:
+ 141              		.loc 1 116 1 is_stmt 0 view .LVU27
+ 142 004a E5E7     		b	.L4
+ 143              	.L8:
+ 144              		.align	2
+ 145              	.L7:
+ 146 004c 00240140 		.word	1073816576
+ 147 0050 00100240 		.word	1073876992
+ 148              		.cfi_endproc
+ 149              	.LFE48:
+ 151              		.section	.text.HAL_ADC_MspDeInit,"ax",%progbits
+ 152              		.align	1
+ 153              		.global	HAL_ADC_MspDeInit
+ 154              		.syntax unified
+ 155              		.code	16
+ 156              		.thumb_func
+ 158              	HAL_ADC_MspDeInit:
+ 159              	.LVL6:
+ 160              	.LFB49:
+ 117:Core/Src/stm32l0xx_hal_msp.c **** 
+ARM GAS  /tmp/ccV7CYRG.s 			page 6
+
+
+ 118:Core/Src/stm32l0xx_hal_msp.c **** /**
+ 119:Core/Src/stm32l0xx_hal_msp.c ****   * @brief ADC MSP De-Initialization
+ 120:Core/Src/stm32l0xx_hal_msp.c ****   * This function freeze the hardware resources used in this example
+ 121:Core/Src/stm32l0xx_hal_msp.c ****   * @param hadc: ADC handle pointer
+ 122:Core/Src/stm32l0xx_hal_msp.c ****   * @retval None
+ 123:Core/Src/stm32l0xx_hal_msp.c ****   */
+ 124:Core/Src/stm32l0xx_hal_msp.c **** void HAL_ADC_MspDeInit(ADC_HandleTypeDef* hadc)
+ 125:Core/Src/stm32l0xx_hal_msp.c **** {
+ 161              		.loc 1 125 1 is_stmt 1 view -0
+ 162              		.cfi_startproc
+ 163              		@ args = 0, pretend = 0, frame = 0
+ 164              		@ frame_needed = 0, uses_anonymous_args = 0
+ 165              		.loc 1 125 1 is_stmt 0 view .LVU29
+ 166 0000 10B5     		push	{r4, lr}
+ 167              	.LCFI2:
+ 168              		.cfi_def_cfa_offset 8
+ 169              		.cfi_offset 4, -8
+ 170              		.cfi_offset 14, -4
+ 126:Core/Src/stm32l0xx_hal_msp.c ****   if(hadc->Instance==ADC1)
+ 171              		.loc 1 126 3 is_stmt 1 view .LVU30
+ 172              		.loc 1 126 10 is_stmt 0 view .LVU31
+ 173 0002 0268     		ldr	r2, [r0]
+ 174              		.loc 1 126 5 view .LVU32
+ 175 0004 074B     		ldr	r3, .L12
+ 176 0006 9A42     		cmp	r2, r3
+ 177 0008 00D0     		beq	.L11
+ 178              	.LVL7:
+ 179              	.L9:
+ 127:Core/Src/stm32l0xx_hal_msp.c ****   {
+ 128:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE BEGIN ADC1_MspDeInit 0 */
+ 129:Core/Src/stm32l0xx_hal_msp.c **** 
+ 130:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE END ADC1_MspDeInit 0 */
+ 131:Core/Src/stm32l0xx_hal_msp.c ****     /* Peripheral clock disable */
+ 132:Core/Src/stm32l0xx_hal_msp.c ****     __HAL_RCC_ADC1_CLK_DISABLE();
+ 133:Core/Src/stm32l0xx_hal_msp.c **** 
+ 134:Core/Src/stm32l0xx_hal_msp.c ****     /**ADC GPIO Configuration
+ 135:Core/Src/stm32l0xx_hal_msp.c ****     PA0     ------> ADC_IN0
+ 136:Core/Src/stm32l0xx_hal_msp.c ****     PA1     ------> ADC_IN1
+ 137:Core/Src/stm32l0xx_hal_msp.c ****     PA2     ------> ADC_IN2
+ 138:Core/Src/stm32l0xx_hal_msp.c ****     */
+ 139:Core/Src/stm32l0xx_hal_msp.c ****     HAL_GPIO_DeInit(GPIOA, SENS_VBAT_Pin|SENS_PHOTO_Pin|SENS_T_Pin);
+ 140:Core/Src/stm32l0xx_hal_msp.c **** 
+ 141:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE BEGIN ADC1_MspDeInit 1 */
+ 142:Core/Src/stm32l0xx_hal_msp.c **** 
+ 143:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE END ADC1_MspDeInit 1 */
+ 144:Core/Src/stm32l0xx_hal_msp.c ****   }
+ 145:Core/Src/stm32l0xx_hal_msp.c **** 
+ 146:Core/Src/stm32l0xx_hal_msp.c **** }
+ 180              		.loc 1 146 1 view .LVU33
+ 181              		@ sp needed
+ 182 000a 10BD     		pop	{r4, pc}
+ 183              	.LVL8:
+ 184              	.L11:
+ 132:Core/Src/stm32l0xx_hal_msp.c **** 
+ 185              		.loc 1 132 5 is_stmt 1 view .LVU34
+ 186 000c 064A     		ldr	r2, .L12+4
+ 187 000e 536B     		ldr	r3, [r2, #52]
+ARM GAS  /tmp/ccV7CYRG.s 			page 7
+
+
+ 188 0010 0649     		ldr	r1, .L12+8
+ 189 0012 0B40     		ands	r3, r1
+ 190 0014 5363     		str	r3, [r2, #52]
+ 139:Core/Src/stm32l0xx_hal_msp.c **** 
+ 191              		.loc 1 139 5 view .LVU35
+ 192 0016 A020     		movs	r0, #160
+ 193              	.LVL9:
+ 139:Core/Src/stm32l0xx_hal_msp.c **** 
+ 194              		.loc 1 139 5 is_stmt 0 view .LVU36
+ 195 0018 0721     		movs	r1, #7
+ 196 001a C005     		lsls	r0, r0, #23
+ 197 001c FFF7FEFF 		bl	HAL_GPIO_DeInit
+ 198              	.LVL10:
+ 199              		.loc 1 146 1 view .LVU37
+ 200 0020 F3E7     		b	.L9
+ 201              	.L13:
+ 202 0022 C046     		.align	2
+ 203              	.L12:
+ 204 0024 00240140 		.word	1073816576
+ 205 0028 00100240 		.word	1073876992
+ 206 002c FFFDFFFF 		.word	-513
+ 207              		.cfi_endproc
+ 208              	.LFE49:
+ 210              		.section	.text.HAL_TIM_Base_MspInit,"ax",%progbits
+ 211              		.align	1
+ 212              		.global	HAL_TIM_Base_MspInit
+ 213              		.syntax unified
+ 214              		.code	16
+ 215              		.thumb_func
+ 217              	HAL_TIM_Base_MspInit:
+ 218              	.LVL11:
+ 219              	.LFB50:
+ 147:Core/Src/stm32l0xx_hal_msp.c **** 
+ 148:Core/Src/stm32l0xx_hal_msp.c **** /**
+ 149:Core/Src/stm32l0xx_hal_msp.c ****   * @brief TIM_Base MSP Initialization
+ 150:Core/Src/stm32l0xx_hal_msp.c ****   * This function configures the hardware resources used in this example
+ 151:Core/Src/stm32l0xx_hal_msp.c ****   * @param htim_base: TIM_Base handle pointer
+ 152:Core/Src/stm32l0xx_hal_msp.c ****   * @retval None
+ 153:Core/Src/stm32l0xx_hal_msp.c ****   */
+ 154:Core/Src/stm32l0xx_hal_msp.c **** void HAL_TIM_Base_MspInit(TIM_HandleTypeDef* htim_base)
+ 155:Core/Src/stm32l0xx_hal_msp.c **** {
+ 220              		.loc 1 155 1 is_stmt 1 view -0
+ 221              		.cfi_startproc
+ 222              		@ args = 0, pretend = 0, frame = 0
+ 223              		@ frame_needed = 0, uses_anonymous_args = 0
+ 224              		@ link register save eliminated.
+ 156:Core/Src/stm32l0xx_hal_msp.c ****   if(htim_base->Instance==TIM2)
+ 225              		.loc 1 156 3 view .LVU39
+ 226              		.loc 1 156 15 is_stmt 0 view .LVU40
+ 227 0000 0268     		ldr	r2, [r0]
+ 228              		.loc 1 156 5 view .LVU41
+ 229 0002 8023     		movs	r3, #128
+ 230 0004 DB05     		lsls	r3, r3, #23
+ 231 0006 9A42     		cmp	r2, r3
+ 232 0008 00D0     		beq	.L16
+ 233              	.L14:
+ 157:Core/Src/stm32l0xx_hal_msp.c ****   {
+ARM GAS  /tmp/ccV7CYRG.s 			page 8
+
+
+ 158:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE BEGIN TIM2_MspInit 0 */
+ 159:Core/Src/stm32l0xx_hal_msp.c **** 
+ 160:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE END TIM2_MspInit 0 */
+ 161:Core/Src/stm32l0xx_hal_msp.c ****     /* Peripheral clock enable */
+ 162:Core/Src/stm32l0xx_hal_msp.c ****     __HAL_RCC_TIM2_CLK_ENABLE();
+ 163:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE BEGIN TIM2_MspInit 1 */
+ 164:Core/Src/stm32l0xx_hal_msp.c **** 
+ 165:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE END TIM2_MspInit 1 */
+ 166:Core/Src/stm32l0xx_hal_msp.c **** 
+ 167:Core/Src/stm32l0xx_hal_msp.c ****   }
+ 168:Core/Src/stm32l0xx_hal_msp.c **** 
+ 169:Core/Src/stm32l0xx_hal_msp.c **** }
+ 234              		.loc 1 169 1 view .LVU42
+ 235              		@ sp needed
+ 236 000a 7047     		bx	lr
+ 237              	.L16:
+ 162:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE BEGIN TIM2_MspInit 1 */
+ 238              		.loc 1 162 5 is_stmt 1 view .LVU43
+ 239 000c 024A     		ldr	r2, .L17
+ 240 000e 936B     		ldr	r3, [r2, #56]
+ 241 0010 0121     		movs	r1, #1
+ 242 0012 0B43     		orrs	r3, r1
+ 243 0014 9363     		str	r3, [r2, #56]
+ 244              		.loc 1 169 1 is_stmt 0 view .LVU44
+ 245 0016 F8E7     		b	.L14
+ 246              	.L18:
+ 247              		.align	2
+ 248              	.L17:
+ 249 0018 00100240 		.word	1073876992
+ 250              		.cfi_endproc
+ 251              	.LFE50:
+ 253              		.section	.text.HAL_TIM_MspPostInit,"ax",%progbits
+ 254              		.align	1
+ 255              		.global	HAL_TIM_MspPostInit
+ 256              		.syntax unified
+ 257              		.code	16
+ 258              		.thumb_func
+ 260              	HAL_TIM_MspPostInit:
+ 261              	.LVL12:
+ 262              	.LFB51:
+ 170:Core/Src/stm32l0xx_hal_msp.c **** 
+ 171:Core/Src/stm32l0xx_hal_msp.c **** void HAL_TIM_MspPostInit(TIM_HandleTypeDef* htim)
+ 172:Core/Src/stm32l0xx_hal_msp.c **** {
+ 263              		.loc 1 172 1 is_stmt 1 view -0
+ 264              		.cfi_startproc
+ 265              		@ args = 0, pretend = 0, frame = 24
+ 266              		@ frame_needed = 0, uses_anonymous_args = 0
+ 267              		.loc 1 172 1 is_stmt 0 view .LVU46
+ 268 0000 10B5     		push	{r4, lr}
+ 269              	.LCFI3:
+ 270              		.cfi_def_cfa_offset 8
+ 271              		.cfi_offset 4, -8
+ 272              		.cfi_offset 14, -4
+ 273 0002 86B0     		sub	sp, sp, #24
+ 274              	.LCFI4:
+ 275              		.cfi_def_cfa_offset 32
+ 276 0004 0400     		movs	r4, r0
+ARM GAS  /tmp/ccV7CYRG.s 			page 9
+
+
+ 173:Core/Src/stm32l0xx_hal_msp.c ****   GPIO_InitTypeDef GPIO_InitStruct = {0};
+ 277              		.loc 1 173 3 is_stmt 1 view .LVU47
+ 278              		.loc 1 173 20 is_stmt 0 view .LVU48
+ 279 0006 1422     		movs	r2, #20
+ 280 0008 0021     		movs	r1, #0
+ 281 000a 01A8     		add	r0, sp, #4
+ 282              	.LVL13:
+ 283              		.loc 1 173 20 view .LVU49
+ 284 000c FFF7FEFF 		bl	memset
+ 285              	.LVL14:
+ 174:Core/Src/stm32l0xx_hal_msp.c ****   if(htim->Instance==TIM2)
+ 286              		.loc 1 174 3 is_stmt 1 view .LVU50
+ 287              		.loc 1 174 10 is_stmt 0 view .LVU51
+ 288 0010 2268     		ldr	r2, [r4]
+ 289              		.loc 1 174 5 view .LVU52
+ 290 0012 8023     		movs	r3, #128
+ 291 0014 DB05     		lsls	r3, r3, #23
+ 292 0016 9A42     		cmp	r2, r3
+ 293 0018 01D0     		beq	.L21
+ 294              	.L19:
+ 175:Core/Src/stm32l0xx_hal_msp.c ****   {
+ 176:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE BEGIN TIM2_MspPostInit 0 */
+ 177:Core/Src/stm32l0xx_hal_msp.c **** 
+ 178:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE END TIM2_MspPostInit 0 */
+ 179:Core/Src/stm32l0xx_hal_msp.c **** 
+ 180:Core/Src/stm32l0xx_hal_msp.c ****     __HAL_RCC_GPIOB_CLK_ENABLE();
+ 181:Core/Src/stm32l0xx_hal_msp.c ****     /**TIM2 GPIO Configuration
+ 182:Core/Src/stm32l0xx_hal_msp.c ****     PB10     ------> TIM2_CH3
+ 183:Core/Src/stm32l0xx_hal_msp.c ****     PB11     ------> TIM2_CH4
+ 184:Core/Src/stm32l0xx_hal_msp.c ****     */
+ 185:Core/Src/stm32l0xx_hal_msp.c ****     GPIO_InitStruct.Pin = LED2_PWM_Pin|LED1_PWM_Pin;
+ 186:Core/Src/stm32l0xx_hal_msp.c ****     GPIO_InitStruct.Mode = GPIO_MODE_AF_PP;
+ 187:Core/Src/stm32l0xx_hal_msp.c ****     GPIO_InitStruct.Pull = GPIO_NOPULL;
+ 188:Core/Src/stm32l0xx_hal_msp.c ****     GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_HIGH;
+ 189:Core/Src/stm32l0xx_hal_msp.c ****     GPIO_InitStruct.Alternate = GPIO_AF2_TIM2;
+ 190:Core/Src/stm32l0xx_hal_msp.c ****     HAL_GPIO_Init(GPIOB, &GPIO_InitStruct);
+ 191:Core/Src/stm32l0xx_hal_msp.c **** 
+ 192:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE BEGIN TIM2_MspPostInit 1 */
+ 193:Core/Src/stm32l0xx_hal_msp.c **** 
+ 194:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE END TIM2_MspPostInit 1 */
+ 195:Core/Src/stm32l0xx_hal_msp.c ****   }
+ 196:Core/Src/stm32l0xx_hal_msp.c **** 
+ 197:Core/Src/stm32l0xx_hal_msp.c **** }
+ 295              		.loc 1 197 1 view .LVU53
+ 296 001a 06B0     		add	sp, sp, #24
+ 297              		@ sp needed
+ 298              	.LVL15:
+ 299              		.loc 1 197 1 view .LVU54
+ 300 001c 10BD     		pop	{r4, pc}
+ 301              	.LVL16:
+ 302              	.L21:
+ 180:Core/Src/stm32l0xx_hal_msp.c ****     /**TIM2 GPIO Configuration
+ 303              		.loc 1 180 5 is_stmt 1 view .LVU55
+ 304              	.LBB3:
+ 180:Core/Src/stm32l0xx_hal_msp.c ****     /**TIM2 GPIO Configuration
+ 305              		.loc 1 180 5 view .LVU56
+ 180:Core/Src/stm32l0xx_hal_msp.c ****     /**TIM2 GPIO Configuration
+ARM GAS  /tmp/ccV7CYRG.s 			page 10
+
+
+ 306              		.loc 1 180 5 view .LVU57
+ 307 001e 0A4A     		ldr	r2, .L22
+ 308 0020 D16A     		ldr	r1, [r2, #44]
+ 309 0022 0223     		movs	r3, #2
+ 310 0024 1943     		orrs	r1, r3
+ 311 0026 D162     		str	r1, [r2, #44]
+ 180:Core/Src/stm32l0xx_hal_msp.c ****     /**TIM2 GPIO Configuration
+ 312              		.loc 1 180 5 view .LVU58
+ 313 0028 D26A     		ldr	r2, [r2, #44]
+ 314 002a 1A40     		ands	r2, r3
+ 315 002c 0092     		str	r2, [sp]
+ 180:Core/Src/stm32l0xx_hal_msp.c ****     /**TIM2 GPIO Configuration
+ 316              		.loc 1 180 5 view .LVU59
+ 317 002e 009A     		ldr	r2, [sp]
+ 318              	.LBE3:
+ 180:Core/Src/stm32l0xx_hal_msp.c ****     /**TIM2 GPIO Configuration
+ 319              		.loc 1 180 5 view .LVU60
+ 185:Core/Src/stm32l0xx_hal_msp.c ****     GPIO_InitStruct.Mode = GPIO_MODE_AF_PP;
+ 320              		.loc 1 185 5 view .LVU61
+ 185:Core/Src/stm32l0xx_hal_msp.c ****     GPIO_InitStruct.Mode = GPIO_MODE_AF_PP;
+ 321              		.loc 1 185 25 is_stmt 0 view .LVU62
+ 322 0030 C022     		movs	r2, #192
+ 323 0032 1201     		lsls	r2, r2, #4
+ 324 0034 0192     		str	r2, [sp, #4]
+ 186:Core/Src/stm32l0xx_hal_msp.c ****     GPIO_InitStruct.Pull = GPIO_NOPULL;
+ 325              		.loc 1 186 5 is_stmt 1 view .LVU63
+ 186:Core/Src/stm32l0xx_hal_msp.c ****     GPIO_InitStruct.Pull = GPIO_NOPULL;
+ 326              		.loc 1 186 26 is_stmt 0 view .LVU64
+ 327 0036 0293     		str	r3, [sp, #8]
+ 187:Core/Src/stm32l0xx_hal_msp.c ****     GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_HIGH;
+ 328              		.loc 1 187 5 is_stmt 1 view .LVU65
+ 188:Core/Src/stm32l0xx_hal_msp.c ****     GPIO_InitStruct.Alternate = GPIO_AF2_TIM2;
+ 329              		.loc 1 188 5 view .LVU66
+ 188:Core/Src/stm32l0xx_hal_msp.c ****     GPIO_InitStruct.Alternate = GPIO_AF2_TIM2;
+ 330              		.loc 1 188 27 is_stmt 0 view .LVU67
+ 331 0038 0493     		str	r3, [sp, #16]
+ 189:Core/Src/stm32l0xx_hal_msp.c ****     HAL_GPIO_Init(GPIOB, &GPIO_InitStruct);
+ 332              		.loc 1 189 5 is_stmt 1 view .LVU68
+ 189:Core/Src/stm32l0xx_hal_msp.c ****     HAL_GPIO_Init(GPIOB, &GPIO_InitStruct);
+ 333              		.loc 1 189 31 is_stmt 0 view .LVU69
+ 334 003a 0593     		str	r3, [sp, #20]
+ 190:Core/Src/stm32l0xx_hal_msp.c **** 
+ 335              		.loc 1 190 5 is_stmt 1 view .LVU70
+ 336 003c 01A9     		add	r1, sp, #4
+ 337 003e 0348     		ldr	r0, .L22+4
+ 338 0040 FFF7FEFF 		bl	HAL_GPIO_Init
+ 339              	.LVL17:
+ 340              		.loc 1 197 1 is_stmt 0 view .LVU71
+ 341 0044 E9E7     		b	.L19
+ 342              	.L23:
+ 343 0046 C046     		.align	2
+ 344              	.L22:
+ 345 0048 00100240 		.word	1073876992
+ 346 004c 00040050 		.word	1342178304
+ 347              		.cfi_endproc
+ 348              	.LFE51:
+ 350              		.section	.text.HAL_TIM_Base_MspDeInit,"ax",%progbits
+ARM GAS  /tmp/ccV7CYRG.s 			page 11
+
+
+ 351              		.align	1
+ 352              		.global	HAL_TIM_Base_MspDeInit
+ 353              		.syntax unified
+ 354              		.code	16
+ 355              		.thumb_func
+ 357              	HAL_TIM_Base_MspDeInit:
+ 358              	.LVL18:
+ 359              	.LFB52:
+ 198:Core/Src/stm32l0xx_hal_msp.c **** /**
+ 199:Core/Src/stm32l0xx_hal_msp.c ****   * @brief TIM_Base MSP De-Initialization
+ 200:Core/Src/stm32l0xx_hal_msp.c ****   * This function freeze the hardware resources used in this example
+ 201:Core/Src/stm32l0xx_hal_msp.c ****   * @param htim_base: TIM_Base handle pointer
+ 202:Core/Src/stm32l0xx_hal_msp.c ****   * @retval None
+ 203:Core/Src/stm32l0xx_hal_msp.c ****   */
+ 204:Core/Src/stm32l0xx_hal_msp.c **** void HAL_TIM_Base_MspDeInit(TIM_HandleTypeDef* htim_base)
+ 205:Core/Src/stm32l0xx_hal_msp.c **** {
+ 360              		.loc 1 205 1 is_stmt 1 view -0
+ 361              		.cfi_startproc
+ 362              		@ args = 0, pretend = 0, frame = 0
+ 363              		@ frame_needed = 0, uses_anonymous_args = 0
+ 364              		@ link register save eliminated.
+ 206:Core/Src/stm32l0xx_hal_msp.c ****   if(htim_base->Instance==TIM2)
+ 365              		.loc 1 206 3 view .LVU73
+ 366              		.loc 1 206 15 is_stmt 0 view .LVU74
+ 367 0000 0268     		ldr	r2, [r0]
+ 368              		.loc 1 206 5 view .LVU75
+ 369 0002 8023     		movs	r3, #128
+ 370 0004 DB05     		lsls	r3, r3, #23
+ 371 0006 9A42     		cmp	r2, r3
+ 372 0008 00D0     		beq	.L26
+ 373              	.L24:
+ 207:Core/Src/stm32l0xx_hal_msp.c ****   {
+ 208:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE BEGIN TIM2_MspDeInit 0 */
+ 209:Core/Src/stm32l0xx_hal_msp.c **** 
+ 210:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE END TIM2_MspDeInit 0 */
+ 211:Core/Src/stm32l0xx_hal_msp.c ****     /* Peripheral clock disable */
+ 212:Core/Src/stm32l0xx_hal_msp.c ****     __HAL_RCC_TIM2_CLK_DISABLE();
+ 213:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE BEGIN TIM2_MspDeInit 1 */
+ 214:Core/Src/stm32l0xx_hal_msp.c **** 
+ 215:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE END TIM2_MspDeInit 1 */
+ 216:Core/Src/stm32l0xx_hal_msp.c ****   }
+ 217:Core/Src/stm32l0xx_hal_msp.c **** 
+ 218:Core/Src/stm32l0xx_hal_msp.c **** }
+ 374              		.loc 1 218 1 view .LVU76
+ 375              		@ sp needed
+ 376 000a 7047     		bx	lr
+ 377              	.L26:
+ 212:Core/Src/stm32l0xx_hal_msp.c ****     /* USER CODE BEGIN TIM2_MspDeInit 1 */
+ 378              		.loc 1 212 5 is_stmt 1 view .LVU77
+ 379 000c 024A     		ldr	r2, .L27
+ 380 000e 936B     		ldr	r3, [r2, #56]
+ 381 0010 0121     		movs	r1, #1
+ 382 0012 8B43     		bics	r3, r1
+ 383 0014 9363     		str	r3, [r2, #56]
+ 384              		.loc 1 218 1 is_stmt 0 view .LVU78
+ 385 0016 F8E7     		b	.L24
+ 386              	.L28:
+ARM GAS  /tmp/ccV7CYRG.s 			page 12
+
+
+ 387              		.align	2
+ 388              	.L27:
+ 389 0018 00100240 		.word	1073876992
+ 390              		.cfi_endproc
+ 391              	.LFE52:
+ 393              		.text
+ 394              	.Letext0:
+ 395              		.file 2 "/usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h"
+ 396              		.file 3 "Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l052xx.h"
+ 397              		.file 4 "Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l0xx.h"
+ 398              		.file 5 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_def.h"
+ 399              		.file 6 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_gpio.h"
+ 400              		.file 7 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_dma.h"
+ 401              		.file 8 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_adc.h"
+ 402              		.file 9 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_tim.h"
+ 403              		.file 10 "<built-in>"
+ARM GAS  /tmp/ccV7CYRG.s 			page 13
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 stm32l0xx_hal_msp.c
+     /tmp/ccV7CYRG.s:19     .text.HAL_MspInit:00000000 $t
+     /tmp/ccV7CYRG.s:25     .text.HAL_MspInit:00000000 HAL_MspInit
+     /tmp/ccV7CYRG.s:50     .text.HAL_MspInit:00000018 $d
+     /tmp/ccV7CYRG.s:55     .text.HAL_ADC_MspInit:00000000 $t
+     /tmp/ccV7CYRG.s:61     .text.HAL_ADC_MspInit:00000000 HAL_ADC_MspInit
+     /tmp/ccV7CYRG.s:146    .text.HAL_ADC_MspInit:0000004c $d
+     /tmp/ccV7CYRG.s:152    .text.HAL_ADC_MspDeInit:00000000 $t
+     /tmp/ccV7CYRG.s:158    .text.HAL_ADC_MspDeInit:00000000 HAL_ADC_MspDeInit
+     /tmp/ccV7CYRG.s:204    .text.HAL_ADC_MspDeInit:00000024 $d
+     /tmp/ccV7CYRG.s:211    .text.HAL_TIM_Base_MspInit:00000000 $t
+     /tmp/ccV7CYRG.s:217    .text.HAL_TIM_Base_MspInit:00000000 HAL_TIM_Base_MspInit
+     /tmp/ccV7CYRG.s:249    .text.HAL_TIM_Base_MspInit:00000018 $d
+     /tmp/ccV7CYRG.s:254    .text.HAL_TIM_MspPostInit:00000000 $t
+     /tmp/ccV7CYRG.s:260    .text.HAL_TIM_MspPostInit:00000000 HAL_TIM_MspPostInit
+     /tmp/ccV7CYRG.s:345    .text.HAL_TIM_MspPostInit:00000048 $d
+     /tmp/ccV7CYRG.s:351    .text.HAL_TIM_Base_MspDeInit:00000000 $t
+     /tmp/ccV7CYRG.s:357    .text.HAL_TIM_Base_MspDeInit:00000000 HAL_TIM_Base_MspDeInit
+     /tmp/ccV7CYRG.s:389    .text.HAL_TIM_Base_MspDeInit:00000018 $d
+
+UNDEFINED SYMBOLS
+memset
+HAL_GPIO_Init
+HAL_GPIO_DeInit

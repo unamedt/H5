@@ -1,0 +1,992 @@
+ARM GAS  /tmp/cclqZ0bq.s 			page 1
+
+
+   1              		.cpu cortex-m0plus
+   2              		.arch armv6s-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 1
+  11              		.eabi_attribute 34, 0
+  12              		.eabi_attribute 18, 4
+  13              		.file	"stm32l0xx_hal_pcd_ex.c"
+  14              		.text
+  15              	.Ltext0:
+  16              		.cfi_sections	.debug_frame
+  17              		.file 1 "Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c"
+  18              		.section	.text.HAL_PCDEx_PMAConfig,"ax",%progbits
+  19              		.align	1
+  20              		.global	HAL_PCDEx_PMAConfig
+  21              		.syntax unified
+  22              		.code	16
+  23              		.thumb_func
+  25              	HAL_PCDEx_PMAConfig:
+  26              	.LVL0:
+  27              	.LFB47:
+   1:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** /**
+   2:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   ******************************************************************************
+   3:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @file    stm32l0xx_hal_pcd_ex.c
+   4:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @author  MCD Application Team
+   5:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @brief   PCD Extended HAL module driver.
+   6:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   *          This file provides firmware functions to manage the following
+   7:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   *          functionalities of the USB Peripheral Controller:
+   8:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   *           + Extended features functions
+   9:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   *
+  10:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   ******************************************************************************
+  11:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @attention
+  12:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   *
+  13:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * Copyright (c) 2016 STMicroelectronics.
+  14:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * All rights reserved.
+  15:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   *
+  16:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * This software is licensed under terms that can be found in the LICENSE file
+  17:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * in the root directory of this software component.
+  18:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * If no LICENSE file comes with this software, it is provided AS-IS.
+  19:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   *
+  20:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   ******************************************************************************
+  21:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   */
+  22:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+  23:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** /* Includes ------------------------------------------------------------------*/
+  24:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #include "stm32l0xx_hal.h"
+  25:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+  26:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** /** @addtogroup STM32L0xx_HAL_Driver
+  27:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @{
+  28:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   */
+  29:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+  30:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** /** @defgroup PCDEx PCDEx
+  31:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @brief PCD Extended HAL module driver
+ARM GAS  /tmp/cclqZ0bq.s 			page 2
+
+
+  32:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @{
+  33:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   */
+  34:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+  35:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #ifdef HAL_PCD_MODULE_ENABLED
+  36:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+  37:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #if defined (USB)
+  38:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** /* Private types -------------------------------------------------------------*/
+  39:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** /* Private variables ---------------------------------------------------------*/
+  40:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** /* Private constants ---------------------------------------------------------*/
+  41:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** /* Private macros ------------------------------------------------------------*/
+  42:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** /* Private functions ---------------------------------------------------------*/
+  43:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** /* Exported functions --------------------------------------------------------*/
+  44:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+  45:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** /** @defgroup PCDEx_Exported_Functions PCDEx Exported Functions
+  46:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @{
+  47:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   */
+  48:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+  49:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** /** @defgroup PCDEx_Exported_Functions_Group1 Peripheral Control functions
+  50:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @brief    PCDEx control functions
+  51:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   *
+  52:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** @verbatim
+  53:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****  ===============================================================================
+  54:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****                  ##### Extended features functions #####
+  55:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****  ===============================================================================
+  56:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     [..]  This section provides functions allowing to:
+  57:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****       (+) Update FIFO configuration
+  58:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+  59:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** @endverbatim
+  60:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @{
+  61:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   */
+  62:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+  63:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** /**
+  64:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @brief  Configure PMA for EP
+  65:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @param  hpcd  Device instance
+  66:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @param  ep_addr endpoint address
+  67:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @param  ep_kind endpoint Kind
+  68:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   *                  USB_SNG_BUF: Single Buffer used
+  69:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   *                  USB_DBL_BUF: Double Buffer used
+  70:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @param  pmaadress: EP address in The PMA: In case of single buffer endpoint
+  71:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   *                   this parameter is 16-bit value providing the address
+  72:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   *                   in PMA allocated to endpoint.
+  73:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   *                   In case of double buffer endpoint this parameter
+  74:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   *                   is a 32-bit value providing the endpoint buffer 0 address
+  75:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   *                   in the LSB part of 32-bit value and endpoint buffer 1 address
+  76:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   *                   in the MSB part of 32-bit value.
+  77:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @retval HAL status
+  78:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   */
+  79:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+  80:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** HAL_StatusTypeDef  HAL_PCDEx_PMAConfig(PCD_HandleTypeDef *hpcd, uint16_t ep_addr,
+  81:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****                                        uint16_t ep_kind, uint32_t pmaadress)
+  82:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** {
+  28              		.loc 1 82 1 view -0
+  29              		.cfi_startproc
+  30              		@ args = 0, pretend = 0, frame = 0
+  31              		@ frame_needed = 0, uses_anonymous_args = 0
+  32              		.loc 1 82 1 is_stmt 0 view .LVU1
+  33 0000 10B5     		push	{r4, lr}
+ARM GAS  /tmp/cclqZ0bq.s 			page 3
+
+
+  34              	.LCFI0:
+  35              		.cfi_def_cfa_offset 8
+  36              		.cfi_offset 4, -8
+  37              		.cfi_offset 14, -4
+  83:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   PCD_EPTypeDef *ep;
+  38              		.loc 1 83 3 is_stmt 1 view .LVU2
+  84:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+  85:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   /* initialize ep structure*/
+  86:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   if ((0x80U & ep_addr) == 0x80U)
+  39              		.loc 1 86 3 view .LVU3
+  40              		.loc 1 86 6 is_stmt 0 view .LVU4
+  41 0002 0C06     		lsls	r4, r1, #24
+  42 0004 0CD5     		bpl	.L2
+  87:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   {
+  88:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     ep = &hpcd->IN_ep[ep_addr & EP_ADDR_MSK];
+  43              		.loc 1 88 5 is_stmt 1 view .LVU5
+  44              		.loc 1 88 31 is_stmt 0 view .LVU6
+  45 0006 0724     		movs	r4, #7
+  46 0008 0C40     		ands	r4, r1
+  47              		.loc 1 88 8 view .LVU7
+  48 000a A100     		lsls	r1, r4, #2
+  49              	.LVL1:
+  50              		.loc 1 88 8 view .LVU8
+  51 000c 0919     		adds	r1, r1, r4
+  52 000e C900     		lsls	r1, r1, #3
+  53 0010 1031     		adds	r1, r1, #16
+  54 0012 4018     		adds	r0, r0, r1
+  55              	.LVL2:
+  56              	.L3:
+  89:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   }
+  90:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   else
+  91:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   {
+  92:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     ep = &hpcd->OUT_ep[ep_addr];
+  93:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   }
+  94:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+  95:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   /* Here we check if the endpoint is single or double Buffer*/
+  96:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   if (ep_kind == PCD_SNG_BUF)
+  57              		.loc 1 96 3 is_stmt 1 view .LVU9
+  58              		.loc 1 96 6 is_stmt 0 view .LVU10
+  59 0014 002A     		cmp	r2, #0
+  60 0016 0AD1     		bne	.L4
+  97:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   {
+  98:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     /* Single Buffer */
+  99:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     ep->doublebuffer = 0U;
+  61              		.loc 1 99 5 is_stmt 1 view .LVU11
+  62              		.loc 1 99 22 is_stmt 0 view .LVU12
+  63 0018 0273     		strb	r2, [r0, #12]
+ 100:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     /* Configure the PMA */
+ 101:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     ep->pmaadress = (uint16_t)pmaadress;
+  64              		.loc 1 101 5 is_stmt 1 view .LVU13
+  65              		.loc 1 101 19 is_stmt 0 view .LVU14
+  66 001a C380     		strh	r3, [r0, #6]
+  67              	.LVL3:
+  68              	.L5:
+ 102:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   }
+ 103:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #if (USE_USB_DOUBLE_BUFFER == 1U)
+ 104:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   else /* USB_DBL_BUF */
+ARM GAS  /tmp/cclqZ0bq.s 			page 4
+
+
+ 105:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   {
+ 106:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     /* Double Buffer Endpoint */
+ 107:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     ep->doublebuffer = 1U;
+ 108:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     /* Configure the PMA */
+ 109:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     ep->pmaaddr0 = (uint16_t)(pmaadress & 0xFFFFU);
+ 110:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     ep->pmaaddr1 = (uint16_t)((pmaadress & 0xFFFF0000U) >> 16);
+ 111:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   }
+ 112:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #endif /* (USE_USB_DOUBLE_BUFFER == 1U) */
+ 113:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 114:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   return HAL_OK;
+  69              		.loc 1 114 3 is_stmt 1 view .LVU15
+ 115:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** }
+  70              		.loc 1 115 1 is_stmt 0 view .LVU16
+  71 001c 0020     		movs	r0, #0
+  72              	.LVL4:
+  73              		.loc 1 115 1 view .LVU17
+  74              		@ sp needed
+  75 001e 10BD     		pop	{r4, pc}
+  76              	.LVL5:
+  77              	.L2:
+  92:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   }
+  78              		.loc 1 92 5 is_stmt 1 view .LVU18
+  92:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   }
+  79              		.loc 1 92 8 is_stmt 0 view .LVU19
+  80 0020 8C00     		lsls	r4, r1, #2
+  81 0022 6118     		adds	r1, r4, r1
+  82              	.LVL6:
+  92:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   }
+  83              		.loc 1 92 8 view .LVU20
+  84 0024 C900     		lsls	r1, r1, #3
+  85 0026 5131     		adds	r1, r1, #81
+  86 0028 FF31     		adds	r1, r1, #255
+  87 002a 4018     		adds	r0, r0, r1
+  88              	.LVL7:
+  92:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   }
+  89              		.loc 1 92 8 view .LVU21
+  90 002c F2E7     		b	.L3
+  91              	.L4:
+ 107:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     /* Configure the PMA */
+  92              		.loc 1 107 5 is_stmt 1 view .LVU22
+ 107:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     /* Configure the PMA */
+  93              		.loc 1 107 22 is_stmt 0 view .LVU23
+  94 002e 0122     		movs	r2, #1
+  95              	.LVL8:
+ 107:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     /* Configure the PMA */
+  96              		.loc 1 107 22 view .LVU24
+  97 0030 0273     		strb	r2, [r0, #12]
+ 109:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     ep->pmaaddr1 = (uint16_t)((pmaadress & 0xFFFF0000U) >> 16);
+  98              		.loc 1 109 5 is_stmt 1 view .LVU25
+ 109:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     ep->pmaaddr1 = (uint16_t)((pmaadress & 0xFFFF0000U) >> 16);
+  99              		.loc 1 109 18 is_stmt 0 view .LVU26
+ 100 0032 0381     		strh	r3, [r0, #8]
+ 110:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   }
+ 101              		.loc 1 110 5 is_stmt 1 view .LVU27
+ 110:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   }
+ 102              		.loc 1 110 20 is_stmt 0 view .LVU28
+ 103 0034 1B0C     		lsrs	r3, r3, #16
+ARM GAS  /tmp/cclqZ0bq.s 			page 5
+
+
+ 104              	.LVL9:
+ 110:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   }
+ 105              		.loc 1 110 18 view .LVU29
+ 106 0036 4381     		strh	r3, [r0, #10]
+ 107 0038 F0E7     		b	.L5
+ 108              		.cfi_endproc
+ 109              	.LFE47:
+ 111              		.section	.text.HAL_PCDEx_ActivateBCD,"ax",%progbits
+ 112              		.align	1
+ 113              		.global	HAL_PCDEx_ActivateBCD
+ 114              		.syntax unified
+ 115              		.code	16
+ 116              		.thumb_func
+ 118              	HAL_PCDEx_ActivateBCD:
+ 119              	.LVL10:
+ 120              	.LFB48:
+ 116:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 117:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** /**
+ 118:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @brief  Activate BatteryCharging feature.
+ 119:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @param  hpcd PCD handle
+ 120:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @retval HAL status
+ 121:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   */
+ 122:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** HAL_StatusTypeDef HAL_PCDEx_ActivateBCD(PCD_HandleTypeDef *hpcd)
+ 123:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** {
+ 121              		.loc 1 123 1 is_stmt 1 view -0
+ 122              		.cfi_startproc
+ 123              		@ args = 0, pretend = 0, frame = 0
+ 124              		@ frame_needed = 0, uses_anonymous_args = 0
+ 125              		@ link register save eliminated.
+ 124:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USB_TypeDef *USBx = hpcd->Instance;
+ 126              		.loc 1 124 3 view .LVU31
+ 127              		.loc 1 124 16 is_stmt 0 view .LVU32
+ 128 0000 0268     		ldr	r2, [r0]
+ 129              	.LVL11:
+ 125:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   hpcd->battery_charging_active = 1U;
+ 130              		.loc 1 125 3 is_stmt 1 view .LVU33
+ 131              		.loc 1 125 33 is_stmt 0 view .LVU34
+ 132 0002 B523     		movs	r3, #181
+ 133 0004 9B00     		lsls	r3, r3, #2
+ 134 0006 0121     		movs	r1, #1
+ 135 0008 C150     		str	r1, [r0, r3]
+ 126:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 127:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   /* Enable BCD feature */
+ 128:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USBx->BCDR |= USB_BCDR_BCDEN;
+ 136              		.loc 1 128 3 is_stmt 1 view .LVU35
+ 137              		.loc 1 128 7 is_stmt 0 view .LVU36
+ 138 000a 5823     		movs	r3, #88
+ 139 000c D15A     		ldrh	r1, [r2, r3]
+ 140              		.loc 1 128 14 view .LVU37
+ 141 000e 0120     		movs	r0, #1
+ 142              	.LVL12:
+ 143              		.loc 1 128 14 view .LVU38
+ 144 0010 0143     		orrs	r1, r0
+ 145 0012 89B2     		uxth	r1, r1
+ 146 0014 D152     		strh	r1, [r2, r3]
+ 129:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 130:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   /* Enable DCD : Data Contact Detect */
+ARM GAS  /tmp/cclqZ0bq.s 			page 6
+
+
+ 131:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USBx->BCDR &= ~(USB_BCDR_PDEN);
+ 147              		.loc 1 131 3 is_stmt 1 view .LVU39
+ 148              		.loc 1 131 7 is_stmt 0 view .LVU40
+ 149 0016 D15A     		ldrh	r1, [r2, r3]
+ 150              		.loc 1 131 14 view .LVU41
+ 151 0018 0420     		movs	r0, #4
+ 152 001a 8143     		bics	r1, r0
+ 153 001c D152     		strh	r1, [r2, r3]
+ 132:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USBx->BCDR &= ~(USB_BCDR_SDEN);
+ 154              		.loc 1 132 3 is_stmt 1 view .LVU42
+ 155              		.loc 1 132 7 is_stmt 0 view .LVU43
+ 156 001e D15A     		ldrh	r1, [r2, r3]
+ 157              		.loc 1 132 14 view .LVU44
+ 158 0020 0430     		adds	r0, r0, #4
+ 159 0022 8143     		bics	r1, r0
+ 160 0024 D152     		strh	r1, [r2, r3]
+ 133:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USBx->BCDR |= USB_BCDR_DCDEN;
+ 161              		.loc 1 133 3 is_stmt 1 view .LVU45
+ 162              		.loc 1 133 7 is_stmt 0 view .LVU46
+ 163 0026 D15A     		ldrh	r1, [r2, r3]
+ 164              		.loc 1 133 14 view .LVU47
+ 165 0028 0220     		movs	r0, #2
+ 166 002a 0143     		orrs	r1, r0
+ 167 002c 89B2     		uxth	r1, r1
+ 168 002e D152     		strh	r1, [r2, r3]
+ 134:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 135:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   return HAL_OK;
+ 169              		.loc 1 135 3 is_stmt 1 view .LVU48
+ 136:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** }
+ 170              		.loc 1 136 1 is_stmt 0 view .LVU49
+ 171 0030 0020     		movs	r0, #0
+ 172              		@ sp needed
+ 173 0032 7047     		bx	lr
+ 174              		.cfi_endproc
+ 175              	.LFE48:
+ 177              		.section	.text.HAL_PCDEx_DeActivateBCD,"ax",%progbits
+ 178              		.align	1
+ 179              		.global	HAL_PCDEx_DeActivateBCD
+ 180              		.syntax unified
+ 181              		.code	16
+ 182              		.thumb_func
+ 184              	HAL_PCDEx_DeActivateBCD:
+ 185              	.LVL13:
+ 186              	.LFB49:
+ 137:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 138:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** /**
+ 139:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @brief  Deactivate BatteryCharging feature.
+ 140:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @param  hpcd PCD handle
+ 141:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @retval HAL status
+ 142:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   */
+ 143:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** HAL_StatusTypeDef HAL_PCDEx_DeActivateBCD(PCD_HandleTypeDef *hpcd)
+ 144:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** {
+ 187              		.loc 1 144 1 is_stmt 1 view -0
+ 188              		.cfi_startproc
+ 189              		@ args = 0, pretend = 0, frame = 0
+ 190              		@ frame_needed = 0, uses_anonymous_args = 0
+ 191              		@ link register save eliminated.
+ARM GAS  /tmp/cclqZ0bq.s 			page 7
+
+
+ 145:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USB_TypeDef *USBx = hpcd->Instance;
+ 192              		.loc 1 145 3 view .LVU51
+ 193              		.loc 1 145 16 is_stmt 0 view .LVU52
+ 194 0000 0168     		ldr	r1, [r0]
+ 195              	.LVL14:
+ 146:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   hpcd->battery_charging_active = 0U;
+ 196              		.loc 1 146 3 is_stmt 1 view .LVU53
+ 197              		.loc 1 146 33 is_stmt 0 view .LVU54
+ 198 0002 B523     		movs	r3, #181
+ 199 0004 9B00     		lsls	r3, r3, #2
+ 200 0006 0022     		movs	r2, #0
+ 201 0008 C250     		str	r2, [r0, r3]
+ 147:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 148:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   /* Disable BCD feature */
+ 149:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USBx->BCDR &= ~(USB_BCDR_BCDEN);
+ 202              		.loc 1 149 3 is_stmt 1 view .LVU55
+ 203              		.loc 1 149 7 is_stmt 0 view .LVU56
+ 204 000a 5832     		adds	r2, r2, #88
+ 205 000c 8B5A     		ldrh	r3, [r1, r2]
+ 206              		.loc 1 149 14 view .LVU57
+ 207 000e 0120     		movs	r0, #1
+ 208              	.LVL15:
+ 209              		.loc 1 149 14 view .LVU58
+ 210 0010 8343     		bics	r3, r0
+ 211 0012 8B52     		strh	r3, [r1, r2]
+ 150:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 151:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   return HAL_OK;
+ 212              		.loc 1 151 3 is_stmt 1 view .LVU59
+ 152:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** }
+ 213              		.loc 1 152 1 is_stmt 0 view .LVU60
+ 214 0014 0020     		movs	r0, #0
+ 215              		@ sp needed
+ 216 0016 7047     		bx	lr
+ 217              		.cfi_endproc
+ 218              	.LFE49:
+ 220              		.section	.text.HAL_PCDEx_ActivateLPM,"ax",%progbits
+ 221              		.align	1
+ 222              		.global	HAL_PCDEx_ActivateLPM
+ 223              		.syntax unified
+ 224              		.code	16
+ 225              		.thumb_func
+ 227              	HAL_PCDEx_ActivateLPM:
+ 228              	.LVL16:
+ 229              	.LFB51:
+ 153:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 154:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** /**
+ 155:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @brief  Handle BatteryCharging Process.
+ 156:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @param  hpcd PCD handle
+ 157:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @retval HAL status
+ 158:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   */
+ 159:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** void HAL_PCDEx_BCD_VBUSDetect(PCD_HandleTypeDef *hpcd)
+ 160:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** {
+ 161:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USB_TypeDef *USBx = hpcd->Instance;
+ 162:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   uint32_t tickstart = HAL_GetTick();
+ 163:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 164:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   /* Wait for Min DCD Timeout */
+ 165:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   HAL_Delay(300U);
+ARM GAS  /tmp/cclqZ0bq.s 			page 8
+
+
+ 166:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 167:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   /* Data Pin Contact ? Check Detect flag */
+ 168:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   if ((USBx->BCDR & USB_BCDR_DCDET) == USB_BCDR_DCDET)
+ 169:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   {
+ 170:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #if (USE_HAL_PCD_REGISTER_CALLBACKS == 1U)
+ 171:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     hpcd->BCDCallback(hpcd, PCD_BCD_CONTACT_DETECTION);
+ 172:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #else
+ 173:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     HAL_PCDEx_BCD_Callback(hpcd, PCD_BCD_CONTACT_DETECTION);
+ 174:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #endif /* USE_HAL_PCD_REGISTER_CALLBACKS */
+ 175:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   }
+ 176:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   /* Primary detection: checks if connected to Standard Downstream Port
+ 177:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   (without charging capability) */
+ 178:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USBx->BCDR &= ~(USB_BCDR_DCDEN);
+ 179:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   HAL_Delay(50U);
+ 180:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USBx->BCDR |= (USB_BCDR_PDEN);
+ 181:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   HAL_Delay(50U);
+ 182:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 183:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   /* If Charger detect ? */
+ 184:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   if ((USBx->BCDR & USB_BCDR_PDET) == USB_BCDR_PDET)
+ 185:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   {
+ 186:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     /* Start secondary detection to check connection to Charging Downstream
+ 187:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     Port or Dedicated Charging Port */
+ 188:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     USBx->BCDR &= ~(USB_BCDR_PDEN);
+ 189:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     HAL_Delay(50U);
+ 190:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     USBx->BCDR |= (USB_BCDR_SDEN);
+ 191:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     HAL_Delay(50U);
+ 192:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 193:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     /* If CDP ? */
+ 194:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     if ((USBx->BCDR & USB_BCDR_SDET) == USB_BCDR_SDET)
+ 195:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     {
+ 196:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****       /* Dedicated Downstream Port DCP */
+ 197:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #if (USE_HAL_PCD_REGISTER_CALLBACKS == 1U)
+ 198:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****       hpcd->BCDCallback(hpcd, PCD_BCD_DEDICATED_CHARGING_PORT);
+ 199:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #else
+ 200:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****       HAL_PCDEx_BCD_Callback(hpcd, PCD_BCD_DEDICATED_CHARGING_PORT);
+ 201:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #endif /* USE_HAL_PCD_REGISTER_CALLBACKS */
+ 202:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     }
+ 203:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     else
+ 204:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     {
+ 205:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****       /* Charging Downstream Port CDP */
+ 206:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #if (USE_HAL_PCD_REGISTER_CALLBACKS == 1U)
+ 207:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****       hpcd->BCDCallback(hpcd, PCD_BCD_CHARGING_DOWNSTREAM_PORT);
+ 208:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #else
+ 209:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****       HAL_PCDEx_BCD_Callback(hpcd, PCD_BCD_CHARGING_DOWNSTREAM_PORT);
+ 210:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #endif /* USE_HAL_PCD_REGISTER_CALLBACKS */
+ 211:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     }
+ 212:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   }
+ 213:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   else /* NO */
+ 214:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   {
+ 215:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     /* Standard Downstream Port */
+ 216:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #if (USE_HAL_PCD_REGISTER_CALLBACKS == 1U)
+ 217:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     hpcd->BCDCallback(hpcd, PCD_BCD_STD_DOWNSTREAM_PORT);
+ 218:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #else
+ 219:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     HAL_PCDEx_BCD_Callback(hpcd, PCD_BCD_STD_DOWNSTREAM_PORT);
+ 220:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #endif /* USE_HAL_PCD_REGISTER_CALLBACKS */
+ 221:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   }
+ 222:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ARM GAS  /tmp/cclqZ0bq.s 			page 9
+
+
+ 223:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   /* Battery Charging capability discovery finished Start Enumeration */
+ 224:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   (void)HAL_PCDEx_DeActivateBCD(hpcd);
+ 225:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 226:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   /* Check for the Timeout, else start USB Device */
+ 227:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   if ((HAL_GetTick() - tickstart) > 1000U)
+ 228:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   {
+ 229:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #if (USE_HAL_PCD_REGISTER_CALLBACKS == 1U)
+ 230:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     hpcd->BCDCallback(hpcd, PCD_BCD_ERROR);
+ 231:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #else
+ 232:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     HAL_PCDEx_BCD_Callback(hpcd, PCD_BCD_ERROR);
+ 233:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #endif /* USE_HAL_PCD_REGISTER_CALLBACKS */
+ 234:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   }
+ 235:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   else
+ 236:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   {
+ 237:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #if (USE_HAL_PCD_REGISTER_CALLBACKS == 1U)
+ 238:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     hpcd->BCDCallback(hpcd, PCD_BCD_DISCOVERY_COMPLETED);
+ 239:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #else
+ 240:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     HAL_PCDEx_BCD_Callback(hpcd, PCD_BCD_DISCOVERY_COMPLETED);
+ 241:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #endif /* USE_HAL_PCD_REGISTER_CALLBACKS */
+ 242:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   }
+ 243:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** }
+ 244:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 245:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** /**
+ 246:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @brief  Activate LPM feature.
+ 247:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @param  hpcd PCD handle
+ 248:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @retval HAL status
+ 249:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   */
+ 250:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** HAL_StatusTypeDef HAL_PCDEx_ActivateLPM(PCD_HandleTypeDef *hpcd)
+ 251:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** {
+ 230              		.loc 1 251 1 is_stmt 1 view -0
+ 231              		.cfi_startproc
+ 232              		@ args = 0, pretend = 0, frame = 0
+ 233              		@ frame_needed = 0, uses_anonymous_args = 0
+ 234              		@ link register save eliminated.
+ 252:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 253:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USB_TypeDef *USBx = hpcd->Instance;
+ 235              		.loc 1 253 3 view .LVU62
+ 236              		.loc 1 253 16 is_stmt 0 view .LVU63
+ 237 0000 0168     		ldr	r1, [r0]
+ 238              	.LVL17:
+ 254:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   hpcd->lpm_active = 1U;
+ 239              		.loc 1 254 3 is_stmt 1 view .LVU64
+ 240              		.loc 1 254 20 is_stmt 0 view .LVU65
+ 241 0002 B423     		movs	r3, #180
+ 242 0004 9B00     		lsls	r3, r3, #2
+ 243 0006 0122     		movs	r2, #1
+ 244 0008 C250     		str	r2, [r0, r3]
+ 255:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   hpcd->LPM_State = LPM_L0;
+ 245              		.loc 1 255 3 is_stmt 1 view .LVU66
+ 246              		.loc 1 255 19 is_stmt 0 view .LVU67
+ 247 000a 083B     		subs	r3, r3, #8
+ 248 000c 0022     		movs	r2, #0
+ 249 000e C254     		strb	r2, [r0, r3]
+ 256:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 257:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USBx->LPMCSR |= USB_LPMCSR_LMPEN;
+ 250              		.loc 1 257 3 is_stmt 1 view .LVU68
+ 251              		.loc 1 257 7 is_stmt 0 view .LVU69
+ARM GAS  /tmp/cclqZ0bq.s 			page 10
+
+
+ 252 0010 5432     		adds	r2, r2, #84
+ 253 0012 8B5A     		ldrh	r3, [r1, r2]
+ 254              		.loc 1 257 16 view .LVU70
+ 255 0014 0120     		movs	r0, #1
+ 256              	.LVL18:
+ 257              		.loc 1 257 16 view .LVU71
+ 258 0016 0343     		orrs	r3, r0
+ 259 0018 9BB2     		uxth	r3, r3
+ 260 001a 8B52     		strh	r3, [r1, r2]
+ 258:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USBx->LPMCSR |= USB_LPMCSR_LPMACK;
+ 261              		.loc 1 258 3 is_stmt 1 view .LVU72
+ 262              		.loc 1 258 7 is_stmt 0 view .LVU73
+ 263 001c 8B5A     		ldrh	r3, [r1, r2]
+ 264              		.loc 1 258 16 view .LVU74
+ 265 001e 0220     		movs	r0, #2
+ 266 0020 0343     		orrs	r3, r0
+ 267 0022 9BB2     		uxth	r3, r3
+ 268 0024 8B52     		strh	r3, [r1, r2]
+ 259:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 260:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   return HAL_OK;
+ 269              		.loc 1 260 3 is_stmt 1 view .LVU75
+ 261:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** }
+ 270              		.loc 1 261 1 is_stmt 0 view .LVU76
+ 271 0026 0020     		movs	r0, #0
+ 272              		@ sp needed
+ 273 0028 7047     		bx	lr
+ 274              		.cfi_endproc
+ 275              	.LFE51:
+ 277              		.section	.text.HAL_PCDEx_DeActivateLPM,"ax",%progbits
+ 278              		.align	1
+ 279              		.global	HAL_PCDEx_DeActivateLPM
+ 280              		.syntax unified
+ 281              		.code	16
+ 282              		.thumb_func
+ 284              	HAL_PCDEx_DeActivateLPM:
+ 285              	.LVL19:
+ 286              	.LFB52:
+ 262:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 263:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** /**
+ 264:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @brief  Deactivate LPM feature.
+ 265:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @param  hpcd PCD handle
+ 266:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @retval HAL status
+ 267:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   */
+ 268:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** HAL_StatusTypeDef HAL_PCDEx_DeActivateLPM(PCD_HandleTypeDef *hpcd)
+ 269:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** {
+ 287              		.loc 1 269 1 is_stmt 1 view -0
+ 288              		.cfi_startproc
+ 289              		@ args = 0, pretend = 0, frame = 0
+ 290              		@ frame_needed = 0, uses_anonymous_args = 0
+ 291              		@ link register save eliminated.
+ 270:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USB_TypeDef *USBx = hpcd->Instance;
+ 292              		.loc 1 270 3 view .LVU78
+ 293              		.loc 1 270 16 is_stmt 0 view .LVU79
+ 294 0000 0268     		ldr	r2, [r0]
+ 295              	.LVL20:
+ 271:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 272:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   hpcd->lpm_active = 0U;
+ARM GAS  /tmp/cclqZ0bq.s 			page 11
+
+
+ 296              		.loc 1 272 3 is_stmt 1 view .LVU80
+ 297              		.loc 1 272 20 is_stmt 0 view .LVU81
+ 298 0002 B423     		movs	r3, #180
+ 299 0004 9B00     		lsls	r3, r3, #2
+ 300 0006 0021     		movs	r1, #0
+ 301 0008 C150     		str	r1, [r0, r3]
+ 273:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 274:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USBx->LPMCSR &= ~(USB_LPMCSR_LMPEN);
+ 302              		.loc 1 274 3 is_stmt 1 view .LVU82
+ 303              		.loc 1 274 7 is_stmt 0 view .LVU83
+ 304 000a 5423     		movs	r3, #84
+ 305 000c D15A     		ldrh	r1, [r2, r3]
+ 306              		.loc 1 274 16 view .LVU84
+ 307 000e 0120     		movs	r0, #1
+ 308              	.LVL21:
+ 309              		.loc 1 274 16 view .LVU85
+ 310 0010 8143     		bics	r1, r0
+ 311 0012 D152     		strh	r1, [r2, r3]
+ 275:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USBx->LPMCSR &= ~(USB_LPMCSR_LPMACK);
+ 312              		.loc 1 275 3 is_stmt 1 view .LVU86
+ 313              		.loc 1 275 7 is_stmt 0 view .LVU87
+ 314 0014 D15A     		ldrh	r1, [r2, r3]
+ 315              		.loc 1 275 16 view .LVU88
+ 316 0016 0130     		adds	r0, r0, #1
+ 317 0018 8143     		bics	r1, r0
+ 318 001a D152     		strh	r1, [r2, r3]
+ 276:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 277:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   return HAL_OK;
+ 319              		.loc 1 277 3 is_stmt 1 view .LVU89
+ 278:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** }
+ 320              		.loc 1 278 1 is_stmt 0 view .LVU90
+ 321 001c 0020     		movs	r0, #0
+ 322              		@ sp needed
+ 323 001e 7047     		bx	lr
+ 324              		.cfi_endproc
+ 325              	.LFE52:
+ 327              		.section	.text.HAL_PCDEx_LPM_Callback,"ax",%progbits
+ 328              		.align	1
+ 329              		.weak	HAL_PCDEx_LPM_Callback
+ 330              		.syntax unified
+ 331              		.code	16
+ 332              		.thumb_func
+ 334              	HAL_PCDEx_LPM_Callback:
+ 335              	.LVL22:
+ 336              	.LFB53:
+ 279:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 280:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 281:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** /**
+ 282:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @brief  Send LPM message to user layer callback.
+ 283:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @param  hpcd PCD handle
+ 284:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @param  msg LPM message
+ 285:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @retval HAL status
+ 286:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   */
+ 287:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** __weak void HAL_PCDEx_LPM_Callback(PCD_HandleTypeDef *hpcd, PCD_LPM_MsgTypeDef msg)
+ 288:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** {
+ 337              		.loc 1 288 1 is_stmt 1 view -0
+ 338              		.cfi_startproc
+ARM GAS  /tmp/cclqZ0bq.s 			page 12
+
+
+ 339              		@ args = 0, pretend = 0, frame = 0
+ 340              		@ frame_needed = 0, uses_anonymous_args = 0
+ 341              		@ link register save eliminated.
+ 289:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   /* Prevent unused argument(s) compilation warning */
+ 290:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   UNUSED(hpcd);
+ 342              		.loc 1 290 3 view .LVU92
+ 291:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   UNUSED(msg);
+ 343              		.loc 1 291 3 view .LVU93
+ 292:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 293:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   /* NOTE : This function should not be modified, when the callback is needed,
+ 294:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****             the HAL_PCDEx_LPM_Callback could be implemented in the user file
+ 295:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****    */
+ 296:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** }
+ 344              		.loc 1 296 1 is_stmt 0 view .LVU94
+ 345              		@ sp needed
+ 346 0000 7047     		bx	lr
+ 347              		.cfi_endproc
+ 348              	.LFE53:
+ 350              		.section	.text.HAL_PCDEx_BCD_Callback,"ax",%progbits
+ 351              		.align	1
+ 352              		.weak	HAL_PCDEx_BCD_Callback
+ 353              		.syntax unified
+ 354              		.code	16
+ 355              		.thumb_func
+ 357              	HAL_PCDEx_BCD_Callback:
+ 358              	.LVL23:
+ 359              	.LFB54:
+ 297:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 298:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** /**
+ 299:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @brief  Send BatteryCharging message to user layer callback.
+ 300:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @param  hpcd PCD handle
+ 301:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @param  msg LPM message
+ 302:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   * @retval HAL status
+ 303:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   */
+ 304:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** __weak void HAL_PCDEx_BCD_Callback(PCD_HandleTypeDef *hpcd, PCD_BCD_MsgTypeDef msg)
+ 305:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** {
+ 360              		.loc 1 305 1 is_stmt 1 view -0
+ 361              		.cfi_startproc
+ 362              		@ args = 0, pretend = 0, frame = 0
+ 363              		@ frame_needed = 0, uses_anonymous_args = 0
+ 364              		@ link register save eliminated.
+ 306:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   /* Prevent unused argument(s) compilation warning */
+ 307:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   UNUSED(hpcd);
+ 365              		.loc 1 307 3 view .LVU96
+ 308:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   UNUSED(msg);
+ 366              		.loc 1 308 3 view .LVU97
+ 309:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 310:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   /* NOTE : This function should not be modified, when the callback is needed,
+ 311:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****             the HAL_PCDEx_BCD_Callback could be implemented in the user file
+ 312:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****    */
+ 313:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** }
+ 367              		.loc 1 313 1 is_stmt 0 view .LVU98
+ 368              		@ sp needed
+ 369 0000 7047     		bx	lr
+ 370              		.cfi_endproc
+ 371              	.LFE54:
+ 373              		.section	.text.HAL_PCDEx_BCD_VBUSDetect,"ax",%progbits
+ARM GAS  /tmp/cclqZ0bq.s 			page 13
+
+
+ 374              		.align	1
+ 375              		.global	HAL_PCDEx_BCD_VBUSDetect
+ 376              		.syntax unified
+ 377              		.code	16
+ 378              		.thumb_func
+ 380              	HAL_PCDEx_BCD_VBUSDetect:
+ 381              	.LVL24:
+ 382              	.LFB50:
+ 160:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USB_TypeDef *USBx = hpcd->Instance;
+ 383              		.loc 1 160 1 is_stmt 1 view -0
+ 384              		.cfi_startproc
+ 385              		@ args = 0, pretend = 0, frame = 0
+ 386              		@ frame_needed = 0, uses_anonymous_args = 0
+ 160:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USB_TypeDef *USBx = hpcd->Instance;
+ 387              		.loc 1 160 1 is_stmt 0 view .LVU100
+ 388 0000 F8B5     		push	{r3, r4, r5, r6, r7, lr}
+ 389              	.LCFI1:
+ 390              		.cfi_def_cfa_offset 24
+ 391              		.cfi_offset 3, -24
+ 392              		.cfi_offset 4, -20
+ 393              		.cfi_offset 5, -16
+ 394              		.cfi_offset 6, -12
+ 395              		.cfi_offset 7, -8
+ 396              		.cfi_offset 14, -4
+ 397 0002 0500     		movs	r5, r0
+ 161:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   uint32_t tickstart = HAL_GetTick();
+ 398              		.loc 1 161 3 is_stmt 1 view .LVU101
+ 161:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   uint32_t tickstart = HAL_GetTick();
+ 399              		.loc 1 161 16 is_stmt 0 view .LVU102
+ 400 0004 0468     		ldr	r4, [r0]
+ 401              	.LVL25:
+ 162:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 402              		.loc 1 162 3 is_stmt 1 view .LVU103
+ 162:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 403              		.loc 1 162 24 is_stmt 0 view .LVU104
+ 404 0006 FFF7FEFF 		bl	HAL_GetTick
+ 405              	.LVL26:
+ 162:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 406              		.loc 1 162 24 view .LVU105
+ 407 000a 0700     		movs	r7, r0
+ 408              	.LVL27:
+ 165:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 409              		.loc 1 165 3 is_stmt 1 view .LVU106
+ 410 000c 9620     		movs	r0, #150
+ 411              	.LVL28:
+ 165:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 412              		.loc 1 165 3 is_stmt 0 view .LVU107
+ 413 000e 4000     		lsls	r0, r0, #1
+ 414 0010 FFF7FEFF 		bl	HAL_Delay
+ 415              	.LVL29:
+ 168:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   {
+ 416              		.loc 1 168 3 is_stmt 1 view .LVU108
+ 168:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   {
+ 417              		.loc 1 168 12 is_stmt 0 view .LVU109
+ 418 0014 5823     		movs	r3, #88
+ 419 0016 E35A     		ldrh	r3, [r4, r3]
+ 168:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   {
+ARM GAS  /tmp/cclqZ0bq.s 			page 14
+
+
+ 420              		.loc 1 168 6 view .LVU110
+ 421 0018 DB06     		lsls	r3, r3, #27
+ 422 001a 29D4     		bmi	.L20
+ 423              	.L13:
+ 178:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   HAL_Delay(50U);
+ 424              		.loc 1 178 3 is_stmt 1 view .LVU111
+ 178:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   HAL_Delay(50U);
+ 425              		.loc 1 178 7 is_stmt 0 view .LVU112
+ 426 001c 5826     		movs	r6, #88
+ 427 001e A35B     		ldrh	r3, [r4, r6]
+ 178:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   HAL_Delay(50U);
+ 428              		.loc 1 178 14 view .LVU113
+ 429 0020 0222     		movs	r2, #2
+ 430 0022 9343     		bics	r3, r2
+ 431 0024 A353     		strh	r3, [r4, r6]
+ 179:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   USBx->BCDR |= (USB_BCDR_PDEN);
+ 432              		.loc 1 179 3 is_stmt 1 view .LVU114
+ 433 0026 3220     		movs	r0, #50
+ 434 0028 FFF7FEFF 		bl	HAL_Delay
+ 435              	.LVL30:
+ 180:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   HAL_Delay(50U);
+ 436              		.loc 1 180 3 view .LVU115
+ 180:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   HAL_Delay(50U);
+ 437              		.loc 1 180 7 is_stmt 0 view .LVU116
+ 438 002c A35B     		ldrh	r3, [r4, r6]
+ 180:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   HAL_Delay(50U);
+ 439              		.loc 1 180 14 view .LVU117
+ 440 002e 0422     		movs	r2, #4
+ 441 0030 1343     		orrs	r3, r2
+ 442 0032 9BB2     		uxth	r3, r3
+ 443 0034 A353     		strh	r3, [r4, r6]
+ 181:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 444              		.loc 1 181 3 is_stmt 1 view .LVU118
+ 445 0036 3220     		movs	r0, #50
+ 446 0038 FFF7FEFF 		bl	HAL_Delay
+ 447              	.LVL31:
+ 184:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   {
+ 448              		.loc 1 184 3 view .LVU119
+ 184:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   {
+ 449              		.loc 1 184 12 is_stmt 0 view .LVU120
+ 450 003c A35B     		ldrh	r3, [r4, r6]
+ 184:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   {
+ 451              		.loc 1 184 6 view .LVU121
+ 452 003e 9B06     		lsls	r3, r3, #26
+ 453 0040 20D5     		bpl	.L14
+ 188:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     HAL_Delay(50U);
+ 454              		.loc 1 188 5 is_stmt 1 view .LVU122
+ 188:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     HAL_Delay(50U);
+ 455              		.loc 1 188 9 is_stmt 0 view .LVU123
+ 456 0042 A35B     		ldrh	r3, [r4, r6]
+ 188:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     HAL_Delay(50U);
+ 457              		.loc 1 188 16 view .LVU124
+ 458 0044 0422     		movs	r2, #4
+ 459 0046 9343     		bics	r3, r2
+ 460 0048 A353     		strh	r3, [r4, r6]
+ 189:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     USBx->BCDR |= (USB_BCDR_SDEN);
+ 461              		.loc 1 189 5 is_stmt 1 view .LVU125
+ARM GAS  /tmp/cclqZ0bq.s 			page 15
+
+
+ 462 004a 3220     		movs	r0, #50
+ 463 004c FFF7FEFF 		bl	HAL_Delay
+ 464              	.LVL32:
+ 190:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     HAL_Delay(50U);
+ 465              		.loc 1 190 5 view .LVU126
+ 190:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     HAL_Delay(50U);
+ 466              		.loc 1 190 9 is_stmt 0 view .LVU127
+ 467 0050 A35B     		ldrh	r3, [r4, r6]
+ 190:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     HAL_Delay(50U);
+ 468              		.loc 1 190 16 view .LVU128
+ 469 0052 0822     		movs	r2, #8
+ 470 0054 1343     		orrs	r3, r2
+ 471 0056 9BB2     		uxth	r3, r3
+ 472 0058 A353     		strh	r3, [r4, r6]
+ 191:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 473              		.loc 1 191 5 is_stmt 1 view .LVU129
+ 474 005a 3220     		movs	r0, #50
+ 475 005c FFF7FEFF 		bl	HAL_Delay
+ 476              	.LVL33:
+ 194:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     {
+ 477              		.loc 1 194 5 view .LVU130
+ 194:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     {
+ 478              		.loc 1 194 14 is_stmt 0 view .LVU131
+ 479 0060 A35B     		ldrh	r3, [r4, r6]
+ 194:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****     {
+ 480              		.loc 1 194 8 view .LVU132
+ 481 0062 5B06     		lsls	r3, r3, #25
+ 482 0064 09D5     		bpl	.L15
+ 200:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #endif /* USE_HAL_PCD_REGISTER_CALLBACKS */
+ 483              		.loc 1 200 7 is_stmt 1 view .LVU133
+ 484 0066 FB21     		movs	r1, #251
+ 485 0068 2800     		movs	r0, r5
+ 486 006a FFF7FEFF 		bl	HAL_PCDEx_BCD_Callback
+ 487              	.LVL34:
+ 488 006e 0DE0     		b	.L16
+ 489              	.L20:
+ 173:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #endif /* USE_HAL_PCD_REGISTER_CALLBACKS */
+ 490              		.loc 1 173 5 view .LVU134
+ 491 0070 FE21     		movs	r1, #254
+ 492 0072 2800     		movs	r0, r5
+ 493 0074 FFF7FEFF 		bl	HAL_PCDEx_BCD_Callback
+ 494              	.LVL35:
+ 495 0078 D0E7     		b	.L13
+ 496              	.L15:
+ 209:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #endif /* USE_HAL_PCD_REGISTER_CALLBACKS */
+ 497              		.loc 1 209 7 view .LVU135
+ 498 007a FC21     		movs	r1, #252
+ 499 007c 2800     		movs	r0, r5
+ 500 007e FFF7FEFF 		bl	HAL_PCDEx_BCD_Callback
+ 501              	.LVL36:
+ 502 0082 03E0     		b	.L16
+ 503              	.L14:
+ 219:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #endif /* USE_HAL_PCD_REGISTER_CALLBACKS */
+ 504              		.loc 1 219 5 view .LVU136
+ 505 0084 FD21     		movs	r1, #253
+ 506 0086 2800     		movs	r0, r5
+ 507 0088 FFF7FEFF 		bl	HAL_PCDEx_BCD_Callback
+ARM GAS  /tmp/cclqZ0bq.s 			page 16
+
+
+ 508              	.LVL37:
+ 509              	.L16:
+ 224:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 510              		.loc 1 224 3 view .LVU137
+ 224:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 511              		.loc 1 224 9 is_stmt 0 view .LVU138
+ 512 008c 2800     		movs	r0, r5
+ 513 008e FFF7FEFF 		bl	HAL_PCDEx_DeActivateBCD
+ 514              	.LVL38:
+ 227:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   {
+ 515              		.loc 1 227 3 is_stmt 1 view .LVU139
+ 227:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   {
+ 516              		.loc 1 227 8 is_stmt 0 view .LVU140
+ 517 0092 FFF7FEFF 		bl	HAL_GetTick
+ 518              	.LVL39:
+ 227:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   {
+ 519              		.loc 1 227 22 discriminator 1 view .LVU141
+ 520 0096 C01B     		subs	r0, r0, r7
+ 227:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c ****   {
+ 521              		.loc 1 227 6 discriminator 1 view .LVU142
+ 522 0098 FA23     		movs	r3, #250
+ 523 009a 9B00     		lsls	r3, r3, #2
+ 524 009c 9842     		cmp	r0, r3
+ 525 009e 04D9     		bls	.L17
+ 232:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #endif /* USE_HAL_PCD_REGISTER_CALLBACKS */
+ 526              		.loc 1 232 5 is_stmt 1 view .LVU143
+ 527 00a0 FF21     		movs	r1, #255
+ 528 00a2 2800     		movs	r0, r5
+ 529 00a4 FFF7FEFF 		bl	HAL_PCDEx_BCD_Callback
+ 530              	.LVL40:
+ 531              	.L12:
+ 243:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 532              		.loc 1 243 1 is_stmt 0 view .LVU144
+ 533              		@ sp needed
+ 534              	.LVL41:
+ 535              	.LVL42:
+ 536              	.LVL43:
+ 243:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 537              		.loc 1 243 1 view .LVU145
+ 538 00a8 F8BD     		pop	{r3, r4, r5, r6, r7, pc}
+ 539              	.LVL44:
+ 540              	.L17:
+ 240:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** #endif /* USE_HAL_PCD_REGISTER_CALLBACKS */
+ 541              		.loc 1 240 5 is_stmt 1 view .LVU146
+ 542 00aa 0021     		movs	r1, #0
+ 543 00ac 2800     		movs	r0, r5
+ 544 00ae FFF7FEFF 		bl	HAL_PCDEx_BCD_Callback
+ 545              	.LVL45:
+ 243:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pcd_ex.c **** 
+ 546              		.loc 1 243 1 is_stmt 0 view .LVU147
+ 547 00b2 F9E7     		b	.L12
+ 548              		.cfi_endproc
+ 549              	.LFE50:
+ 551              		.text
+ 552              	.Letext0:
+ 553              		.file 2 "/usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h"
+ 554              		.file 3 "Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l052xx.h"
+ARM GAS  /tmp/cclqZ0bq.s 			page 17
+
+
+ 555              		.file 4 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_def.h"
+ 556              		.file 5 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_ll_usb.h"
+ 557              		.file 6 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_pcd.h"
+ 558              		.file 7 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal.h"
+ARM GAS  /tmp/cclqZ0bq.s 			page 18
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 stm32l0xx_hal_pcd_ex.c
+     /tmp/cclqZ0bq.s:19     .text.HAL_PCDEx_PMAConfig:00000000 $t
+     /tmp/cclqZ0bq.s:25     .text.HAL_PCDEx_PMAConfig:00000000 HAL_PCDEx_PMAConfig
+     /tmp/cclqZ0bq.s:112    .text.HAL_PCDEx_ActivateBCD:00000000 $t
+     /tmp/cclqZ0bq.s:118    .text.HAL_PCDEx_ActivateBCD:00000000 HAL_PCDEx_ActivateBCD
+     /tmp/cclqZ0bq.s:178    .text.HAL_PCDEx_DeActivateBCD:00000000 $t
+     /tmp/cclqZ0bq.s:184    .text.HAL_PCDEx_DeActivateBCD:00000000 HAL_PCDEx_DeActivateBCD
+     /tmp/cclqZ0bq.s:221    .text.HAL_PCDEx_ActivateLPM:00000000 $t
+     /tmp/cclqZ0bq.s:227    .text.HAL_PCDEx_ActivateLPM:00000000 HAL_PCDEx_ActivateLPM
+     /tmp/cclqZ0bq.s:278    .text.HAL_PCDEx_DeActivateLPM:00000000 $t
+     /tmp/cclqZ0bq.s:284    .text.HAL_PCDEx_DeActivateLPM:00000000 HAL_PCDEx_DeActivateLPM
+     /tmp/cclqZ0bq.s:328    .text.HAL_PCDEx_LPM_Callback:00000000 $t
+     /tmp/cclqZ0bq.s:334    .text.HAL_PCDEx_LPM_Callback:00000000 HAL_PCDEx_LPM_Callback
+     /tmp/cclqZ0bq.s:351    .text.HAL_PCDEx_BCD_Callback:00000000 $t
+     /tmp/cclqZ0bq.s:357    .text.HAL_PCDEx_BCD_Callback:00000000 HAL_PCDEx_BCD_Callback
+     /tmp/cclqZ0bq.s:374    .text.HAL_PCDEx_BCD_VBUSDetect:00000000 $t
+     /tmp/cclqZ0bq.s:380    .text.HAL_PCDEx_BCD_VBUSDetect:00000000 HAL_PCDEx_BCD_VBUSDetect
+
+UNDEFINED SYMBOLS
+HAL_GetTick
+HAL_Delay

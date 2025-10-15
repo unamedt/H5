@@ -1,0 +1,1050 @@
+ARM GAS  /tmp/ccOWnwFs.s 			page 1
+
+
+   1              		.cpu cortex-m0plus
+   2              		.arch armv6s-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 1
+  11              		.eabi_attribute 34, 0
+  12              		.eabi_attribute 18, 4
+  13              		.file	"stm32l0xx_hal_adc_ex.c"
+  14              		.text
+  15              	.Ltext0:
+  16              		.cfi_sections	.debug_frame
+  17              		.file 1 "Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c"
+  18              		.section	.text.HAL_ADCEx_Calibration_Start,"ax",%progbits
+  19              		.align	1
+  20              		.global	HAL_ADCEx_Calibration_Start
+  21              		.syntax unified
+  22              		.code	16
+  23              		.thumb_func
+  25              	HAL_ADCEx_Calibration_Start:
+  26              	.LVL0:
+  27              	.LFB47:
+   1:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /**
+   2:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   ******************************************************************************
+   3:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @file    stm32l0xx_hal_adc_ex.c
+   4:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @author  MCD Application Team
+   5:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @brief   This file provides firmware functions to manage the following
+   6:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *          functionalities of the Analog to Digital Convertor (ADC)
+   7:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *          peripheral:
+   8:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *           + Peripheral Control functions
+   9:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *          Other functions (generic functions) are available in file
+  10:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *          "stm32l0xx_hal_adc.c".
+  11:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *
+  12:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   ******************************************************************************
+  13:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @attention
+  14:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *
+  15:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * Copyright (c) 2016 STMicroelectronics.
+  16:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * All rights reserved.
+  17:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *
+  18:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * This software is licensed under terms that can be found in the LICENSE file
+  19:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * in the root directory of this software component.
+  20:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * If no LICENSE file comes with this software, it is provided AS-IS.
+  21:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *
+  22:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   ******************************************************************************
+  23:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   @verbatim
+  24:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   [..]
+  25:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   (@) Sections "ADC peripheral features" and "How to use this driver" are
+  26:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****       available in file of generic functions "stm32l0xx_hal_adc.c".
+  27:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   [..]
+  28:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   @endverbatim
+  29:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   ******************************************************************************
+  30:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   */
+  31:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ARM GAS  /tmp/ccOWnwFs.s 			page 2
+
+
+  32:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /* Includes ------------------------------------------------------------------*/
+  33:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** #include "stm32l0xx_hal.h"
+  34:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+  35:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /** @addtogroup STM32L0xx_HAL_Driver
+  36:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @{
+  37:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   */
+  38:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+  39:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /** @defgroup ADCEx ADCEx
+  40:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @brief ADC Extended HAL module driver
+  41:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @{
+  42:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   */
+  43:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+  44:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** #ifdef HAL_ADC_MODULE_ENABLED
+  45:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+  46:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /* Private typedef -----------------------------------------------------------*/
+  47:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /* Private define ------------------------------------------------------------*/
+  48:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+  49:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /** @defgroup ADCEx_Private_Constants ADC Extended Private Constants
+  50:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @{
+  51:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   */
+  52:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+  53:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /* Fixed timeout values for ADC calibration, enable settling time, disable  */
+  54:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /* settling time.                                                           */
+  55:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /* Values defined to be higher than worst cases: low clock frequency,       */
+  56:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /* maximum prescaler.                                                       */
+  57:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /* Unit: ms                                                                 */
+  58:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** #define ADC_CALIBRATION_TIMEOUT      10U
+  59:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+  60:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /* Delay for VREFINT stabilization time. */
+  61:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /* Internal reference startup time max value is 3ms  (refer to device datasheet, parameter TVREFINT
+  62:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /* Unit: ms */
+  63:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** #define SYSCFG_BUF_VREFINT_ENABLE_TIMEOUT       (3U)
+  64:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+  65:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /* Delay for TEMPSENSOR stabilization time. */
+  66:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /* Temperature sensor startup time max value is 10us  (refer to device datasheet, parameter tSTART)
+  67:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /* Unit: ms */
+  68:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** #define SYSCFG_BUF_TEMPSENSOR_ENABLE_TIMEOUT    (1U)
+  69:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+  70:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /* Private macro -------------------------------------------------------------*/
+  71:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /* Private variables ---------------------------------------------------------*/
+  72:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /* Private function prototypes -----------------------------------------------*/
+  73:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /* Exported functions --------------------------------------------------------*/
+  74:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+  75:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /** @defgroup ADCEx_Exported_Functions ADC Extended Exported Functions
+  76:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @{
+  77:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   */
+  78:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+  79:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /** @defgroup ADCEx_Exported_Functions_Group1 Extended Input and Output operation functions
+  80:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @brief    Extended IO operation functions
+  81:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *
+  82:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** @verbatim
+  83:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****  ===============================================================================
+  84:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****                       ##### IO operation functions #####
+  85:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****  ===============================================================================
+  86:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     [..]  This section provides functions allowing to:
+  87:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****       (+) Perform the ADC calibration.
+  88:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** @endverbatim
+ARM GAS  /tmp/ccOWnwFs.s 			page 3
+
+
+  89:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @{
+  90:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   */
+  91:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+  92:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /**
+  93:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @brief  Perform an ADC automatic self-calibration
+  94:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *         Calibration prerequisite: ADC must be disabled (execute this
+  95:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *         function before HAL_ADC_Start() or after HAL_ADC_Stop() ).
+  96:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @note   Calibration factor can be read after calibration, using function
+  97:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *         HAL_ADC_GetValue() (value on 7 bits: from DR[6;0]).
+  98:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @param  hadc       ADC handle
+  99:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @param  SingleDiff Selection of single-ended or differential input
+ 100:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *          This parameter can be only of the following values:
+ 101:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *            @arg ADC_SINGLE_ENDED: Channel in mode input single ended
+ 102:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @retval HAL status
+ 103:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   */
+ 104:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** HAL_StatusTypeDef HAL_ADCEx_Calibration_Start(ADC_HandleTypeDef *hadc, uint32_t SingleDiff)
+ 105:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** {
+  28              		.loc 1 105 1 view -0
+  29              		.cfi_startproc
+  30              		@ args = 0, pretend = 0, frame = 0
+  31              		@ frame_needed = 0, uses_anonymous_args = 0
+  32              		.loc 1 105 1 is_stmt 0 view .LVU1
+  33 0000 70B5     		push	{r4, r5, r6, lr}
+  34              	.LCFI0:
+  35              		.cfi_def_cfa_offset 16
+  36              		.cfi_offset 4, -16
+  37              		.cfi_offset 5, -12
+  38              		.cfi_offset 6, -8
+  39              		.cfi_offset 14, -4
+  40 0002 0400     		movs	r4, r0
+ 106:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   HAL_StatusTypeDef tmp_hal_status = HAL_OK;
+  41              		.loc 1 106 3 is_stmt 1 view .LVU2
+  42              	.LVL1:
+ 107:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   uint32_t tickstart = 0U;
+  43              		.loc 1 107 3 view .LVU3
+ 108:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   uint32_t backup_setting_adc_dma_transfer = 0U; /* Note: Variable not declared as volatile because
+  44              		.loc 1 108 3 view .LVU4
+ 109:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 110:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Check the parameters */
+ 111:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   assert_param(IS_ADC_ALL_INSTANCE(hadc->Instance));
+  45              		.loc 1 111 3 view .LVU5
+ 112:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 113:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Prevent unused argument(s) compilation warning */
+ 114:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   UNUSED(SingleDiff);
+  46              		.loc 1 114 3 view .LVU6
+ 115:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 116:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Process locked */
+ 117:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   __HAL_LOCK(hadc);
+  47              		.loc 1 117 3 view .LVU7
+  48              		.loc 1 117 3 view .LVU8
+  49 0004 5023     		movs	r3, #80
+  50 0006 C35C     		ldrb	r3, [r0, r3]
+  51 0008 012B     		cmp	r3, #1
+  52 000a 4DD0     		beq	.L7
+  53              		.loc 1 117 3 discriminator 2 view .LVU9
+  54 000c 5023     		movs	r3, #80
+  55 000e 0122     		movs	r2, #1
+ARM GAS  /tmp/ccOWnwFs.s 			page 4
+
+
+  56 0010 C254     		strb	r2, [r0, r3]
+  57              		.loc 1 117 3 discriminator 2 view .LVU10
+ 118:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 119:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Calibration prerequisite: ADC must be disabled. */
+ 120:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   if (ADC_IS_ENABLE(hadc) == RESET)
+  58              		.loc 1 120 3 view .LVU11
+  59              		.loc 1 120 7 is_stmt 0 view .LVU12
+  60 0012 0368     		ldr	r3, [r0]
+  61 0014 9968     		ldr	r1, [r3, #8]
+  62              	.LVL2:
+  63              		.loc 1 120 7 view .LVU13
+  64 0016 0232     		adds	r2, r2, #2
+  65 0018 0A40     		ands	r2, r1
+  66 001a 012A     		cmp	r2, #1
+  67 001c 08D1     		bne	.L3
+  68              		.loc 1 120 7 discriminator 1 view .LVU14
+  69 001e 1A68     		ldr	r2, [r3]
+  70 0020 D207     		lsls	r2, r2, #31
+  71 0022 05D5     		bpl	.L3
+ 121:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   {
+ 122:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     /* Set ADC state */
+ 123:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     ADC_STATE_CLR_SET(hadc->State,
+ 124:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****                       HAL_ADC_STATE_REG_BUSY,
+ 125:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****                       HAL_ADC_STATE_BUSY_INTERNAL);
+ 126:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 127:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     /* Disable ADC DMA transfer request during calibration */
+ 128:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     /* Note: Specificity of this STM32 series: Calibration factor is           */
+ 129:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     /*       available in data register and also transferred by DMA.           */
+ 130:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     /*       To not insert ADC calibration factor among ADC conversion data   */
+ 131:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     /*       in array variable, DMA transfer must be disabled during          */
+ 132:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     /*       calibration.                                                     */
+ 133:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     backup_setting_adc_dma_transfer = READ_BIT(hadc->Instance->CFGR1, ADC_CFGR1_DMAEN | ADC_CFGR1_D
+ 134:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     CLEAR_BIT(hadc->Instance->CFGR1, ADC_CFGR1_DMAEN | ADC_CFGR1_DMACFG);
+ 135:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 136:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     /* Start ADC calibration */
+ 137:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     hadc->Instance->CR |= ADC_CR_ADCAL;
+ 138:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 139:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     tickstart = HAL_GetTick();
+ 140:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 141:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     /* Wait for calibration completion */
+ 142:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     while (HAL_IS_BIT_SET(hadc->Instance->CR, ADC_CR_ADCAL))
+ 143:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     {
+ 144:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****       if ((HAL_GetTick() - tickstart) > ADC_CALIBRATION_TIMEOUT)
+ 145:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****       {
+ 146:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****         /* New check to avoid false timeout detection in case of preemption */
+ 147:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****         if (HAL_IS_BIT_SET(hadc->Instance->CR, ADC_CR_ADCAL))
+ 148:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****         {
+ 149:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****           /* Update ADC state machine to error */
+ 150:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****           ADC_STATE_CLR_SET(hadc->State,
+ 151:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****                             HAL_ADC_STATE_BUSY_INTERNAL,
+ 152:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****                             HAL_ADC_STATE_ERROR_INTERNAL);
+ 153:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 154:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****           /* Process unlocked */
+ 155:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****           __HAL_UNLOCK(hadc);
+ 156:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 157:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****           return HAL_ERROR;
+ 158:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****         }
+ARM GAS  /tmp/ccOWnwFs.s 			page 5
+
+
+ 159:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****       }
+ 160:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     }
+ 161:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 162:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     /* Restore ADC DMA transfer request after calibration */
+ 163:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     SET_BIT(hadc->Instance->CFGR1, backup_setting_adc_dma_transfer);
+ 164:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 165:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     /* Set ADC state */
+ 166:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     ADC_STATE_CLR_SET(hadc->State,
+ 167:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****                       HAL_ADC_STATE_BUSY_INTERNAL,
+ 168:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****                       HAL_ADC_STATE_READY);
+ 169:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   }
+ 170:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   else
+ 171:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   {
+ 172:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     /* Update ADC state machine to error */
+ 173:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     SET_BIT(hadc->State, HAL_ADC_STATE_ERROR_CONFIG);
+  72              		.loc 1 173 5 is_stmt 1 view .LVU15
+  73 0024 436D     		ldr	r3, [r0, #84]
+  74 0026 2022     		movs	r2, #32
+  75 0028 1343     		orrs	r3, r2
+  76 002a 4365     		str	r3, [r0, #84]
+ 174:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 175:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     tmp_hal_status = HAL_ERROR;
+  77              		.loc 1 175 5 view .LVU16
+  78              	.LVL3:
+  79              		.loc 1 175 20 is_stmt 0 view .LVU17
+  80 002c 0120     		movs	r0, #1
+  81              	.LVL4:
+  82              		.loc 1 175 20 view .LVU18
+  83 002e 37E0     		b	.L4
+  84              	.LVL5:
+  85              	.L3:
+ 123:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****                       HAL_ADC_STATE_REG_BUSY,
+  86              		.loc 1 123 5 is_stmt 1 view .LVU19
+  87 0030 626D     		ldr	r2, [r4, #84]
+  88 0032 1E49     		ldr	r1, .L10
+  89 0034 0A40     		ands	r2, r1
+  90 0036 0631     		adds	r1, r1, #6
+  91 0038 FF31     		adds	r1, r1, #255
+  92 003a 0A43     		orrs	r2, r1
+  93 003c 6265     		str	r2, [r4, #84]
+ 133:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     CLEAR_BIT(hadc->Instance->CFGR1, ADC_CFGR1_DMAEN | ADC_CFGR1_DMACFG);
+  94              		.loc 1 133 5 view .LVU20
+ 133:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     CLEAR_BIT(hadc->Instance->CFGR1, ADC_CFGR1_DMAEN | ADC_CFGR1_DMACFG);
+  95              		.loc 1 133 39 is_stmt 0 view .LVU21
+  96 003e DE68     		ldr	r6, [r3, #12]
+ 133:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     CLEAR_BIT(hadc->Instance->CFGR1, ADC_CFGR1_DMAEN | ADC_CFGR1_DMACFG);
+  97              		.loc 1 133 37 view .LVU22
+  98 0040 0131     		adds	r1, r1, #1
+  99 0042 0E40     		ands	r6, r1
+ 100              	.LVL6:
+ 134:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 101              		.loc 1 134 5 is_stmt 1 view .LVU23
+ 102 0044 DA68     		ldr	r2, [r3, #12]
+ 103 0046 8A43     		bics	r2, r1
+ 104 0048 DA60     		str	r2, [r3, #12]
+ 137:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 105              		.loc 1 137 5 view .LVU24
+ARM GAS  /tmp/ccOWnwFs.s 			page 6
+
+
+ 137:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 106              		.loc 1 137 9 is_stmt 0 view .LVU25
+ 107 004a 2268     		ldr	r2, [r4]
+ 137:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 108              		.loc 1 137 19 view .LVU26
+ 109 004c 9168     		ldr	r1, [r2, #8]
+ 137:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 110              		.loc 1 137 24 view .LVU27
+ 111 004e 8023     		movs	r3, #128
+ 112 0050 1B06     		lsls	r3, r3, #24
+ 113 0052 0B43     		orrs	r3, r1
+ 114 0054 9360     		str	r3, [r2, #8]
+ 139:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 115              		.loc 1 139 5 is_stmt 1 view .LVU28
+ 139:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 116              		.loc 1 139 17 is_stmt 0 view .LVU29
+ 117 0056 FFF7FEFF 		bl	HAL_GetTick
+ 118              	.LVL7:
+ 139:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 119              		.loc 1 139 17 view .LVU30
+ 120 005a 0500     		movs	r5, r0
+ 121              	.LVL8:
+ 142:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     {
+ 122              		.loc 1 142 5 is_stmt 1 view .LVU31
+ 123              	.L5:
+ 142:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     {
+ 124              		.loc 1 142 12 view .LVU32
+ 125 005c 2368     		ldr	r3, [r4]
+ 126 005e 9A68     		ldr	r2, [r3, #8]
+ 127 0060 002A     		cmp	r2, #0
+ 128 0062 13DA     		bge	.L9
+ 144:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****       {
+ 129              		.loc 1 144 7 view .LVU33
+ 144:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****       {
+ 130              		.loc 1 144 12 is_stmt 0 view .LVU34
+ 131 0064 FFF7FEFF 		bl	HAL_GetTick
+ 132              	.LVL9:
+ 144:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****       {
+ 133              		.loc 1 144 26 discriminator 1 view .LVU35
+ 134 0068 401B     		subs	r0, r0, r5
+ 144:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****       {
+ 135              		.loc 1 144 10 discriminator 1 view .LVU36
+ 136 006a 0A28     		cmp	r0, #10
+ 137 006c F6D9     		bls	.L5
+ 147:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****         {
+ 138              		.loc 1 147 9 is_stmt 1 view .LVU37
+ 147:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****         {
+ 139              		.loc 1 147 13 is_stmt 0 view .LVU38
+ 140 006e 2368     		ldr	r3, [r4]
+ 141 0070 9B68     		ldr	r3, [r3, #8]
+ 147:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****         {
+ 142              		.loc 1 147 12 view .LVU39
+ 143 0072 002B     		cmp	r3, #0
+ 144 0074 F2DA     		bge	.L5
+ 150:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****                             HAL_ADC_STATE_BUSY_INTERNAL,
+ 145              		.loc 1 150 11 is_stmt 1 view .LVU40
+ 146 0076 636D     		ldr	r3, [r4, #84]
+ARM GAS  /tmp/ccOWnwFs.s 			page 7
+
+
+ 147 0078 1222     		movs	r2, #18
+ 148 007a 9343     		bics	r3, r2
+ 149 007c 023A     		subs	r2, r2, #2
+ 150 007e 1343     		orrs	r3, r2
+ 151 0080 6365     		str	r3, [r4, #84]
+ 155:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 152              		.loc 1 155 11 view .LVU41
+ 155:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 153              		.loc 1 155 11 view .LVU42
+ 154 0082 5023     		movs	r3, #80
+ 155 0084 0022     		movs	r2, #0
+ 156 0086 E254     		strb	r2, [r4, r3]
+ 155:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 157              		.loc 1 155 11 view .LVU43
+ 157:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****         }
+ 158              		.loc 1 157 11 view .LVU44
+ 157:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****         }
+ 159              		.loc 1 157 18 is_stmt 0 view .LVU45
+ 160 0088 0120     		movs	r0, #1
+ 161 008a 0CE0     		b	.L2
+ 162              	.L9:
+ 163:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 163              		.loc 1 163 5 is_stmt 1 view .LVU46
+ 164 008c DA68     		ldr	r2, [r3, #12]
+ 165 008e 3243     		orrs	r2, r6
+ 166 0090 DA60     		str	r2, [r3, #12]
+ 166:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****                       HAL_ADC_STATE_BUSY_INTERNAL,
+ 167              		.loc 1 166 5 view .LVU47
+ 168 0092 636D     		ldr	r3, [r4, #84]
+ 169 0094 0322     		movs	r2, #3
+ 170 0096 9343     		bics	r3, r2
+ 171 0098 023A     		subs	r2, r2, #2
+ 172 009a 1343     		orrs	r3, r2
+ 173 009c 6365     		str	r3, [r4, #84]
+ 106:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   uint32_t tickstart = 0U;
+ 174              		.loc 1 106 21 is_stmt 0 view .LVU48
+ 175 009e 0020     		movs	r0, #0
+ 176              	.LVL10:
+ 177              	.L4:
+ 176:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   }
+ 177:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 178:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Process unlocked */
+ 179:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   __HAL_UNLOCK(hadc);
+ 178              		.loc 1 179 3 is_stmt 1 view .LVU49
+ 179              		.loc 1 179 3 view .LVU50
+ 180 00a0 5023     		movs	r3, #80
+ 181 00a2 0022     		movs	r2, #0
+ 182 00a4 E254     		strb	r2, [r4, r3]
+ 183              		.loc 1 179 3 view .LVU51
+ 180:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 181:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Return function status */
+ 182:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   return tmp_hal_status;
+ 184              		.loc 1 182 3 view .LVU52
+ 185              	.LVL11:
+ 186              	.L2:
+ 183:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** }
+ 187              		.loc 1 183 1 is_stmt 0 view .LVU53
+ARM GAS  /tmp/ccOWnwFs.s 			page 8
+
+
+ 188              		@ sp needed
+ 189              	.LVL12:
+ 190              		.loc 1 183 1 view .LVU54
+ 191 00a6 70BD     		pop	{r4, r5, r6, pc}
+ 192              	.LVL13:
+ 193              	.L7:
+ 117:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 194              		.loc 1 117 3 discriminator 1 view .LVU55
+ 195 00a8 0220     		movs	r0, #2
+ 196              	.LVL14:
+ 117:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 197              		.loc 1 117 3 discriminator 1 view .LVU56
+ 198 00aa FCE7     		b	.L2
+ 199              	.L11:
+ 200              		.align	2
+ 201              	.L10:
+ 202 00ac FDFEFFFF 		.word	-259
+ 203              		.cfi_endproc
+ 204              	.LFE47:
+ 206              		.section	.text.HAL_ADCEx_Calibration_GetValue,"ax",%progbits
+ 207              		.align	1
+ 208              		.global	HAL_ADCEx_Calibration_GetValue
+ 209              		.syntax unified
+ 210              		.code	16
+ 211              		.thumb_func
+ 213              	HAL_ADCEx_Calibration_GetValue:
+ 214              	.LVL15:
+ 215              	.LFB48:
+ 184:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 185:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /**
+ 186:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @brief  Get the calibration factor.
+ 187:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @param  hadc ADC handle.
+ 188:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @param  SingleDiff This parameter can be only:
+ 189:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *           @arg ADC_SINGLE_ENDED: Channel in mode input single ended.
+ 190:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @retval Calibration value.
+ 191:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   */
+ 192:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** uint32_t HAL_ADCEx_Calibration_GetValue(ADC_HandleTypeDef *hadc, uint32_t SingleDiff)
+ 193:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** {
+ 216              		.loc 1 193 1 is_stmt 1 view -0
+ 217              		.cfi_startproc
+ 218              		@ args = 0, pretend = 0, frame = 0
+ 219              		@ frame_needed = 0, uses_anonymous_args = 0
+ 220              		@ link register save eliminated.
+ 194:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Check the parameters */
+ 195:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   assert_param(IS_ADC_ALL_INSTANCE(hadc->Instance));
+ 221              		.loc 1 195 3 view .LVU58
+ 196:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   assert_param(IS_ADC_SINGLE_DIFFERENTIAL(SingleDiff));
+ 222              		.loc 1 196 3 view .LVU59
+ 197:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 198:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Prevent unused argument(s) compilation warning */
+ 199:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   UNUSED(SingleDiff);
+ 223              		.loc 1 199 3 view .LVU60
+ 200:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 201:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Return the ADC calibration value */
+ 202:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   return ((hadc->Instance->CALFACT) & 0x0000007FU);
+ 224              		.loc 1 202 3 view .LVU61
+ 225              		.loc 1 202 16 is_stmt 0 view .LVU62
+ARM GAS  /tmp/ccOWnwFs.s 			page 9
+
+
+ 226 0000 0268     		ldr	r2, [r0]
+ 227              		.loc 1 202 26 view .LVU63
+ 228 0002 B423     		movs	r3, #180
+ 229 0004 D358     		ldr	r3, [r2, r3]
+ 230              		.loc 1 202 37 view .LVU64
+ 231 0006 7F20     		movs	r0, #127
+ 232              	.LVL16:
+ 233              		.loc 1 202 37 view .LVU65
+ 234 0008 1840     		ands	r0, r3
+ 203:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** }
+ 235              		.loc 1 203 1 view .LVU66
+ 236              		@ sp needed
+ 237 000a 7047     		bx	lr
+ 238              		.cfi_endproc
+ 239              	.LFE48:
+ 241              		.section	.text.HAL_ADCEx_Calibration_SetValue,"ax",%progbits
+ 242              		.align	1
+ 243              		.global	HAL_ADCEx_Calibration_SetValue
+ 244              		.syntax unified
+ 245              		.code	16
+ 246              		.thumb_func
+ 248              	HAL_ADCEx_Calibration_SetValue:
+ 249              	.LVL17:
+ 250              	.LFB49:
+ 204:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 205:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /**
+ 206:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @brief  Set the calibration factor to overwrite automatic conversion result.
+ 207:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *         ADC must be enabled and no conversion is ongoing.
+ 208:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @param  hadc ADC handle
+ 209:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @param  SingleDiff This parameter can be only:
+ 210:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *           @arg ADC_SINGLE_ENDED: Channel in mode input single ended.
+ 211:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @param  CalibrationFactor Calibration factor (coded on 7 bits maximum)
+ 212:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @retval HAL state
+ 213:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   */
+ 214:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** HAL_StatusTypeDef HAL_ADCEx_Calibration_SetValue(ADC_HandleTypeDef *hadc, uint32_t SingleDiff, uint
+ 215:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** {
+ 251              		.loc 1 215 1 is_stmt 1 view -0
+ 252              		.cfi_startproc
+ 253              		@ args = 0, pretend = 0, frame = 0
+ 254              		@ frame_needed = 0, uses_anonymous_args = 0
+ 255              		.loc 1 215 1 is_stmt 0 view .LVU68
+ 256 0000 30B5     		push	{r4, r5, lr}
+ 257              	.LCFI1:
+ 258              		.cfi_def_cfa_offset 12
+ 259              		.cfi_offset 4, -12
+ 260              		.cfi_offset 5, -8
+ 261              		.cfi_offset 14, -4
+ 262 0002 0300     		movs	r3, r0
+ 216:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   HAL_StatusTypeDef tmp_hal_status = HAL_OK;
+ 263              		.loc 1 216 3 is_stmt 1 view .LVU69
+ 264              	.LVL18:
+ 217:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 218:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Check the parameters */
+ 219:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   assert_param(IS_ADC_ALL_INSTANCE(hadc->Instance));
+ 265              		.loc 1 219 3 view .LVU70
+ 220:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   assert_param(IS_ADC_SINGLE_DIFFERENTIAL(SingleDiff));
+ 266              		.loc 1 220 3 view .LVU71
+ARM GAS  /tmp/ccOWnwFs.s 			page 10
+
+
+ 221:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   assert_param(IS_ADC_CALFACT(CalibrationFactor));
+ 267              		.loc 1 221 3 view .LVU72
+ 222:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 223:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Prevent unused argument(s) compilation warning */
+ 224:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   UNUSED(SingleDiff);
+ 268              		.loc 1 224 3 view .LVU73
+ 225:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 226:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Process locked */
+ 227:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   __HAL_LOCK(hadc);
+ 269              		.loc 1 227 3 view .LVU74
+ 270              		.loc 1 227 3 view .LVU75
+ 271 0004 5021     		movs	r1, #80
+ 272              	.LVL19:
+ 273              		.loc 1 227 3 is_stmt 0 view .LVU76
+ 274 0006 415C     		ldrb	r1, [r0, r1]
+ 275 0008 0129     		cmp	r1, #1
+ 276 000a 26D0     		beq	.L17
+ 277              		.loc 1 227 3 is_stmt 1 discriminator 2 view .LVU77
+ 278 000c 5021     		movs	r1, #80
+ 279 000e 0120     		movs	r0, #1
+ 280              	.LVL20:
+ 281              		.loc 1 227 3 is_stmt 0 discriminator 2 view .LVU78
+ 282 0010 5854     		strb	r0, [r3, r1]
+ 283              		.loc 1 227 3 is_stmt 1 discriminator 2 view .LVU79
+ 228:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 229:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Verification of hardware constraints before modifying the calibration    */
+ 230:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* factors register: ADC must be enabled, no conversion on going.           */
+ 231:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   if ((ADC_IS_ENABLE(hadc) != RESET)                            &&
+ 284              		.loc 1 231 3 view .LVU80
+ 285              		.loc 1 231 8 is_stmt 0 view .LVU81
+ 286 0012 1868     		ldr	r0, [r3]
+ 287 0014 8468     		ldr	r4, [r0, #8]
+ 288 0016 4D39     		subs	r1, r1, #77
+ 289 0018 2140     		ands	r1, r4
+ 290 001a 0129     		cmp	r1, #1
+ 291 001c 0CD0     		beq	.L20
+ 292              	.L15:
+ 232:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****       (ADC_IS_CONVERSION_ONGOING_REGULAR(hadc) == RESET))
+ 233:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   {
+ 234:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     /* Set the selected ADC calibration value */
+ 235:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     hadc->Instance->CALFACT &= ~ADC_CALFACT_CALFACT;
+ 236:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     hadc->Instance->CALFACT |= CalibrationFactor;
+ 237:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   }
+ 238:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   else
+ 239:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   {
+ 240:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     /* Update ADC state machine to error */
+ 241:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     SET_BIT(hadc->State, HAL_ADC_STATE_ERROR_INTERNAL);
+ 293              		.loc 1 241 5 is_stmt 1 view .LVU82
+ 294 001e 5A6D     		ldr	r2, [r3, #84]
+ 295              	.LVL21:
+ 296              		.loc 1 241 5 is_stmt 0 view .LVU83
+ 297 0020 1021     		movs	r1, #16
+ 298 0022 0A43     		orrs	r2, r1
+ 299 0024 5A65     		str	r2, [r3, #84]
+ 242:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     /* Update ADC state machine to error */
+ 243:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     SET_BIT(hadc->ErrorCode, HAL_ADC_ERROR_INTERNAL);
+ 300              		.loc 1 243 5 is_stmt 1 view .LVU84
+ARM GAS  /tmp/ccOWnwFs.s 			page 11
+
+
+ 301 0026 9A6D     		ldr	r2, [r3, #88]
+ 302 0028 0F39     		subs	r1, r1, #15
+ 303 002a 0A43     		orrs	r2, r1
+ 304 002c 9A65     		str	r2, [r3, #88]
+ 244:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 245:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     /* Update ADC state machine to error */
+ 246:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     tmp_hal_status = HAL_ERROR;
+ 305              		.loc 1 246 5 view .LVU85
+ 306              	.LVL22:
+ 307              		.loc 1 246 20 is_stmt 0 view .LVU86
+ 308 002e 0120     		movs	r0, #1
+ 309              	.LVL23:
+ 310              	.L16:
+ 247:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   }
+ 248:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 249:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Process unlocked */
+ 250:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   __HAL_UNLOCK(hadc);
+ 311              		.loc 1 250 3 is_stmt 1 view .LVU87
+ 312              		.loc 1 250 3 view .LVU88
+ 313 0030 5022     		movs	r2, #80
+ 314 0032 0021     		movs	r1, #0
+ 315 0034 9954     		strb	r1, [r3, r2]
+ 316              		.loc 1 250 3 view .LVU89
+ 251:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 252:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Return function status */
+ 253:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   return tmp_hal_status;
+ 317              		.loc 1 253 3 view .LVU90
+ 318              	.LVL24:
+ 319              	.L14:
+ 254:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** }
+ 320              		.loc 1 254 1 is_stmt 0 view .LVU91
+ 321              		@ sp needed
+ 322 0036 30BD     		pop	{r4, r5, pc}
+ 323              	.LVL25:
+ 324              	.L20:
+ 231:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****       (ADC_IS_CONVERSION_ONGOING_REGULAR(hadc) == RESET))
+ 325              		.loc 1 231 8 discriminator 1 view .LVU92
+ 326 0038 0168     		ldr	r1, [r0]
+ 327 003a C907     		lsls	r1, r1, #31
+ 328 003c EFD5     		bpl	.L15
+ 232:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   {
+ 329              		.loc 1 232 8 view .LVU93
+ 330 003e 8168     		ldr	r1, [r0, #8]
+ 231:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****       (ADC_IS_CONVERSION_ONGOING_REGULAR(hadc) == RESET))
+ 331              		.loc 1 231 65 discriminator 7 view .LVU94
+ 332 0040 4907     		lsls	r1, r1, #29
+ 333 0042 ECD4     		bmi	.L15
+ 235:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     hadc->Instance->CALFACT |= CalibrationFactor;
+ 334              		.loc 1 235 5 is_stmt 1 view .LVU95
+ 235:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     hadc->Instance->CALFACT |= CalibrationFactor;
+ 335              		.loc 1 235 19 is_stmt 0 view .LVU96
+ 336 0044 B421     		movs	r1, #180
+ 337 0046 4458     		ldr	r4, [r0, r1]
+ 235:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     hadc->Instance->CALFACT |= CalibrationFactor;
+ 338              		.loc 1 235 29 view .LVU97
+ 339 0048 7F25     		movs	r5, #127
+ 340 004a AC43     		bics	r4, r5
+ARM GAS  /tmp/ccOWnwFs.s 			page 12
+
+
+ 341 004c 4450     		str	r4, [r0, r1]
+ 236:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   }
+ 342              		.loc 1 236 5 is_stmt 1 view .LVU98
+ 236:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   }
+ 343              		.loc 1 236 9 is_stmt 0 view .LVU99
+ 344 004e 1C68     		ldr	r4, [r3]
+ 236:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   }
+ 345              		.loc 1 236 19 view .LVU100
+ 346 0050 6058     		ldr	r0, [r4, r1]
+ 236:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   }
+ 347              		.loc 1 236 29 view .LVU101
+ 348 0052 0243     		orrs	r2, r0
+ 349              	.LVL26:
+ 236:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   }
+ 350              		.loc 1 236 29 view .LVU102
+ 351 0054 6250     		str	r2, [r4, r1]
+ 216:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 352              		.loc 1 216 21 view .LVU103
+ 353 0056 0020     		movs	r0, #0
+ 236:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   }
+ 354              		.loc 1 236 29 view .LVU104
+ 355 0058 EAE7     		b	.L16
+ 356              	.LVL27:
+ 357              	.L17:
+ 227:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 358              		.loc 1 227 3 discriminator 1 view .LVU105
+ 359 005a 0220     		movs	r0, #2
+ 360              	.LVL28:
+ 227:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 361              		.loc 1 227 3 discriminator 1 view .LVU106
+ 362 005c EBE7     		b	.L14
+ 363              		.cfi_endproc
+ 364              	.LFE49:
+ 366              		.section	.text.HAL_ADCEx_EnableVREFINT,"ax",%progbits
+ 367              		.align	1
+ 368              		.global	HAL_ADCEx_EnableVREFINT
+ 369              		.syntax unified
+ 370              		.code	16
+ 371              		.thumb_func
+ 373              	HAL_ADCEx_EnableVREFINT:
+ 374              	.LFB50:
+ 255:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 256:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /**
+ 257:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @brief  Enables the buffer of Vrefint for the ADC, required when device is in mode low-power (l
+ 258:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *         However ADC is not functional in low-power mode, therefore these functions is not targe
+ 259:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *         For more details on procedure and buffer current consumption, refer to device reference
+ 260:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @note   This is functional only if the LOCK is not set.
+ 261:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @note   This API is obsolete. This equivalent configuration is done in HAL_ADC_ConfigChannel().
+ 262:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****             bit fields in ADC_CCR and SYSCFG_CFGR3 control the same signals to VREFINT and TempSens
+ 263:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @retval None
+ 264:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   */
+ 265:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** HAL_StatusTypeDef HAL_ADCEx_EnableVREFINT(void)
+ 266:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** {
+ 375              		.loc 1 266 1 is_stmt 1 view -0
+ 376              		.cfi_startproc
+ 377              		@ args = 0, pretend = 0, frame = 0
+ 378              		@ frame_needed = 0, uses_anonymous_args = 0
+ARM GAS  /tmp/ccOWnwFs.s 			page 13
+
+
+ 379 0000 10B5     		push	{r4, lr}
+ 380              	.LCFI2:
+ 381              		.cfi_def_cfa_offset 8
+ 382              		.cfi_offset 4, -8
+ 383              		.cfi_offset 14, -4
+ 267:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   uint32_t tickstart = 0U;
+ 384              		.loc 1 267 3 view .LVU108
+ 385              	.LVL29:
+ 268:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 269:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Enable the Buffer for the ADC by setting ENBUF_SENSOR_ADC bit in the CFGR3 register */
+ 270:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   SET_BIT(SYSCFG->CFGR3, SYSCFG_CFGR3_ENBUF_VREFINT_ADC);
+ 386              		.loc 1 270 3 view .LVU109
+ 387 0002 0D4A     		ldr	r2, .L27
+ 388 0004 116A     		ldr	r1, [r2, #32]
+ 389 0006 8023     		movs	r3, #128
+ 390 0008 5B00     		lsls	r3, r3, #1
+ 391 000a 0B43     		orrs	r3, r1
+ 392 000c 1362     		str	r3, [r2, #32]
+ 271:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 272:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Wait for Vrefint buffer effectively enabled */
+ 273:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Get tick count */
+ 274:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   tickstart = HAL_GetTick();
+ 393              		.loc 1 274 3 view .LVU110
+ 394              		.loc 1 274 15 is_stmt 0 view .LVU111
+ 395 000e FFF7FEFF 		bl	HAL_GetTick
+ 396              	.LVL30:
+ 397 0012 0400     		movs	r4, r0
+ 398              	.LVL31:
+ 275:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 276:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   while (HAL_IS_BIT_CLR(SYSCFG->CFGR3, SYSCFG_CFGR3_VREFINT_RDYF))
+ 399              		.loc 1 276 3 is_stmt 1 view .LVU112
+ 400              	.L22:
+ 401              		.loc 1 276 10 view .LVU113
+ 402 0014 084B     		ldr	r3, .L27
+ 403 0016 1B6A     		ldr	r3, [r3, #32]
+ 404 0018 5B00     		lsls	r3, r3, #1
+ 405 001a 0AD4     		bmi	.L26
+ 277:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   {
+ 278:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     if ((HAL_GetTick() - tickstart) > SYSCFG_BUF_VREFINT_ENABLE_TIMEOUT)
+ 406              		.loc 1 278 5 view .LVU114
+ 407              		.loc 1 278 10 is_stmt 0 view .LVU115
+ 408 001c FFF7FEFF 		bl	HAL_GetTick
+ 409              	.LVL32:
+ 410              		.loc 1 278 24 discriminator 1 view .LVU116
+ 411 0020 001B     		subs	r0, r0, r4
+ 412              		.loc 1 278 8 discriminator 1 view .LVU117
+ 413 0022 0328     		cmp	r0, #3
+ 414 0024 F6D9     		bls	.L22
+ 279:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     {
+ 280:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****       /* New check to avoid false timeout detection in case of preemption */
+ 281:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****       if (HAL_IS_BIT_CLR(SYSCFG->CFGR3, SYSCFG_CFGR3_VREFINT_RDYF))
+ 415              		.loc 1 281 7 is_stmt 1 view .LVU118
+ 416              		.loc 1 281 11 is_stmt 0 view .LVU119
+ 417 0026 044B     		ldr	r3, .L27
+ 418 0028 1B6A     		ldr	r3, [r3, #32]
+ 419              		.loc 1 281 10 view .LVU120
+ 420 002a 5B00     		lsls	r3, r3, #1
+ARM GAS  /tmp/ccOWnwFs.s 			page 14
+
+
+ 421 002c F2D4     		bmi	.L22
+ 282:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****       {
+ 283:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****         return HAL_ERROR;
+ 422              		.loc 1 283 16 view .LVU121
+ 423 002e 0120     		movs	r0, #1
+ 424 0030 00E0     		b	.L23
+ 425              	.L26:
+ 284:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****       }
+ 285:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     }
+ 286:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   }
+ 287:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 288:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   return HAL_OK;
+ 426              		.loc 1 288 10 view .LVU122
+ 427 0032 0020     		movs	r0, #0
+ 428              	.L23:
+ 289:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** }
+ 429              		.loc 1 289 1 view .LVU123
+ 430              		@ sp needed
+ 431              	.LVL33:
+ 432              		.loc 1 289 1 view .LVU124
+ 433 0034 10BD     		pop	{r4, pc}
+ 434              	.L28:
+ 435 0036 C046     		.align	2
+ 436              	.L27:
+ 437 0038 00000140 		.word	1073807360
+ 438              		.cfi_endproc
+ 439              	.LFE50:
+ 441              		.section	.text.HAL_ADCEx_DisableVREFINT,"ax",%progbits
+ 442              		.align	1
+ 443              		.global	HAL_ADCEx_DisableVREFINT
+ 444              		.syntax unified
+ 445              		.code	16
+ 446              		.thumb_func
+ 448              	HAL_ADCEx_DisableVREFINT:
+ 449              	.LFB51:
+ 290:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 291:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /**
+ 292:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @brief Disables the Buffer Vrefint for the ADC.
+ 293:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @note This is functional only if the LOCK is not set.
+ 294:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @note This API is obsolete. This equivalent configuration is done in HAL_ADC_ConfigChannel().
+ 295:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****           bit fields in ADC_CCR and SYSCFG_CFGR3 control the same signals to VREFINT and TempSensor
+ 296:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @retval None
+ 297:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   */
+ 298:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** void HAL_ADCEx_DisableVREFINT(void)
+ 299:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** {
+ 450              		.loc 1 299 1 is_stmt 1 view -0
+ 451              		.cfi_startproc
+ 452              		@ args = 0, pretend = 0, frame = 0
+ 453              		@ frame_needed = 0, uses_anonymous_args = 0
+ 454              		@ link register save eliminated.
+ 300:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Disable the Vrefint by resetting ENBUF_SENSOR_ADC bit in the CFGR3 register */
+ 301:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   CLEAR_BIT(SYSCFG->CFGR3, SYSCFG_CFGR3_ENBUF_VREFINT_ADC);
+ 455              		.loc 1 301 3 view .LVU126
+ 456 0000 024A     		ldr	r2, .L30
+ 457 0002 136A     		ldr	r3, [r2, #32]
+ 458 0004 0249     		ldr	r1, .L30+4
+ 459 0006 0B40     		ands	r3, r1
+ARM GAS  /tmp/ccOWnwFs.s 			page 15
+
+
+ 460 0008 1362     		str	r3, [r2, #32]
+ 302:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** }
+ 461              		.loc 1 302 1 is_stmt 0 view .LVU127
+ 462              		@ sp needed
+ 463 000a 7047     		bx	lr
+ 464              	.L31:
+ 465              		.align	2
+ 466              	.L30:
+ 467 000c 00000140 		.word	1073807360
+ 468 0010 FFFEFFFF 		.word	-257
+ 469              		.cfi_endproc
+ 470              	.LFE51:
+ 472              		.section	.text.HAL_ADCEx_EnableVREFINTTempSensor,"ax",%progbits
+ 473              		.align	1
+ 474              		.global	HAL_ADCEx_EnableVREFINTTempSensor
+ 475              		.syntax unified
+ 476              		.code	16
+ 477              		.thumb_func
+ 479              	HAL_ADCEx_EnableVREFINTTempSensor:
+ 480              	.LFB52:
+ 303:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 304:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /**
+ 305:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @brief  Enables the buffer of temperature sensor, when device is in mode low-power (low-power r
+ 306:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *         However ADC is not functional in low-power mode, therefore these functions is not targe
+ 307:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   *         For more details on procedure and buffer current consumption, refer to device reference
+ 308:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @note   This is functional only if the LOCK is not set.
+ 309:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @note   This API is obsolete. This equivalent configuration is done in HAL_ADC_ConfigChannel().
+ 310:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****             bit fields in ADC_CCR and SYSCFG_CFGR3 control the same signals to VREFINT and TempSens
+ 311:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @retval None
+ 312:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   */
+ 313:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** HAL_StatusTypeDef HAL_ADCEx_EnableVREFINTTempSensor(void)
+ 314:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** {
+ 481              		.loc 1 314 1 is_stmt 1 view -0
+ 482              		.cfi_startproc
+ 483              		@ args = 0, pretend = 0, frame = 0
+ 484              		@ frame_needed = 0, uses_anonymous_args = 0
+ 485 0000 10B5     		push	{r4, lr}
+ 486              	.LCFI3:
+ 487              		.cfi_def_cfa_offset 8
+ 488              		.cfi_offset 4, -8
+ 489              		.cfi_offset 14, -4
+ 315:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   uint32_t tickstart = 0U;
+ 490              		.loc 1 315 3 view .LVU129
+ 491              	.LVL34:
+ 316:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 317:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Enable the Buffer for the ADC by setting ENBUF_SENSOR_ADC bit in the CFGR3 register */
+ 318:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   SET_BIT(SYSCFG->CFGR3, SYSCFG_CFGR3_ENBUF_SENSOR_ADC);
+ 492              		.loc 1 318 3 view .LVU130
+ 493 0002 0D4A     		ldr	r2, .L38
+ 494 0004 116A     		ldr	r1, [r2, #32]
+ 495 0006 8023     		movs	r3, #128
+ 496 0008 9B00     		lsls	r3, r3, #2
+ 497 000a 0B43     		orrs	r3, r1
+ 498 000c 1362     		str	r3, [r2, #32]
+ 319:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 320:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Wait for Vrefint buffer effectively enabled */
+ 321:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Get tick count */
+ARM GAS  /tmp/ccOWnwFs.s 			page 16
+
+
+ 322:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   tickstart = HAL_GetTick();
+ 499              		.loc 1 322 3 view .LVU131
+ 500              		.loc 1 322 15 is_stmt 0 view .LVU132
+ 501 000e FFF7FEFF 		bl	HAL_GetTick
+ 502              	.LVL35:
+ 503 0012 0400     		movs	r4, r0
+ 504              	.LVL36:
+ 323:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 324:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   while (HAL_IS_BIT_CLR(SYSCFG->CFGR3, SYSCFG_CFGR3_VREFINT_RDYF))
+ 505              		.loc 1 324 3 is_stmt 1 view .LVU133
+ 506              	.L33:
+ 507              		.loc 1 324 10 view .LVU134
+ 508 0014 084B     		ldr	r3, .L38
+ 509 0016 1B6A     		ldr	r3, [r3, #32]
+ 510 0018 5B00     		lsls	r3, r3, #1
+ 511 001a 0AD4     		bmi	.L37
+ 325:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   {
+ 326:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     if ((HAL_GetTick() - tickstart) > SYSCFG_BUF_TEMPSENSOR_ENABLE_TIMEOUT)
+ 512              		.loc 1 326 5 view .LVU135
+ 513              		.loc 1 326 10 is_stmt 0 view .LVU136
+ 514 001c FFF7FEFF 		bl	HAL_GetTick
+ 515              	.LVL37:
+ 516              		.loc 1 326 24 discriminator 1 view .LVU137
+ 517 0020 001B     		subs	r0, r0, r4
+ 518              		.loc 1 326 8 discriminator 1 view .LVU138
+ 519 0022 0128     		cmp	r0, #1
+ 520 0024 F6D9     		bls	.L33
+ 327:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     {
+ 328:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****       /* New check to avoid false timeout detection in case of preemption */
+ 329:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****       if (HAL_IS_BIT_CLR(SYSCFG->CFGR3, SYSCFG_CFGR3_VREFINT_RDYF))
+ 521              		.loc 1 329 7 is_stmt 1 view .LVU139
+ 522              		.loc 1 329 11 is_stmt 0 view .LVU140
+ 523 0026 044B     		ldr	r3, .L38
+ 524 0028 1B6A     		ldr	r3, [r3, #32]
+ 525              		.loc 1 329 10 view .LVU141
+ 526 002a 5B00     		lsls	r3, r3, #1
+ 527 002c F2D4     		bmi	.L33
+ 330:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****       {
+ 331:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****         return HAL_ERROR;
+ 528              		.loc 1 331 16 view .LVU142
+ 529 002e 0120     		movs	r0, #1
+ 530 0030 00E0     		b	.L34
+ 531              	.L37:
+ 332:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****       }
+ 333:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****     }
+ 334:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   }
+ 335:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 336:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   return HAL_OK;
+ 532              		.loc 1 336 10 view .LVU143
+ 533 0032 0020     		movs	r0, #0
+ 534              	.L34:
+ 337:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** }
+ 535              		.loc 1 337 1 view .LVU144
+ 536              		@ sp needed
+ 537              	.LVL38:
+ 538              		.loc 1 337 1 view .LVU145
+ 539 0034 10BD     		pop	{r4, pc}
+ARM GAS  /tmp/ccOWnwFs.s 			page 17
+
+
+ 540              	.L39:
+ 541 0036 C046     		.align	2
+ 542              	.L38:
+ 543 0038 00000140 		.word	1073807360
+ 544              		.cfi_endproc
+ 545              	.LFE52:
+ 547              		.section	.text.HAL_ADCEx_DisableVREFINTTempSensor,"ax",%progbits
+ 548              		.align	1
+ 549              		.global	HAL_ADCEx_DisableVREFINTTempSensor
+ 550              		.syntax unified
+ 551              		.code	16
+ 552              		.thumb_func
+ 554              	HAL_ADCEx_DisableVREFINTTempSensor:
+ 555              	.LFB53:
+ 338:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** 
+ 339:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** /**
+ 340:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @brief Disables the VREFINT and Sensor for the ADC.
+ 341:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @note This is functional only if the LOCK is not set.
+ 342:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @note This API is obsolete. This equivalent configuration is done in HAL_ADC_ConfigChannel().
+ 343:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****           bit fields in ADC_CCR and SYSCFG_CFGR3 control the same signals to VREFINT and TempSensor
+ 344:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   * @retval None
+ 345:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   */
+ 346:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** void HAL_ADCEx_DisableVREFINTTempSensor(void)
+ 347:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** {
+ 556              		.loc 1 347 1 is_stmt 1 view -0
+ 557              		.cfi_startproc
+ 558              		@ args = 0, pretend = 0, frame = 0
+ 559              		@ frame_needed = 0, uses_anonymous_args = 0
+ 560              		@ link register save eliminated.
+ 348:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   /* Disable the Vrefint by resetting ENBUF_SENSOR_ADC bit in the CFGR3 register */
+ 349:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c ****   CLEAR_BIT(SYSCFG->CFGR3, SYSCFG_CFGR3_ENBUF_SENSOR_ADC);
+ 561              		.loc 1 349 3 view .LVU147
+ 562 0000 024A     		ldr	r2, .L41
+ 563 0002 136A     		ldr	r3, [r2, #32]
+ 564 0004 0249     		ldr	r1, .L41+4
+ 565 0006 0B40     		ands	r3, r1
+ 566 0008 1362     		str	r3, [r2, #32]
+ 350:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c **** }
+ 567              		.loc 1 350 1 is_stmt 0 view .LVU148
+ 568              		@ sp needed
+ 569 000a 7047     		bx	lr
+ 570              	.L42:
+ 571              		.align	2
+ 572              	.L41:
+ 573 000c 00000140 		.word	1073807360
+ 574 0010 FFFDFFFF 		.word	-513
+ 575              		.cfi_endproc
+ 576              	.LFE53:
+ 578              		.text
+ 579              	.Letext0:
+ 580              		.file 2 "Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l052xx.h"
+ 581              		.file 3 "/usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h"
+ 582              		.file 4 "Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l0xx.h"
+ 583              		.file 5 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_def.h"
+ 584              		.file 6 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_dma.h"
+ 585              		.file 7 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_adc.h"
+ 586              		.file 8 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal.h"
+ARM GAS  /tmp/ccOWnwFs.s 			page 18
+
+
+ARM GAS  /tmp/ccOWnwFs.s 			page 19
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 stm32l0xx_hal_adc_ex.c
+     /tmp/ccOWnwFs.s:19     .text.HAL_ADCEx_Calibration_Start:00000000 $t
+     /tmp/ccOWnwFs.s:25     .text.HAL_ADCEx_Calibration_Start:00000000 HAL_ADCEx_Calibration_Start
+     /tmp/ccOWnwFs.s:202    .text.HAL_ADCEx_Calibration_Start:000000ac $d
+     /tmp/ccOWnwFs.s:207    .text.HAL_ADCEx_Calibration_GetValue:00000000 $t
+     /tmp/ccOWnwFs.s:213    .text.HAL_ADCEx_Calibration_GetValue:00000000 HAL_ADCEx_Calibration_GetValue
+     /tmp/ccOWnwFs.s:242    .text.HAL_ADCEx_Calibration_SetValue:00000000 $t
+     /tmp/ccOWnwFs.s:248    .text.HAL_ADCEx_Calibration_SetValue:00000000 HAL_ADCEx_Calibration_SetValue
+     /tmp/ccOWnwFs.s:367    .text.HAL_ADCEx_EnableVREFINT:00000000 $t
+     /tmp/ccOWnwFs.s:373    .text.HAL_ADCEx_EnableVREFINT:00000000 HAL_ADCEx_EnableVREFINT
+     /tmp/ccOWnwFs.s:437    .text.HAL_ADCEx_EnableVREFINT:00000038 $d
+     /tmp/ccOWnwFs.s:442    .text.HAL_ADCEx_DisableVREFINT:00000000 $t
+     /tmp/ccOWnwFs.s:448    .text.HAL_ADCEx_DisableVREFINT:00000000 HAL_ADCEx_DisableVREFINT
+     /tmp/ccOWnwFs.s:467    .text.HAL_ADCEx_DisableVREFINT:0000000c $d
+     /tmp/ccOWnwFs.s:473    .text.HAL_ADCEx_EnableVREFINTTempSensor:00000000 $t
+     /tmp/ccOWnwFs.s:479    .text.HAL_ADCEx_EnableVREFINTTempSensor:00000000 HAL_ADCEx_EnableVREFINTTempSensor
+     /tmp/ccOWnwFs.s:543    .text.HAL_ADCEx_EnableVREFINTTempSensor:00000038 $d
+     /tmp/ccOWnwFs.s:548    .text.HAL_ADCEx_DisableVREFINTTempSensor:00000000 $t
+     /tmp/ccOWnwFs.s:554    .text.HAL_ADCEx_DisableVREFINTTempSensor:00000000 HAL_ADCEx_DisableVREFINTTempSensor
+     /tmp/ccOWnwFs.s:573    .text.HAL_ADCEx_DisableVREFINTTempSensor:0000000c $d
+
+UNDEFINED SYMBOLS
+HAL_GetTick

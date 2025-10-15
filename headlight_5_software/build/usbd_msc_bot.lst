@@ -1,0 +1,1459 @@
+ARM GAS  /tmp/cc3vJX6i.s 			page 1
+
+
+   1              		.cpu cortex-m0plus
+   2              		.arch armv6s-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 1
+  11              		.eabi_attribute 34, 0
+  12              		.eabi_attribute 18, 4
+  13              		.file	"usbd_msc_bot.c"
+  14              		.text
+  15              	.Ltext0:
+  16              		.cfi_sections	.debug_frame
+  17              		.file 1 "Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c"
+  18              		.section	.text.MSC_BOT_SendData,"ax",%progbits
+  19              		.align	1
+  20              		.syntax unified
+  21              		.code	16
+  22              		.thumb_func
+  24              	MSC_BOT_SendData:
+  25              	.LVL0:
+  26              	.LFB56:
+   1:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /**
+   2:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   ******************************************************************************
+   3:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * @file    usbd_msc_bot.c
+   4:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * @author  MCD Application Team
+   5:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * @brief   This file provides all the BOT protocol core functions.
+   6:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   ******************************************************************************
+   7:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * @attention
+   8:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   *
+   9:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * <h2><center>&copy; Copyright (c) 2015 STMicroelectronics.
+  10:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * All rights reserved.</center></h2>
+  11:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   *
+  12:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * This software component is licensed by ST under Ultimate Liberty license
+  13:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * SLA0044, the "License"; You may not use this file except in compliance with
+  14:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * the License. You may obtain a copy of the License at:
+  15:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   *                      www.st.com/SLA0044
+  16:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   *
+  17:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   ******************************************************************************
+  18:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   */
+  19:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  20:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /* BSPDependencies
+  21:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** - "stm32xxxxx_{eval}{discovery}{nucleo_144}.c"
+  22:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** - "stm32xxxxx_{eval}{discovery}_io.c"
+  23:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** - "stm32xxxxx_{eval}{discovery}{adafruit}_sd.c"
+  24:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** EndBSPDependencies */
+  25:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  26:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /* Includes ------------------------------------------------------------------*/
+  27:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** #include "usbd_msc_bot.h"
+  28:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** #include "usbd_msc.h"
+  29:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** #include "usbd_msc_scsi.h"
+  30:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** #include "usbd_ioreq.h"
+  31:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  32:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /** @addtogroup STM32_USB_DEVICE_LIBRARY
+ARM GAS  /tmp/cc3vJX6i.s 			page 2
+
+
+  33:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * @{
+  34:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   */
+  35:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  36:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  37:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /** @defgroup MSC_BOT
+  38:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * @brief BOT protocol module
+  39:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * @{
+  40:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   */
+  41:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  42:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /** @defgroup MSC_BOT_Private_TypesDefinitions
+  43:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * @{
+  44:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   */
+  45:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /**
+  46:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * @}
+  47:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   */
+  48:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  49:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  50:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /** @defgroup MSC_BOT_Private_Defines
+  51:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * @{
+  52:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   */
+  53:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  54:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /**
+  55:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * @}
+  56:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   */
+  57:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  58:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  59:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /** @defgroup MSC_BOT_Private_Macros
+  60:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * @{
+  61:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   */
+  62:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /**
+  63:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * @}
+  64:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   */
+  65:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  66:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  67:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /** @defgroup MSC_BOT_Private_Variables
+  68:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * @{
+  69:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   */
+  70:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  71:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /**
+  72:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * @}
+  73:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   */
+  74:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  75:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  76:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /** @defgroup MSC_BOT_Private_FunctionPrototypes
+  77:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * @{
+  78:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   */
+  79:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** static void MSC_BOT_CBW_Decode(USBD_HandleTypeDef  *pdev);
+  80:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** static void MSC_BOT_SendData(USBD_HandleTypeDef *pdev, uint8_t *pbuf,
+  81:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                              uint16_t len);
+  82:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  83:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** static void MSC_BOT_Abort(USBD_HandleTypeDef  *pdev);
+  84:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /**
+  85:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * @}
+  86:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   */
+  87:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  88:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  89:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /** @defgroup MSC_BOT_Private_Functions
+ARM GAS  /tmp/cc3vJX6i.s 			page 3
+
+
+  90:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   * @{
+  91:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   */
+  92:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  93:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  94:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+  95:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /**
+  96:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @brief  MSC_BOT_Init
+  97:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** *         Initialize the BOT Process
+  98:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @param  pdev: device instance
+  99:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @retval None
+ 100:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** */
+ 101:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** void MSC_BOT_Init(USBD_HandleTypeDef  *pdev)
+ 102:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** {
+ 103:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 104:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 105:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->bot_state = USBD_BOT_IDLE;
+ 106:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->bot_status = USBD_BOT_STATUS_NORMAL;
+ 107:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 108:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->scsi_sense_tail = 0U;
+ 109:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->scsi_sense_head = 0U;
+ 110:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 111:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   ((USBD_StorageTypeDef *)pdev->pUserData)->Init(0U);
+ 112:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 113:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_LL_FlushEP(pdev, MSC_EPOUT_ADDR);
+ 114:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_LL_FlushEP(pdev, MSC_EPIN_ADDR);
+ 115:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 116:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   /* Prapare EP to Receive First BOT Cmd */
+ 117:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_LL_PrepareReceive(pdev, MSC_EPOUT_ADDR, (uint8_t *)(void *)&hmsc->cbw,
+ 118:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                          USBD_BOT_CBW_LENGTH);
+ 119:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** }
+ 120:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 121:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /**
+ 122:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @brief  MSC_BOT_Reset
+ 123:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** *         Reset the BOT Machine
+ 124:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @param  pdev: device instance
+ 125:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @retval  None
+ 126:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** */
+ 127:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** void MSC_BOT_Reset(USBD_HandleTypeDef  *pdev)
+ 128:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** {
+ 129:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 130:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 131:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->bot_state  = USBD_BOT_IDLE;
+ 132:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->bot_status = USBD_BOT_STATUS_RECOVERY;
+ 133:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 134:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   /* Prapare EP to Receive First BOT Cmd */
+ 135:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_LL_PrepareReceive(pdev, MSC_EPOUT_ADDR, (uint8_t *)(void *)&hmsc->cbw,
+ 136:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                          USBD_BOT_CBW_LENGTH);
+ 137:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** }
+ 138:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 139:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /**
+ 140:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @brief  MSC_BOT_DeInit
+ 141:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** *         Deinitialize the BOT Machine
+ 142:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @param  pdev: device instance
+ 143:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @retval None
+ 144:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** */
+ 145:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** void MSC_BOT_DeInit(USBD_HandleTypeDef  *pdev)
+ 146:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** {
+ARM GAS  /tmp/cc3vJX6i.s 			page 4
+
+
+ 147:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 148:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->bot_state = USBD_BOT_IDLE;
+ 149:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** }
+ 150:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 151:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /**
+ 152:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @brief  MSC_BOT_DataIn
+ 153:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** *         Handle BOT IN data stage
+ 154:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @param  pdev: device instance
+ 155:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @param  epnum: endpoint index
+ 156:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @retval None
+ 157:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** */
+ 158:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** void MSC_BOT_DataIn(USBD_HandleTypeDef  *pdev,
+ 159:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                     uint8_t epnum)
+ 160:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** {
+ 161:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 162:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 163:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   switch (hmsc->bot_state)
+ 164:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   {
+ 165:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     case USBD_BOT_DATA_IN:
+ 166:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       if (SCSI_ProcessCmd(pdev, hmsc->cbw.bLUN, &hmsc->cbw.CB[0]) < 0)
+ 167:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 168:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****         MSC_BOT_SendCSW(pdev, USBD_CSW_CMD_FAILED);
+ 169:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       }
+ 170:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       break;
+ 171:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 172:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     case USBD_BOT_SEND_DATA:
+ 173:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     case USBD_BOT_LAST_DATA_IN:
+ 174:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       MSC_BOT_SendCSW(pdev, USBD_CSW_CMD_PASSED);
+ 175:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       break;
+ 176:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 177:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     default:
+ 178:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       break;
+ 179:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   }
+ 180:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** }
+ 181:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /**
+ 182:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @brief  MSC_BOT_DataOut
+ 183:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** *         Process MSC OUT data
+ 184:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @param  pdev: device instance
+ 185:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @param  epnum: endpoint index
+ 186:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @retval None
+ 187:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** */
+ 188:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** void MSC_BOT_DataOut(USBD_HandleTypeDef  *pdev,
+ 189:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                      uint8_t epnum)
+ 190:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** {
+ 191:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 192:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 193:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   switch (hmsc->bot_state)
+ 194:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   {
+ 195:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     case USBD_BOT_IDLE:
+ 196:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       MSC_BOT_CBW_Decode(pdev);
+ 197:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       break;
+ 198:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 199:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     case USBD_BOT_DATA_OUT:
+ 200:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 201:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       if (SCSI_ProcessCmd(pdev, hmsc->cbw.bLUN, &hmsc->cbw.CB[0]) < 0)
+ 202:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 203:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****         MSC_BOT_SendCSW(pdev, USBD_CSW_CMD_FAILED);
+ARM GAS  /tmp/cc3vJX6i.s 			page 5
+
+
+ 204:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       }
+ 205:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       break;
+ 206:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 207:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     default:
+ 208:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       break;
+ 209:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   }
+ 210:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** }
+ 211:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 212:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /**
+ 213:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @brief  MSC_BOT_CBW_Decode
+ 214:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** *         Decode the CBW command and set the BOT state machine accordingly
+ 215:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @param  pdev: device instance
+ 216:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @retval None
+ 217:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** */
+ 218:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** static void  MSC_BOT_CBW_Decode(USBD_HandleTypeDef  *pdev)
+ 219:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** {
+ 220:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 221:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 222:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->csw.dTag = hmsc->cbw.dTag;
+ 223:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->csw.dDataResidue = hmsc->cbw.dDataLength;
+ 224:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 225:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   if ((USBD_LL_GetRxDataSize(pdev, MSC_EPOUT_ADDR) != USBD_BOT_CBW_LENGTH) ||
+ 226:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       (hmsc->cbw.dSignature != USBD_BOT_CBW_SIGNATURE) ||
+ 227:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       (hmsc->cbw.bLUN > 1U) ||
+ 228:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       (hmsc->cbw.bCBLength < 1U) || (hmsc->cbw.bCBLength > 16U))
+ 229:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   {
+ 230:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 231:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     SCSI_SenseCode(pdev, hmsc->cbw.bLUN, ILLEGAL_REQUEST, INVALID_CDB);
+ 232:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 233:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     hmsc->bot_status = USBD_BOT_STATUS_ERROR;
+ 234:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     MSC_BOT_Abort(pdev);
+ 235:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   }
+ 236:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   else
+ 237:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   {
+ 238:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     if (SCSI_ProcessCmd(pdev, hmsc->cbw.bLUN, &hmsc->cbw.CB[0]) < 0)
+ 239:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     {
+ 240:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       if (hmsc->bot_state == USBD_BOT_NO_DATA)
+ 241:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 242:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****         MSC_BOT_SendCSW(pdev, USBD_CSW_CMD_FAILED);
+ 243:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       }
+ 244:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       else
+ 245:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 246:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****         MSC_BOT_Abort(pdev);
+ 247:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       }
+ 248:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     }
+ 249:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     /*Burst xfer handled internally*/
+ 250:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     else if ((hmsc->bot_state != USBD_BOT_DATA_IN) &&
+ 251:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****              (hmsc->bot_state != USBD_BOT_DATA_OUT) &&
+ 252:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****              (hmsc->bot_state != USBD_BOT_LAST_DATA_IN))
+ 253:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     {
+ 254:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       if (hmsc->bot_data_length > 0U)
+ 255:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 256:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****         MSC_BOT_SendData(pdev, hmsc->bot_data, hmsc->bot_data_length);
+ 257:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       }
+ 258:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       else if (hmsc->bot_data_length == 0U)
+ 259:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 260:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****         MSC_BOT_SendCSW(pdev, USBD_CSW_CMD_PASSED);
+ARM GAS  /tmp/cc3vJX6i.s 			page 6
+
+
+ 261:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       }
+ 262:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       else
+ 263:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 264:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****         MSC_BOT_Abort(pdev);
+ 265:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       }
+ 266:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     }
+ 267:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     else
+ 268:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     {
+ 269:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       return;
+ 270:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     }
+ 271:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   }
+ 272:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** }
+ 273:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 274:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /**
+ 275:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @brief  MSC_BOT_SendData
+ 276:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** *         Send the requested data
+ 277:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @param  pdev: device instance
+ 278:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @param  buf: pointer to data buffer
+ 279:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @param  len: Data Length
+ 280:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @retval None
+ 281:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** */
+ 282:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** static void  MSC_BOT_SendData(USBD_HandleTypeDef *pdev, uint8_t *pbuf,
+ 283:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                               uint16_t len)
+ 284:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** {
+  27              		.loc 1 284 1 view -0
+  28              		.cfi_startproc
+  29              		@ args = 0, pretend = 0, frame = 0
+  30              		@ frame_needed = 0, uses_anonymous_args = 0
+  31              		.loc 1 284 1 is_stmt 0 view .LVU1
+  32 0000 70B5     		push	{r4, r5, r6, lr}
+  33              	.LCFI0:
+  34              		.cfi_def_cfa_offset 16
+  35              		.cfi_offset 4, -16
+  36              		.cfi_offset 5, -12
+  37              		.cfi_offset 6, -8
+  38              		.cfi_offset 14, -4
+  39 0002 1300     		movs	r3, r2
+ 285:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+  40              		.loc 1 285 3 is_stmt 1 view .LVU2
+  41              		.loc 1 285 32 is_stmt 0 view .LVU3
+  42 0004 AE22     		movs	r2, #174
+  43              	.LVL1:
+  44              		.loc 1 285 32 view .LVU4
+  45 0006 9200     		lsls	r2, r2, #2
+  46 0008 8458     		ldr	r4, [r0, r2]
+  47              	.LVL2:
+ 286:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 287:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   uint16_t length = (uint16_t)MIN(hmsc->cbw.dDataLength, len);
+  48              		.loc 1 287 3 is_stmt 1 view .LVU5
+  49              		.loc 1 287 31 is_stmt 0 view .LVU6
+  50 000a A43A     		subs	r2, r2, #164
+  51 000c A258     		ldr	r2, [r4, r2]
+  52 000e 1E00     		movs	r6, r3
+  53              		.loc 1 287 21 view .LVU7
+  54 0010 9A42     		cmp	r2, r3
+  55 0012 00D2     		bcs	.L2
+  56              		.loc 1 287 21 discriminator 1 view .LVU8
+ARM GAS  /tmp/cc3vJX6i.s 			page 7
+
+
+  57 0014 93B2     		uxth	r3, r2
+  58              	.LVL3:
+  59              	.L2:
+ 288:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 289:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->csw.dDataResidue -= len;
+  60              		.loc 1 289 3 is_stmt 1 view .LVU9
+  61              		.loc 1 289 12 is_stmt 0 view .LVU10
+  62 0016 8D25     		movs	r5, #141
+  63 0018 AD00     		lsls	r5, r5, #2
+  64 001a 6259     		ldr	r2, [r4, r5]
+  65              		.loc 1 289 26 view .LVU11
+  66 001c 921B     		subs	r2, r2, r6
+  67 001e 6251     		str	r2, [r4, r5]
+ 290:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->csw.bStatus = USBD_CSW_CMD_PASSED;
+  68              		.loc 1 290 3 is_stmt 1 view .LVU12
+  69              		.loc 1 290 21 is_stmt 0 view .LVU13
+  70 0020 8E22     		movs	r2, #142
+  71 0022 9200     		lsls	r2, r2, #2
+  72 0024 0025     		movs	r5, #0
+  73 0026 A554     		strb	r5, [r4, r2]
+ 291:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->bot_state = USBD_BOT_SEND_DATA;
+  74              		.loc 1 291 3 is_stmt 1 view .LVU14
+  75              		.loc 1 291 19 is_stmt 0 view .LVU15
+  76 0028 0422     		movs	r2, #4
+  77 002a 2272     		strb	r2, [r4, #8]
+ 292:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 293:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_LL_Transmit(pdev, MSC_EPIN_ADDR, pbuf, length);
+  78              		.loc 1 293 3 is_stmt 1 view .LVU16
+  79 002c 0A00     		movs	r2, r1
+  80 002e 8121     		movs	r1, #129
+  81              	.LVL4:
+  82              		.loc 1 293 3 is_stmt 0 view .LVU17
+  83 0030 FFF7FEFF 		bl	USBD_LL_Transmit
+  84              	.LVL5:
+ 294:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** }
+  85              		.loc 1 294 1 view .LVU18
+  86              		@ sp needed
+  87              	.LVL6:
+  88              	.LVL7:
+  89              		.loc 1 294 1 view .LVU19
+  90 0034 70BD     		pop	{r4, r5, r6, pc}
+  91              		.cfi_endproc
+  92              	.LFE56:
+  94              		.section	.text.MSC_BOT_Abort,"ax",%progbits
+  95              		.align	1
+  96              		.syntax unified
+  97              		.code	16
+  98              		.thumb_func
+ 100              	MSC_BOT_Abort:
+ 101              	.LVL8:
+ 102              	.LFB58:
+ 295:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 296:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /**
+ 297:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @brief  MSC_BOT_SendCSW
+ 298:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** *         Send the Command Status Wrapper
+ 299:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @param  pdev: device instance
+ 300:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @param  status : CSW status
+ARM GAS  /tmp/cc3vJX6i.s 			page 8
+
+
+ 301:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @retval None
+ 302:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** */
+ 303:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** void  MSC_BOT_SendCSW(USBD_HandleTypeDef  *pdev,
+ 304:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                       uint8_t CSW_Status)
+ 305:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** {
+ 306:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 307:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 308:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->csw.dSignature = USBD_BOT_CSW_SIGNATURE;
+ 309:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->csw.bStatus = CSW_Status;
+ 310:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->bot_state = USBD_BOT_IDLE;
+ 311:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 312:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_LL_Transmit(pdev, MSC_EPIN_ADDR, (uint8_t *)(void *)&hmsc->csw,
+ 313:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                    USBD_BOT_CSW_LENGTH);
+ 314:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 315:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   /* Prepare EP to Receive next Cmd */
+ 316:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_LL_PrepareReceive(pdev, MSC_EPOUT_ADDR, (uint8_t *)(void *)&hmsc->cbw,
+ 317:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                          USBD_BOT_CBW_LENGTH);
+ 318:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** }
+ 319:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 320:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /**
+ 321:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @brief  MSC_BOT_Abort
+ 322:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** *         Abort the current transfer
+ 323:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @param  pdev: device instance
+ 324:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @retval status
+ 325:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** */
+ 326:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 327:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** static void  MSC_BOT_Abort(USBD_HandleTypeDef  *pdev)
+ 328:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** {
+ 103              		.loc 1 328 1 is_stmt 1 view -0
+ 104              		.cfi_startproc
+ 105              		@ args = 0, pretend = 0, frame = 0
+ 106              		@ frame_needed = 0, uses_anonymous_args = 0
+ 107              		.loc 1 328 1 is_stmt 0 view .LVU21
+ 108 0000 70B5     		push	{r4, r5, r6, lr}
+ 109              	.LCFI1:
+ 110              		.cfi_def_cfa_offset 16
+ 111              		.cfi_offset 4, -16
+ 112              		.cfi_offset 5, -12
+ 113              		.cfi_offset 6, -8
+ 114              		.cfi_offset 14, -4
+ 115 0002 0400     		movs	r4, r0
+ 329:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 116              		.loc 1 329 3 is_stmt 1 view .LVU22
+ 117              		.loc 1 329 32 is_stmt 0 view .LVU23
+ 118 0004 AE23     		movs	r3, #174
+ 119 0006 9B00     		lsls	r3, r3, #2
+ 120 0008 C558     		ldr	r5, [r0, r3]
+ 121              	.LVL9:
+ 330:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 331:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   if ((hmsc->cbw.bmFlags == 0U) &&
+ 122              		.loc 1 331 3 is_stmt 1 view .LVU24
+ 123              		.loc 1 331 17 is_stmt 0 view .LVU25
+ 124 000a A03B     		subs	r3, r3, #160
+ 125 000c EB5C     		ldrb	r3, [r5, r3]
+ 126              		.loc 1 331 6 view .LVU26
+ 127 000e 002B     		cmp	r3, #0
+ 128 0010 07D1     		bne	.L4
+ARM GAS  /tmp/cc3vJX6i.s 			page 9
+
+
+ 332:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       (hmsc->cbw.dDataLength != 0U) &&
+ 129              		.loc 1 332 17 view .LVU27
+ 130 0012 8523     		movs	r3, #133
+ 131 0014 9B00     		lsls	r3, r3, #2
+ 132 0016 EB58     		ldr	r3, [r5, r3]
+ 331:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       (hmsc->cbw.dDataLength != 0U) &&
+ 133              		.loc 1 331 33 discriminator 1 view .LVU28
+ 134 0018 002B     		cmp	r3, #0
+ 135 001a 02D0     		beq	.L4
+ 333:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       (hmsc->bot_status == USBD_BOT_STATUS_NORMAL))
+ 136              		.loc 1 333 12 view .LVU29
+ 137 001c 6B7A     		ldrb	r3, [r5, #9]
+ 332:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       (hmsc->cbw.dDataLength != 0U) &&
+ 138              		.loc 1 332 37 view .LVU30
+ 139 001e 002B     		cmp	r3, #0
+ 140 0020 07D0     		beq	.L6
+ 141              	.LVL10:
+ 142              	.L4:
+ 334:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   {
+ 335:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     USBD_LL_StallEP(pdev, MSC_EPOUT_ADDR);
+ 336:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   }
+ 337:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 338:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_LL_StallEP(pdev, MSC_EPIN_ADDR);
+ 143              		.loc 1 338 3 is_stmt 1 view .LVU31
+ 144 0022 8121     		movs	r1, #129
+ 145 0024 2000     		movs	r0, r4
+ 146 0026 FFF7FEFF 		bl	USBD_LL_StallEP
+ 147              	.LVL11:
+ 339:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 340:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   if (hmsc->bot_status == USBD_BOT_STATUS_ERROR)
+ 148              		.loc 1 340 3 view .LVU32
+ 149              		.loc 1 340 11 is_stmt 0 view .LVU33
+ 150 002a 6B7A     		ldrb	r3, [r5, #9]
+ 151              		.loc 1 340 6 view .LVU34
+ 152 002c 022B     		cmp	r3, #2
+ 153 002e 04D0     		beq	.L7
+ 154              	.L3:
+ 341:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   {
+ 342:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     USBD_LL_PrepareReceive(pdev, MSC_EPOUT_ADDR, (uint8_t *)(void *)&hmsc->cbw,
+ 343:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                            USBD_BOT_CBW_LENGTH);
+ 344:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   }
+ 345:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** }
+ 155              		.loc 1 345 1 view .LVU35
+ 156              		@ sp needed
+ 157              	.LVL12:
+ 158              	.LVL13:
+ 159              		.loc 1 345 1 view .LVU36
+ 160 0030 70BD     		pop	{r4, r5, r6, pc}
+ 161              	.LVL14:
+ 162              	.L6:
+ 335:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   }
+ 163              		.loc 1 335 5 is_stmt 1 view .LVU37
+ 164 0032 0121     		movs	r1, #1
+ 165 0034 FFF7FEFF 		bl	USBD_LL_StallEP
+ 166              	.LVL15:
+ 335:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   }
+ 167              		.loc 1 335 5 is_stmt 0 view .LVU38
+ARM GAS  /tmp/cc3vJX6i.s 			page 10
+
+
+ 168 0038 F3E7     		b	.L4
+ 169              	.L7:
+ 342:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                            USBD_BOT_CBW_LENGTH);
+ 170              		.loc 1 342 5 is_stmt 1 view .LVU39
+ 342:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                            USBD_BOT_CBW_LENGTH);
+ 171              		.loc 1 342 69 is_stmt 0 view .LVU40
+ 172 003a 8323     		movs	r3, #131
+ 173 003c 9B00     		lsls	r3, r3, #2
+ 174 003e EA18     		adds	r2, r5, r3
+ 342:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                            USBD_BOT_CBW_LENGTH);
+ 175              		.loc 1 342 5 view .LVU41
+ 176 0040 EE3B     		subs	r3, r3, #238
+ 177 0042 FF3B     		subs	r3, r3, #255
+ 178 0044 0121     		movs	r1, #1
+ 179 0046 2000     		movs	r0, r4
+ 180 0048 FFF7FEFF 		bl	USBD_LL_PrepareReceive
+ 181              	.LVL16:
+ 182              		.loc 1 345 1 view .LVU42
+ 183 004c F0E7     		b	.L3
+ 184              		.cfi_endproc
+ 185              	.LFE58:
+ 187              		.section	.text.MSC_BOT_Init,"ax",%progbits
+ 188              		.align	1
+ 189              		.global	MSC_BOT_Init
+ 190              		.syntax unified
+ 191              		.code	16
+ 192              		.thumb_func
+ 194              	MSC_BOT_Init:
+ 195              	.LVL17:
+ 196              	.LFB50:
+ 102:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 197              		.loc 1 102 1 is_stmt 1 view -0
+ 198              		.cfi_startproc
+ 199              		@ args = 0, pretend = 0, frame = 0
+ 200              		@ frame_needed = 0, uses_anonymous_args = 0
+ 102:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 201              		.loc 1 102 1 is_stmt 0 view .LVU44
+ 202 0000 70B5     		push	{r4, r5, r6, lr}
+ 203              	.LCFI2:
+ 204              		.cfi_def_cfa_offset 16
+ 205              		.cfi_offset 4, -16
+ 206              		.cfi_offset 5, -12
+ 207              		.cfi_offset 6, -8
+ 208              		.cfi_offset 14, -4
+ 209 0002 0400     		movs	r4, r0
+ 103:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 210              		.loc 1 103 3 is_stmt 1 view .LVU45
+ 103:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 211              		.loc 1 103 32 is_stmt 0 view .LVU46
+ 212 0004 AE23     		movs	r3, #174
+ 213 0006 9B00     		lsls	r3, r3, #2
+ 214 0008 C558     		ldr	r5, [r0, r3]
+ 215              	.LVL18:
+ 105:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->bot_status = USBD_BOT_STATUS_NORMAL;
+ 216              		.loc 1 105 3 is_stmt 1 view .LVU47
+ 105:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->bot_status = USBD_BOT_STATUS_NORMAL;
+ 217              		.loc 1 105 19 is_stmt 0 view .LVU48
+ARM GAS  /tmp/cc3vJX6i.s 			page 11
+
+
+ 218 000a 0023     		movs	r3, #0
+ 219 000c 2B72     		strb	r3, [r5, #8]
+ 106:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 220              		.loc 1 106 3 is_stmt 1 view .LVU49
+ 106:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 221              		.loc 1 106 20 is_stmt 0 view .LVU50
+ 222 000e 6B72     		strb	r3, [r5, #9]
+ 108:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->scsi_sense_head = 0U;
+ 223              		.loc 1 108 3 is_stmt 1 view .LVU51
+ 108:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->scsi_sense_head = 0U;
+ 224              		.loc 1 108 25 is_stmt 0 view .LVU52
+ 225 0010 0D4A     		ldr	r2, .L9
+ 226 0012 AB54     		strb	r3, [r5, r2]
+ 109:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 227              		.loc 1 109 3 is_stmt 1 view .LVU53
+ 109:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 228              		.loc 1 109 25 is_stmt 0 view .LVU54
+ 229 0014 013A     		subs	r2, r2, #1
+ 230 0016 AB54     		strb	r3, [r5, r2]
+ 111:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 231              		.loc 1 111 3 is_stmt 1 view .LVU55
+ 111:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 232              		.loc 1 111 31 is_stmt 0 view .LVU56
+ 233 0018 AF23     		movs	r3, #175
+ 234 001a 9B00     		lsls	r3, r3, #2
+ 235 001c C358     		ldr	r3, [r0, r3]
+ 111:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 236              		.loc 1 111 43 view .LVU57
+ 237 001e 1B68     		ldr	r3, [r3]
+ 111:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 238              		.loc 1 111 4 view .LVU58
+ 239 0020 0020     		movs	r0, #0
+ 240              	.LVL19:
+ 111:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 241              		.loc 1 111 4 view .LVU59
+ 242 0022 9847     		blx	r3
+ 243              	.LVL20:
+ 113:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_LL_FlushEP(pdev, MSC_EPIN_ADDR);
+ 244              		.loc 1 113 3 is_stmt 1 view .LVU60
+ 245 0024 0121     		movs	r1, #1
+ 246 0026 2000     		movs	r0, r4
+ 247 0028 FFF7FEFF 		bl	USBD_LL_FlushEP
+ 248              	.LVL21:
+ 114:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 249              		.loc 1 114 3 view .LVU61
+ 250 002c 8121     		movs	r1, #129
+ 251 002e 2000     		movs	r0, r4
+ 252 0030 FFF7FEFF 		bl	USBD_LL_FlushEP
+ 253              	.LVL22:
+ 117:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                          USBD_BOT_CBW_LENGTH);
+ 254              		.loc 1 117 3 view .LVU62
+ 117:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                          USBD_BOT_CBW_LENGTH);
+ 255              		.loc 1 117 67 is_stmt 0 view .LVU63
+ 256 0034 8323     		movs	r3, #131
+ 257 0036 9B00     		lsls	r3, r3, #2
+ 258 0038 EA18     		adds	r2, r5, r3
+ 117:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                          USBD_BOT_CBW_LENGTH);
+ARM GAS  /tmp/cc3vJX6i.s 			page 12
+
+
+ 259              		.loc 1 117 3 view .LVU64
+ 260 003a EE3B     		subs	r3, r3, #238
+ 261 003c FF3B     		subs	r3, r3, #255
+ 262 003e 0121     		movs	r1, #1
+ 263 0040 2000     		movs	r0, r4
+ 264 0042 FFF7FEFF 		bl	USBD_LL_PrepareReceive
+ 265              	.LVL23:
+ 119:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 266              		.loc 1 119 1 view .LVU65
+ 267              		@ sp needed
+ 268              	.LVL24:
+ 269              	.LVL25:
+ 119:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 270              		.loc 1 119 1 view .LVU66
+ 271 0046 70BD     		pop	{r4, r5, r6, pc}
+ 272              	.L10:
+ 273              		.align	2
+ 274              	.L9:
+ 275 0048 5D020000 		.word	605
+ 276              		.cfi_endproc
+ 277              	.LFE50:
+ 279              		.section	.text.MSC_BOT_Reset,"ax",%progbits
+ 280              		.align	1
+ 281              		.global	MSC_BOT_Reset
+ 282              		.syntax unified
+ 283              		.code	16
+ 284              		.thumb_func
+ 286              	MSC_BOT_Reset:
+ 287              	.LVL26:
+ 288              	.LFB51:
+ 128:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 289              		.loc 1 128 1 is_stmt 1 view -0
+ 290              		.cfi_startproc
+ 291              		@ args = 0, pretend = 0, frame = 0
+ 292              		@ frame_needed = 0, uses_anonymous_args = 0
+ 128:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 293              		.loc 1 128 1 is_stmt 0 view .LVU68
+ 294 0000 10B5     		push	{r4, lr}
+ 295              	.LCFI3:
+ 296              		.cfi_def_cfa_offset 8
+ 297              		.cfi_offset 4, -8
+ 298              		.cfi_offset 14, -4
+ 129:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 299              		.loc 1 129 3 is_stmt 1 view .LVU69
+ 129:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 300              		.loc 1 129 32 is_stmt 0 view .LVU70
+ 301 0002 AE23     		movs	r3, #174
+ 302 0004 9B00     		lsls	r3, r3, #2
+ 303 0006 C258     		ldr	r2, [r0, r3]
+ 304              	.LVL27:
+ 131:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->bot_status = USBD_BOT_STATUS_RECOVERY;
+ 305              		.loc 1 131 3 is_stmt 1 view .LVU71
+ 131:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->bot_status = USBD_BOT_STATUS_RECOVERY;
+ 306              		.loc 1 131 20 is_stmt 0 view .LVU72
+ 307 0008 0023     		movs	r3, #0
+ 308 000a 1372     		strb	r3, [r2, #8]
+ 132:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ARM GAS  /tmp/cc3vJX6i.s 			page 13
+
+
+ 309              		.loc 1 132 3 is_stmt 1 view .LVU73
+ 132:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 310              		.loc 1 132 20 is_stmt 0 view .LVU74
+ 311 000c 0133     		adds	r3, r3, #1
+ 312 000e 5372     		strb	r3, [r2, #9]
+ 135:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                          USBD_BOT_CBW_LENGTH);
+ 313              		.loc 1 135 3 is_stmt 1 view .LVU75
+ 135:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                          USBD_BOT_CBW_LENGTH);
+ 314              		.loc 1 135 67 is_stmt 0 view .LVU76
+ 315 0010 8323     		movs	r3, #131
+ 316 0012 9B00     		lsls	r3, r3, #2
+ 317 0014 9C46     		mov	ip, r3
+ 318 0016 6244     		add	r2, r2, ip
+ 319              	.LVL28:
+ 135:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                          USBD_BOT_CBW_LENGTH);
+ 320              		.loc 1 135 3 view .LVU77
+ 321 0018 EE3B     		subs	r3, r3, #238
+ 322 001a FF3B     		subs	r3, r3, #255
+ 323 001c 0121     		movs	r1, #1
+ 324 001e FFF7FEFF 		bl	USBD_LL_PrepareReceive
+ 325              	.LVL29:
+ 137:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 326              		.loc 1 137 1 view .LVU78
+ 327              		@ sp needed
+ 328 0022 10BD     		pop	{r4, pc}
+ 329              		.cfi_endproc
+ 330              	.LFE51:
+ 332              		.section	.text.MSC_BOT_DeInit,"ax",%progbits
+ 333              		.align	1
+ 334              		.global	MSC_BOT_DeInit
+ 335              		.syntax unified
+ 336              		.code	16
+ 337              		.thumb_func
+ 339              	MSC_BOT_DeInit:
+ 340              	.LVL30:
+ 341              	.LFB52:
+ 146:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 342              		.loc 1 146 1 is_stmt 1 view -0
+ 343              		.cfi_startproc
+ 344              		@ args = 0, pretend = 0, frame = 0
+ 345              		@ frame_needed = 0, uses_anonymous_args = 0
+ 346              		@ link register save eliminated.
+ 147:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->bot_state = USBD_BOT_IDLE;
+ 347              		.loc 1 147 3 view .LVU80
+ 147:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->bot_state = USBD_BOT_IDLE;
+ 348              		.loc 1 147 32 is_stmt 0 view .LVU81
+ 349 0000 AE23     		movs	r3, #174
+ 350 0002 9B00     		lsls	r3, r3, #2
+ 351 0004 C358     		ldr	r3, [r0, r3]
+ 352              	.LVL31:
+ 148:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** }
+ 353              		.loc 1 148 3 is_stmt 1 view .LVU82
+ 148:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** }
+ 354              		.loc 1 148 19 is_stmt 0 view .LVU83
+ 355 0006 0022     		movs	r2, #0
+ 356 0008 1A72     		strb	r2, [r3, #8]
+ 149:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ARM GAS  /tmp/cc3vJX6i.s 			page 14
+
+
+ 357              		.loc 1 149 1 view .LVU84
+ 358              		@ sp needed
+ 359 000a 7047     		bx	lr
+ 360              		.cfi_endproc
+ 361              	.LFE52:
+ 363              		.section	.text.MSC_BOT_SendCSW,"ax",%progbits
+ 364              		.align	1
+ 365              		.global	MSC_BOT_SendCSW
+ 366              		.syntax unified
+ 367              		.code	16
+ 368              		.thumb_func
+ 370              	MSC_BOT_SendCSW:
+ 371              	.LVL32:
+ 372              	.LFB57:
+ 305:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 373              		.loc 1 305 1 is_stmt 1 view -0
+ 374              		.cfi_startproc
+ 375              		@ args = 0, pretend = 0, frame = 0
+ 376              		@ frame_needed = 0, uses_anonymous_args = 0
+ 305:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 377              		.loc 1 305 1 is_stmt 0 view .LVU86
+ 378 0000 70B5     		push	{r4, r5, r6, lr}
+ 379              	.LCFI4:
+ 380              		.cfi_def_cfa_offset 16
+ 381              		.cfi_offset 4, -16
+ 382              		.cfi_offset 5, -12
+ 383              		.cfi_offset 6, -8
+ 384              		.cfi_offset 14, -4
+ 385 0002 0500     		movs	r5, r0
+ 306:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 386              		.loc 1 306 3 is_stmt 1 view .LVU87
+ 306:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 387              		.loc 1 306 32 is_stmt 0 view .LVU88
+ 388 0004 AE23     		movs	r3, #174
+ 389 0006 9B00     		lsls	r3, r3, #2
+ 390 0008 C458     		ldr	r4, [r0, r3]
+ 391              	.LVL33:
+ 308:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->csw.bStatus = CSW_Status;
+ 392              		.loc 1 308 3 is_stmt 1 view .LVU89
+ 308:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->csw.bStatus = CSW_Status;
+ 393              		.loc 1 308 24 is_stmt 0 view .LVU90
+ 394 000a 8C3B     		subs	r3, r3, #140
+ 395 000c 0B4A     		ldr	r2, .L14
+ 396 000e E250     		str	r2, [r4, r3]
+ 309:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->bot_state = USBD_BOT_IDLE;
+ 397              		.loc 1 309 3 is_stmt 1 view .LVU91
+ 309:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->bot_state = USBD_BOT_IDLE;
+ 398              		.loc 1 309 21 is_stmt 0 view .LVU92
+ 399 0010 0C33     		adds	r3, r3, #12
+ 400 0012 E154     		strb	r1, [r4, r3]
+ 310:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 401              		.loc 1 310 3 is_stmt 1 view .LVU93
+ 310:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 402              		.loc 1 310 19 is_stmt 0 view .LVU94
+ 403 0014 0023     		movs	r3, #0
+ 404 0016 2372     		strb	r3, [r4, #8]
+ 312:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                    USBD_BOT_CSW_LENGTH);
+ARM GAS  /tmp/cc3vJX6i.s 			page 15
+
+
+ 405              		.loc 1 312 3 is_stmt 1 view .LVU95
+ 312:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                    USBD_BOT_CSW_LENGTH);
+ 406              		.loc 1 312 60 is_stmt 0 view .LVU96
+ 407 0018 8B23     		movs	r3, #139
+ 408 001a 9B00     		lsls	r3, r3, #2
+ 409 001c E218     		adds	r2, r4, r3
+ 312:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                    USBD_BOT_CSW_LENGTH);
+ 410              		.loc 1 312 3 view .LVU97
+ 411 001e 0D23     		movs	r3, #13
+ 412 0020 8121     		movs	r1, #129
+ 413              	.LVL34:
+ 312:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                    USBD_BOT_CSW_LENGTH);
+ 414              		.loc 1 312 3 view .LVU98
+ 415 0022 FFF7FEFF 		bl	USBD_LL_Transmit
+ 416              	.LVL35:
+ 316:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                          USBD_BOT_CBW_LENGTH);
+ 417              		.loc 1 316 3 is_stmt 1 view .LVU99
+ 316:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                          USBD_BOT_CBW_LENGTH);
+ 418              		.loc 1 316 67 is_stmt 0 view .LVU100
+ 419 0026 8323     		movs	r3, #131
+ 420 0028 9B00     		lsls	r3, r3, #2
+ 421 002a E218     		adds	r2, r4, r3
+ 316:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****                          USBD_BOT_CBW_LENGTH);
+ 422              		.loc 1 316 3 view .LVU101
+ 423 002c EE3B     		subs	r3, r3, #238
+ 424 002e FF3B     		subs	r3, r3, #255
+ 425 0030 0121     		movs	r1, #1
+ 426 0032 2800     		movs	r0, r5
+ 427 0034 FFF7FEFF 		bl	USBD_LL_PrepareReceive
+ 428              	.LVL36:
+ 318:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 429              		.loc 1 318 1 view .LVU102
+ 430              		@ sp needed
+ 431              	.LVL37:
+ 432              	.LVL38:
+ 318:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 433              		.loc 1 318 1 view .LVU103
+ 434 0038 70BD     		pop	{r4, r5, r6, pc}
+ 435              	.L15:
+ 436 003a C046     		.align	2
+ 437              	.L14:
+ 438 003c 55534253 		.word	1396855637
+ 439              		.cfi_endproc
+ 440              	.LFE57:
+ 442              		.section	.text.MSC_BOT_DataIn,"ax",%progbits
+ 443              		.align	1
+ 444              		.global	MSC_BOT_DataIn
+ 445              		.syntax unified
+ 446              		.code	16
+ 447              		.thumb_func
+ 449              	MSC_BOT_DataIn:
+ 450              	.LVL39:
+ 451              	.LFB53:
+ 160:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 452              		.loc 1 160 1 is_stmt 1 view -0
+ 453              		.cfi_startproc
+ 454              		@ args = 0, pretend = 0, frame = 0
+ARM GAS  /tmp/cc3vJX6i.s 			page 16
+
+
+ 455              		@ frame_needed = 0, uses_anonymous_args = 0
+ 160:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 456              		.loc 1 160 1 is_stmt 0 view .LVU105
+ 457 0000 10B5     		push	{r4, lr}
+ 458              	.LCFI5:
+ 459              		.cfi_def_cfa_offset 8
+ 460              		.cfi_offset 4, -8
+ 461              		.cfi_offset 14, -4
+ 462 0002 0400     		movs	r4, r0
+ 161:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 463              		.loc 1 161 3 is_stmt 1 view .LVU106
+ 161:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 464              		.loc 1 161 32 is_stmt 0 view .LVU107
+ 465 0004 AE23     		movs	r3, #174
+ 466 0006 9B00     		lsls	r3, r3, #2
+ 467 0008 C158     		ldr	r1, [r0, r3]
+ 468              	.LVL40:
+ 163:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   {
+ 469              		.loc 1 163 3 is_stmt 1 view .LVU108
+ 163:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   {
+ 470              		.loc 1 163 15 is_stmt 0 view .LVU109
+ 471 000a 0B7A     		ldrb	r3, [r1, #8]
+ 163:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   {
+ 472              		.loc 1 163 3 view .LVU110
+ 473 000c 022B     		cmp	r3, #2
+ 474 000e 08D0     		beq	.L17
+ 475 0010 06D3     		bcc	.L16
+ 476 0012 033B     		subs	r3, r3, #3
+ 477 0014 DBB2     		uxtb	r3, r3
+ 478 0016 012B     		cmp	r3, #1
+ 479 0018 02D8     		bhi	.L16
+ 174:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       break;
+ 480              		.loc 1 174 7 is_stmt 1 view .LVU111
+ 481 001a 0021     		movs	r1, #0
+ 482              	.LVL41:
+ 174:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       break;
+ 483              		.loc 1 174 7 is_stmt 0 view .LVU112
+ 484 001c FFF7FEFF 		bl	MSC_BOT_SendCSW
+ 485              	.LVL42:
+ 175:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 486              		.loc 1 175 7 is_stmt 1 view .LVU113
+ 487              	.L16:
+ 180:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /**
+ 488              		.loc 1 180 1 is_stmt 0 view .LVU114
+ 489              		@ sp needed
+ 490              	.LVL43:
+ 180:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /**
+ 491              		.loc 1 180 1 view .LVU115
+ 492 0020 10BD     		pop	{r4, pc}
+ 493              	.LVL44:
+ 494              	.L17:
+ 166:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 495              		.loc 1 166 7 is_stmt 1 view .LVU116
+ 166:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 496              		.loc 1 166 11 is_stmt 0 view .LVU117
+ 497 0022 064B     		ldr	r3, .L21
+ 498 0024 CA18     		adds	r2, r1, r3
+ARM GAS  /tmp/cc3vJX6i.s 			page 17
+
+
+ 499 0026 064B     		ldr	r3, .L21+4
+ 500 0028 C95C     		ldrb	r1, [r1, r3]
+ 501              	.LVL45:
+ 166:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 502              		.loc 1 166 11 view .LVU118
+ 503 002a FFF7FEFF 		bl	SCSI_ProcessCmd
+ 504              	.LVL46:
+ 166:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 505              		.loc 1 166 10 discriminator 1 view .LVU119
+ 506 002e 0028     		cmp	r0, #0
+ 507 0030 F6DA     		bge	.L16
+ 168:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       }
+ 508              		.loc 1 168 9 is_stmt 1 view .LVU120
+ 509 0032 0121     		movs	r1, #1
+ 510 0034 2000     		movs	r0, r4
+ 511 0036 FFF7FEFF 		bl	MSC_BOT_SendCSW
+ 512              	.LVL47:
+ 513 003a F1E7     		b	.L16
+ 514              	.L22:
+ 515              		.align	2
+ 516              	.L21:
+ 517 003c 1B020000 		.word	539
+ 518 0040 19020000 		.word	537
+ 519              		.cfi_endproc
+ 520              	.LFE53:
+ 522              		.section	.text.MSC_BOT_CBW_Decode,"ax",%progbits
+ 523              		.align	1
+ 524              		.syntax unified
+ 525              		.code	16
+ 526              		.thumb_func
+ 528              	MSC_BOT_CBW_Decode:
+ 529              	.LVL48:
+ 530              	.LFB55:
+ 219:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 531              		.loc 1 219 1 view -0
+ 532              		.cfi_startproc
+ 533              		@ args = 0, pretend = 0, frame = 0
+ 534              		@ frame_needed = 0, uses_anonymous_args = 0
+ 219:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 535              		.loc 1 219 1 is_stmt 0 view .LVU122
+ 536 0000 70B5     		push	{r4, r5, r6, lr}
+ 537              	.LCFI6:
+ 538              		.cfi_def_cfa_offset 16
+ 539              		.cfi_offset 4, -16
+ 540              		.cfi_offset 5, -12
+ 541              		.cfi_offset 6, -8
+ 542              		.cfi_offset 14, -4
+ 543 0002 0500     		movs	r5, r0
+ 220:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 544              		.loc 1 220 3 is_stmt 1 view .LVU123
+ 220:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 545              		.loc 1 220 32 is_stmt 0 view .LVU124
+ 546 0004 AE23     		movs	r3, #174
+ 547 0006 9B00     		lsls	r3, r3, #2
+ 548 0008 C458     		ldr	r4, [r0, r3]
+ 549              	.LVL49:
+ 222:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->csw.dDataResidue = hmsc->cbw.dDataLength;
+ARM GAS  /tmp/cc3vJX6i.s 			page 18
+
+
+ 550              		.loc 1 222 3 is_stmt 1 view .LVU125
+ 222:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->csw.dDataResidue = hmsc->cbw.dDataLength;
+ 551              		.loc 1 222 29 is_stmt 0 view .LVU126
+ 552 000a A83B     		subs	r3, r3, #168
+ 553 000c E258     		ldr	r2, [r4, r3]
+ 222:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   hmsc->csw.dDataResidue = hmsc->cbw.dDataLength;
+ 554              		.loc 1 222 18 view .LVU127
+ 555 000e 2033     		adds	r3, r3, #32
+ 556 0010 E250     		str	r2, [r4, r3]
+ 223:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 557              		.loc 1 223 3 is_stmt 1 view .LVU128
+ 223:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 558              		.loc 1 223 37 is_stmt 0 view .LVU129
+ 559 0012 1C3B     		subs	r3, r3, #28
+ 560 0014 E258     		ldr	r2, [r4, r3]
+ 223:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 561              		.loc 1 223 26 view .LVU130
+ 562 0016 2033     		adds	r3, r3, #32
+ 563 0018 E250     		str	r2, [r4, r3]
+ 225:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       (hmsc->cbw.dSignature != USBD_BOT_CBW_SIGNATURE) ||
+ 564              		.loc 1 225 3 is_stmt 1 view .LVU131
+ 225:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       (hmsc->cbw.dSignature != USBD_BOT_CBW_SIGNATURE) ||
+ 565              		.loc 1 225 8 is_stmt 0 view .LVU132
+ 566 001a 0121     		movs	r1, #1
+ 567 001c FFF7FEFF 		bl	USBD_LL_GetRxDataSize
+ 568              	.LVL50:
+ 225:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       (hmsc->cbw.dSignature != USBD_BOT_CBW_SIGNATURE) ||
+ 569              		.loc 1 225 6 discriminator 1 view .LVU133
+ 570 0020 1F28     		cmp	r0, #31
+ 571 0022 05D1     		bne	.L24
+ 226:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       (hmsc->cbw.bLUN > 1U) ||
+ 572              		.loc 1 226 17 view .LVU134
+ 573 0024 8323     		movs	r3, #131
+ 574 0026 9B00     		lsls	r3, r3, #2
+ 575 0028 E258     		ldr	r2, [r4, r3]
+ 225:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       (hmsc->cbw.dSignature != USBD_BOT_CBW_SIGNATURE) ||
+ 576              		.loc 1 225 76 discriminator 1 view .LVU135
+ 577 002a 204B     		ldr	r3, .L33
+ 578 002c 9A42     		cmp	r2, r3
+ 579 002e 0DD0     		beq	.L30
+ 580              	.L24:
+ 231:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 581              		.loc 1 231 5 is_stmt 1 view .LVU136
+ 582 0030 1F4B     		ldr	r3, .L33+4
+ 583 0032 E15C     		ldrb	r1, [r4, r3]
+ 584 0034 FA3B     		subs	r3, r3, #250
+ 585 0036 FF3B     		subs	r3, r3, #255
+ 586 0038 0522     		movs	r2, #5
+ 587 003a 2800     		movs	r0, r5
+ 588 003c FFF7FEFF 		bl	SCSI_SenseCode
+ 589              	.LVL51:
+ 233:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     MSC_BOT_Abort(pdev);
+ 590              		.loc 1 233 5 view .LVU137
+ 233:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     MSC_BOT_Abort(pdev);
+ 591              		.loc 1 233 22 is_stmt 0 view .LVU138
+ 592 0040 0223     		movs	r3, #2
+ 593 0042 6372     		strb	r3, [r4, #9]
+ARM GAS  /tmp/cc3vJX6i.s 			page 19
+
+
+ 234:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   }
+ 594              		.loc 1 234 5 is_stmt 1 view .LVU139
+ 595 0044 2800     		movs	r0, r5
+ 596 0046 FFF7FEFF 		bl	MSC_BOT_Abort
+ 597              	.LVL52:
+ 598              	.L23:
+ 272:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 599              		.loc 1 272 1 is_stmt 0 view .LVU140
+ 600              		@ sp needed
+ 601              	.LVL53:
+ 602              	.LVL54:
+ 272:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 603              		.loc 1 272 1 view .LVU141
+ 604 004a 70BD     		pop	{r4, r5, r6, pc}
+ 605              	.LVL55:
+ 606              	.L30:
+ 227:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       (hmsc->cbw.bCBLength < 1U) || (hmsc->cbw.bCBLength > 16U))
+ 607              		.loc 1 227 17 view .LVU142
+ 608 004c 184B     		ldr	r3, .L33+4
+ 609 004e E15C     		ldrb	r1, [r4, r3]
+ 226:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       (hmsc->cbw.bLUN > 1U) ||
+ 610              		.loc 1 226 56 view .LVU143
+ 611 0050 0129     		cmp	r1, #1
+ 612 0052 EDD8     		bhi	.L24
+ 228:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   {
+ 613              		.loc 1 228 17 view .LVU144
+ 614 0054 174B     		ldr	r3, .L33+8
+ 615 0056 E35C     		ldrb	r3, [r4, r3]
+ 227:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       (hmsc->cbw.bCBLength < 1U) || (hmsc->cbw.bCBLength > 16U))
+ 616              		.loc 1 227 29 view .LVU145
+ 617 0058 002B     		cmp	r3, #0
+ 618 005a E9D0     		beq	.L24
+ 228:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   {
+ 619              		.loc 1 228 34 view .LVU146
+ 620 005c 102B     		cmp	r3, #16
+ 621 005e E7D8     		bhi	.L24
+ 238:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     {
+ 622              		.loc 1 238 5 is_stmt 1 view .LVU147
+ 238:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     {
+ 623              		.loc 1 238 9 is_stmt 0 view .LVU148
+ 624 0060 154B     		ldr	r3, .L33+12
+ 625 0062 E218     		adds	r2, r4, r3
+ 626 0064 2800     		movs	r0, r5
+ 627 0066 FFF7FEFF 		bl	SCSI_ProcessCmd
+ 628              	.LVL56:
+ 238:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     {
+ 629              		.loc 1 238 8 discriminator 1 view .LVU149
+ 630 006a 0028     		cmp	r0, #0
+ 631 006c 0DDB     		blt	.L31
+ 250:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****              (hmsc->bot_state != USBD_BOT_DATA_OUT) &&
+ 632              		.loc 1 250 10 is_stmt 1 view .LVU150
+ 250:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****              (hmsc->bot_state != USBD_BOT_DATA_OUT) &&
+ 633              		.loc 1 250 19 is_stmt 0 view .LVU151
+ 634 006e 237A     		ldrb	r3, [r4, #8]
+ 251:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****              (hmsc->bot_state != USBD_BOT_LAST_DATA_IN))
+ 635              		.loc 1 251 53 view .LVU152
+ 636 0070 013B     		subs	r3, r3, #1
+ARM GAS  /tmp/cc3vJX6i.s 			page 20
+
+
+ 637 0072 DBB2     		uxtb	r3, r3
+ 250:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****              (hmsc->bot_state != USBD_BOT_DATA_OUT) &&
+ 638              		.loc 1 250 13 view .LVU153
+ 639 0074 022B     		cmp	r3, #2
+ 640 0076 E8D9     		bls	.L23
+ 254:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 641              		.loc 1 254 7 is_stmt 1 view .LVU154
+ 254:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 642              		.loc 1 254 15 is_stmt 0 view .LVU155
+ 643 0078 6289     		ldrh	r2, [r4, #10]
+ 254:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 644              		.loc 1 254 10 view .LVU156
+ 645 007a 002A     		cmp	r2, #0
+ 646 007c 11D0     		beq	.L29
+ 256:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       }
+ 647              		.loc 1 256 9 is_stmt 1 view .LVU157
+ 256:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       }
+ 648              		.loc 1 256 36 is_stmt 0 view .LVU158
+ 649 007e 2100     		movs	r1, r4
+ 650 0080 0C31     		adds	r1, r1, #12
+ 256:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       }
+ 651              		.loc 1 256 9 view .LVU159
+ 652 0082 2800     		movs	r0, r5
+ 653 0084 FFF7FEFF 		bl	MSC_BOT_SendData
+ 654              	.LVL57:
+ 655 0088 DFE7     		b	.L23
+ 656              	.L31:
+ 240:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 657              		.loc 1 240 7 is_stmt 1 view .LVU160
+ 240:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 658              		.loc 1 240 15 is_stmt 0 view .LVU161
+ 659 008a 237A     		ldrb	r3, [r4, #8]
+ 240:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 660              		.loc 1 240 10 view .LVU162
+ 661 008c 052B     		cmp	r3, #5
+ 662 008e 03D0     		beq	.L32
+ 246:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       }
+ 663              		.loc 1 246 9 is_stmt 1 view .LVU163
+ 664 0090 2800     		movs	r0, r5
+ 665 0092 FFF7FEFF 		bl	MSC_BOT_Abort
+ 666              	.LVL58:
+ 667 0096 D8E7     		b	.L23
+ 668              	.L32:
+ 242:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       }
+ 669              		.loc 1 242 9 view .LVU164
+ 670 0098 0121     		movs	r1, #1
+ 671 009a 2800     		movs	r0, r5
+ 672 009c FFF7FEFF 		bl	MSC_BOT_SendCSW
+ 673              	.LVL59:
+ 674 00a0 D3E7     		b	.L23
+ 675              	.L29:
+ 258:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 676              		.loc 1 258 12 view .LVU165
+ 260:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       }
+ 677              		.loc 1 260 9 view .LVU166
+ 678 00a2 0021     		movs	r1, #0
+ 679 00a4 2800     		movs	r0, r5
+ARM GAS  /tmp/cc3vJX6i.s 			page 21
+
+
+ 680 00a6 FFF7FEFF 		bl	MSC_BOT_SendCSW
+ 681              	.LVL60:
+ 682 00aa CEE7     		b	.L23
+ 683              	.L34:
+ 684              		.align	2
+ 685              	.L33:
+ 686 00ac 55534243 		.word	1128420181
+ 687 00b0 19020000 		.word	537
+ 688 00b4 1A020000 		.word	538
+ 689 00b8 1B020000 		.word	539
+ 690              		.cfi_endproc
+ 691              	.LFE55:
+ 693              		.section	.text.MSC_BOT_DataOut,"ax",%progbits
+ 694              		.align	1
+ 695              		.global	MSC_BOT_DataOut
+ 696              		.syntax unified
+ 697              		.code	16
+ 698              		.thumb_func
+ 700              	MSC_BOT_DataOut:
+ 701              	.LVL61:
+ 702              	.LFB54:
+ 190:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 703              		.loc 1 190 1 view -0
+ 704              		.cfi_startproc
+ 705              		@ args = 0, pretend = 0, frame = 0
+ 706              		@ frame_needed = 0, uses_anonymous_args = 0
+ 190:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 707              		.loc 1 190 1 is_stmt 0 view .LVU168
+ 708 0000 10B5     		push	{r4, lr}
+ 709              	.LCFI7:
+ 710              		.cfi_def_cfa_offset 8
+ 711              		.cfi_offset 4, -8
+ 712              		.cfi_offset 14, -4
+ 713 0002 0400     		movs	r4, r0
+ 191:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 714              		.loc 1 191 3 is_stmt 1 view .LVU169
+ 191:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 715              		.loc 1 191 32 is_stmt 0 view .LVU170
+ 716 0004 AE23     		movs	r3, #174
+ 717 0006 9B00     		lsls	r3, r3, #2
+ 718 0008 C358     		ldr	r3, [r0, r3]
+ 719              	.LVL62:
+ 193:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   {
+ 720              		.loc 1 193 3 is_stmt 1 view .LVU171
+ 193:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   {
+ 721              		.loc 1 193 15 is_stmt 0 view .LVU172
+ 722 000a 1A7A     		ldrb	r2, [r3, #8]
+ 193:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   {
+ 723              		.loc 1 193 3 view .LVU173
+ 724 000c 002A     		cmp	r2, #0
+ 725 000e 0ED0     		beq	.L36
+ 726 0010 012A     		cmp	r2, #1
+ 727 0012 0ED1     		bne	.L35
+ 201:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 728              		.loc 1 201 7 is_stmt 1 view .LVU174
+ 201:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 729              		.loc 1 201 11 is_stmt 0 view .LVU175
+ARM GAS  /tmp/cc3vJX6i.s 			page 22
+
+
+ 730 0014 074A     		ldr	r2, .L39
+ 731 0016 9A18     		adds	r2, r3, r2
+ 732 0018 0749     		ldr	r1, .L39+4
+ 733              	.LVL63:
+ 201:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 734              		.loc 1 201 11 view .LVU176
+ 735 001a 595C     		ldrb	r1, [r3, r1]
+ 736 001c FFF7FEFF 		bl	SCSI_ProcessCmd
+ 737              	.LVL64:
+ 201:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       {
+ 738              		.loc 1 201 10 discriminator 1 view .LVU177
+ 739 0020 0028     		cmp	r0, #0
+ 740 0022 06DA     		bge	.L35
+ 203:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       }
+ 741              		.loc 1 203 9 is_stmt 1 view .LVU178
+ 742 0024 0121     		movs	r1, #1
+ 743 0026 2000     		movs	r0, r4
+ 744 0028 FFF7FEFF 		bl	MSC_BOT_SendCSW
+ 745              	.LVL65:
+ 210:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 746              		.loc 1 210 1 is_stmt 0 view .LVU179
+ 747 002c 01E0     		b	.L35
+ 748              	.LVL66:
+ 749              	.L36:
+ 196:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****       break;
+ 750              		.loc 1 196 7 is_stmt 1 view .LVU180
+ 751 002e FFF7FEFF 		bl	MSC_BOT_CBW_Decode
+ 752              	.LVL67:
+ 197:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 753              		.loc 1 197 7 view .LVU181
+ 754              	.L35:
+ 210:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 755              		.loc 1 210 1 is_stmt 0 view .LVU182
+ 756              		@ sp needed
+ 757              	.LVL68:
+ 210:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 758              		.loc 1 210 1 view .LVU183
+ 759 0032 10BD     		pop	{r4, pc}
+ 760              	.L40:
+ 761              		.align	2
+ 762              	.L39:
+ 763 0034 1B020000 		.word	539
+ 764 0038 19020000 		.word	537
+ 765              		.cfi_endproc
+ 766              	.LFE54:
+ 768              		.section	.text.MSC_BOT_CplClrFeature,"ax",%progbits
+ 769              		.align	1
+ 770              		.global	MSC_BOT_CplClrFeature
+ 771              		.syntax unified
+ 772              		.code	16
+ 773              		.thumb_func
+ 775              	MSC_BOT_CplClrFeature:
+ 776              	.LVL69:
+ 777              	.LFB59:
+ 346:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 347:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** /**
+ 348:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @brief  MSC_BOT_CplClrFeature
+ARM GAS  /tmp/cc3vJX6i.s 			page 23
+
+
+ 349:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** *         Complete the clear feature request
+ 350:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @param  pdev: device instance
+ 351:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @param  epnum: endpoint index
+ 352:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** * @retval None
+ 353:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** */
+ 354:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 355:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** void  MSC_BOT_CplClrFeature(USBD_HandleTypeDef  *pdev, uint8_t epnum)
+ 356:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** {
+ 778              		.loc 1 356 1 is_stmt 1 view -0
+ 779              		.cfi_startproc
+ 780              		@ args = 0, pretend = 0, frame = 0
+ 781              		@ frame_needed = 0, uses_anonymous_args = 0
+ 782              		.loc 1 356 1 is_stmt 0 view .LVU185
+ 783 0000 10B5     		push	{r4, lr}
+ 784              	.LCFI8:
+ 785              		.cfi_def_cfa_offset 8
+ 786              		.cfi_offset 4, -8
+ 787              		.cfi_offset 14, -4
+ 357:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   USBD_MSC_BOT_HandleTypeDef  *hmsc = (USBD_MSC_BOT_HandleTypeDef *)pdev->pClassData;
+ 788              		.loc 1 357 3 is_stmt 1 view .LVU186
+ 789              		.loc 1 357 32 is_stmt 0 view .LVU187
+ 790 0002 AE23     		movs	r3, #174
+ 791 0004 9B00     		lsls	r3, r3, #2
+ 792 0006 C458     		ldr	r4, [r0, r3]
+ 793              	.LVL70:
+ 358:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** 
+ 359:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   if (hmsc->bot_status == USBD_BOT_STATUS_ERROR) /* Bad CBW Signature */
+ 794              		.loc 1 359 3 is_stmt 1 view .LVU188
+ 795              		.loc 1 359 11 is_stmt 0 view .LVU189
+ 796 0008 637A     		ldrb	r3, [r4, #9]
+ 797              		.loc 1 359 6 view .LVU190
+ 798 000a 022B     		cmp	r3, #2
+ 799 000c 08D0     		beq	.L44
+ 360:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   {
+ 361:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     USBD_LL_StallEP(pdev, MSC_EPIN_ADDR);
+ 362:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     hmsc->bot_status = USBD_BOT_STATUS_NORMAL;
+ 363:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   }
+ 364:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   else if (((epnum & 0x80U) == 0x80U) && (hmsc->bot_status != USBD_BOT_STATUS_RECOVERY))
+ 800              		.loc 1 364 8 is_stmt 1 view .LVU191
+ 801              		.loc 1 364 29 is_stmt 0 view .LVU192
+ 802 000e 49B2     		sxtb	r1, r1
+ 803              		.loc 1 364 11 view .LVU193
+ 804 0010 0029     		cmp	r1, #0
+ 805 0012 04DA     		bge	.L41
+ 806              		.loc 1 364 39 discriminator 1 view .LVU194
+ 807 0014 012B     		cmp	r3, #1
+ 808 0016 02D0     		beq	.L41
+ 365:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   {
+ 366:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     MSC_BOT_SendCSW(pdev, USBD_CSW_CMD_FAILED);
+ 809              		.loc 1 366 5 is_stmt 1 view .LVU195
+ 810 0018 0121     		movs	r1, #1
+ 811              	.LVL71:
+ 812              		.loc 1 366 5 is_stmt 0 view .LVU196
+ 813 001a FFF7FEFF 		bl	MSC_BOT_SendCSW
+ 814              	.LVL72:
+ 815              	.L41:
+ 367:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   }
+ARM GAS  /tmp/cc3vJX6i.s 			page 24
+
+
+ 368:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   else
+ 369:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   {
+ 370:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     return;
+ 371:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   }
+ 372:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c **** }
+ 816              		.loc 1 372 1 view .LVU197
+ 817              		@ sp needed
+ 818              	.LVL73:
+ 819              		.loc 1 372 1 view .LVU198
+ 820 001e 10BD     		pop	{r4, pc}
+ 821              	.LVL74:
+ 822              	.L44:
+ 361:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     hmsc->bot_status = USBD_BOT_STATUS_NORMAL;
+ 823              		.loc 1 361 5 is_stmt 1 view .LVU199
+ 824 0020 8121     		movs	r1, #129
+ 825              	.LVL75:
+ 361:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****     hmsc->bot_status = USBD_BOT_STATUS_NORMAL;
+ 826              		.loc 1 361 5 is_stmt 0 view .LVU200
+ 827 0022 FFF7FEFF 		bl	USBD_LL_StallEP
+ 828              	.LVL76:
+ 362:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   }
+ 829              		.loc 1 362 5 is_stmt 1 view .LVU201
+ 362:Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Src/usbd_msc_bot.c ****   }
+ 830              		.loc 1 362 22 is_stmt 0 view .LVU202
+ 831 0026 0023     		movs	r3, #0
+ 832 0028 6372     		strb	r3, [r4, #9]
+ 833 002a F8E7     		b	.L41
+ 834              		.cfi_endproc
+ 835              	.LFE59:
+ 837              		.text
+ 838              	.Letext0:
+ 839              		.file 2 "/usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h"
+ 840              		.file 3 "Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_def.h"
+ 841              		.file 4 "Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc/usbd_msc_bot.h"
+ 842              		.file 5 "Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc/usbd_msc_scsi.h"
+ 843              		.file 6 "Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc/usbd_msc.h"
+ 844              		.file 7 "Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_core.h"
+ARM GAS  /tmp/cc3vJX6i.s 			page 25
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 usbd_msc_bot.c
+     /tmp/cc3vJX6i.s:19     .text.MSC_BOT_SendData:00000000 $t
+     /tmp/cc3vJX6i.s:24     .text.MSC_BOT_SendData:00000000 MSC_BOT_SendData
+     /tmp/cc3vJX6i.s:95     .text.MSC_BOT_Abort:00000000 $t
+     /tmp/cc3vJX6i.s:100    .text.MSC_BOT_Abort:00000000 MSC_BOT_Abort
+     /tmp/cc3vJX6i.s:188    .text.MSC_BOT_Init:00000000 $t
+     /tmp/cc3vJX6i.s:194    .text.MSC_BOT_Init:00000000 MSC_BOT_Init
+     /tmp/cc3vJX6i.s:275    .text.MSC_BOT_Init:00000048 $d
+     /tmp/cc3vJX6i.s:280    .text.MSC_BOT_Reset:00000000 $t
+     /tmp/cc3vJX6i.s:286    .text.MSC_BOT_Reset:00000000 MSC_BOT_Reset
+     /tmp/cc3vJX6i.s:333    .text.MSC_BOT_DeInit:00000000 $t
+     /tmp/cc3vJX6i.s:339    .text.MSC_BOT_DeInit:00000000 MSC_BOT_DeInit
+     /tmp/cc3vJX6i.s:364    .text.MSC_BOT_SendCSW:00000000 $t
+     /tmp/cc3vJX6i.s:370    .text.MSC_BOT_SendCSW:00000000 MSC_BOT_SendCSW
+     /tmp/cc3vJX6i.s:438    .text.MSC_BOT_SendCSW:0000003c $d
+     /tmp/cc3vJX6i.s:443    .text.MSC_BOT_DataIn:00000000 $t
+     /tmp/cc3vJX6i.s:449    .text.MSC_BOT_DataIn:00000000 MSC_BOT_DataIn
+     /tmp/cc3vJX6i.s:517    .text.MSC_BOT_DataIn:0000003c $d
+     /tmp/cc3vJX6i.s:523    .text.MSC_BOT_CBW_Decode:00000000 $t
+     /tmp/cc3vJX6i.s:528    .text.MSC_BOT_CBW_Decode:00000000 MSC_BOT_CBW_Decode
+     /tmp/cc3vJX6i.s:686    .text.MSC_BOT_CBW_Decode:000000ac $d
+     /tmp/cc3vJX6i.s:694    .text.MSC_BOT_DataOut:00000000 $t
+     /tmp/cc3vJX6i.s:700    .text.MSC_BOT_DataOut:00000000 MSC_BOT_DataOut
+     /tmp/cc3vJX6i.s:763    .text.MSC_BOT_DataOut:00000034 $d
+     /tmp/cc3vJX6i.s:769    .text.MSC_BOT_CplClrFeature:00000000 $t
+     /tmp/cc3vJX6i.s:775    .text.MSC_BOT_CplClrFeature:00000000 MSC_BOT_CplClrFeature
+
+UNDEFINED SYMBOLS
+USBD_LL_Transmit
+USBD_LL_StallEP
+USBD_LL_PrepareReceive
+USBD_LL_FlushEP
+SCSI_ProcessCmd
+USBD_LL_GetRxDataSize
+SCSI_SenseCode
