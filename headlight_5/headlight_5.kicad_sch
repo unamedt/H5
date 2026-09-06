@@ -8888,7 +8888,7 @@
 		(uuid "37d53e87-1f8b-43d8-b032-ec7e8ac3ea9f")
 	)
 	(junction
-		(at 59.69 67.31)
+		(at 66.04 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "482d5ff5-4bbb-4e80-ad26-2f770877a3ae")
@@ -8916,6 +8916,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "51763685-07d7-4c4c-863c-ffd293aa5bf1")
+	)
+	(junction
+		(at 78.74 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5221f260-4f53-46ea-ae72-ac02042262a2")
 	)
 	(junction
 		(at 135.89 165.1)
@@ -8948,7 +8954,7 @@
 		(uuid "693dc943-7300-4624-8fa7-3530dd4f1af3")
 	)
 	(junction
-		(at 68.58 57.15)
+		(at 74.93 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "69ececd4-afeb-4a5a-b34a-90afece13c76")
@@ -8978,7 +8984,7 @@
 		(uuid "84af55f4-7dad-45c8-97af-dcb31be81547")
 	)
 	(junction
-		(at 90.17 82.55)
+		(at 96.52 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "869d771d-3eb6-4f7d-828e-dd65e9acc823")
@@ -9056,7 +9062,7 @@
 		(uuid "a7626058-50e6-460d-b2b3-03caa658c692")
 	)
 	(junction
-		(at 90.17 74.93)
+		(at 96.52 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b18e558c-632d-4da9-af90-46e70f67b052")
@@ -9068,7 +9074,7 @@
 		(uuid "b8452708-9872-4749-a87a-2434e0c93f30")
 	)
 	(junction
-		(at 87.63 74.93)
+		(at 93.98 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bef38579-f5d1-4023-84e3-21f3010ab3f1")
@@ -9086,7 +9092,7 @@
 		(uuid "c56392da-c2c4-417c-bb9f-946ae297a59e")
 	)
 	(junction
-		(at 53.34 74.93)
+		(at 59.69 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c7d61ad5-ce5a-418e-9698-d0b6806245a6")
@@ -9104,7 +9110,7 @@
 		(uuid "d37428cd-53f4-4d65-8c47-403b211dc6d8")
 	)
 	(junction
-		(at 59.69 57.15)
+		(at 66.04 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d3a9cd19-470d-4746-80ec-8dbfb2fb119a")
@@ -9114,12 +9120,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d43321dd-a0f1-4fcc-9441-9a3c616d6fe6")
-	)
-	(junction
-		(at 72.39 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d5807d5a-3c3f-4594-910f-4eb492e6136f")
 	)
 	(junction
 		(at 284.48 91.44)
@@ -9140,7 +9140,7 @@
 		(uuid "d9f4b513-c5bf-4eea-81dc-bf11120a433e")
 	)
 	(junction
-		(at 64.77 74.93)
+		(at 71.12 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dbc4dfb7-a356-4993-95f7-4c2effcce623")
@@ -9192,10 +9192,6 @@
 		(uuid "233c136a-ba0d-4ede-911c-ac16b66c6b71")
 	)
 	(no_connect
-		(at 232.41 138.43)
-		(uuid "30ab184f-f165-49b9-9a76-dc8373e56c26")
-	)
-	(no_connect
 		(at 62.23 118.11)
 		(uuid "7eda9980-35b6-4ed1-8d78-41e5623d6edf")
 	)
@@ -9204,7 +9200,7 @@
 		(uuid "7f12b668-ea29-40d0-99a0-e8a636b3dfc9")
 	)
 	(no_connect
-		(at 82.55 77.47)
+		(at 88.9 82.55)
 		(uuid "7fe1f94e-3750-4eab-8fdb-1fa8fbb4628b")
 	)
 	(no_connect
@@ -9216,7 +9212,7 @@
 		(uuid "ab96f5d5-d2de-45cf-a30e-6b9294b27bf9")
 	)
 	(no_connect
-		(at 83.82 59.69)
+		(at 90.17 64.77)
 		(uuid "f3e6b447-16a3-4676-b09c-d515dc288799")
 	)
 	(no_connect
@@ -9299,7 +9295,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 74.93) (xy 64.77 77.47)
+			(xy 71.12 80.01) (xy 71.12 82.55)
 		)
 		(stroke
 			(width 0)
@@ -9339,7 +9335,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 86.36) (xy 72.39 86.36)
+			(xy 59.69 90.17) (xy 78.74 90.17)
 		)
 		(stroke
 			(width 0)
@@ -9349,7 +9345,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 74.93) (xy 90.17 74.93)
+			(xy 93.98 80.01) (xy 96.52 80.01)
 		)
 		(stroke
 			(width 0)
@@ -9359,7 +9355,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 57.15) (xy 87.63 57.15)
+			(xy 90.17 62.23) (xy 93.98 62.23)
 		)
 		(stroke
 			(width 0)
@@ -9469,7 +9465,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 74.93) (xy 64.77 74.93)
+			(xy 59.69 80.01) (xy 71.12 80.01)
 		)
 		(stroke
 			(width 0)
@@ -9769,7 +9765,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 64.77) (xy 59.69 67.31)
+			(xy 66.04 69.85) (xy 66.04 72.39)
 		)
 		(stroke
 			(width 0)
@@ -9859,7 +9855,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 57.15) (xy 87.63 74.93)
+			(xy 93.98 62.23) (xy 93.98 80.01)
 		)
 		(stroke
 			(width 0)
@@ -9979,17 +9975,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 86.36) (xy 72.39 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "72fcc5bc-80a8-4b9c-b2fb-6ca9629529e2")
-	)
-	(wire
-		(pts
-			(xy 53.34 86.36) (xy 53.34 82.55)
+			(xy 59.69 90.17) (xy 59.69 87.63)
 		)
 		(stroke
 			(width 0)
@@ -10169,16 +10155,6 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 88.9) (xy 77.47 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d3287e5-7b26-460d-bf46-1e4e712f74ed")
-	)
-	(wire
-		(pts
 			(xy 154.94 130.81) (xy 148.59 130.81)
 		)
 		(stroke
@@ -10259,23 +10235,13 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 57.15) (xy 68.58 59.69)
+			(xy 74.93 62.23) (xy 74.93 64.77)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "948f7a58-252d-4d9f-96fa-5190828b0386")
-	)
-	(wire
-		(pts
-			(xy 72.39 85.09) (xy 72.39 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94ed21c9-00d6-4165-8aa7-cc923ecb598f")
 	)
 	(wire
 		(pts
@@ -10349,7 +10315,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 77.47) (xy 80.01 77.47)
+			(xy 88.9 82.55) (xy 86.36 82.55)
 		)
 		(stroke
 			(width 0)
@@ -10379,7 +10345,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 67.31) (xy 76.2 67.31)
+			(xy 66.04 72.39) (xy 82.55 72.39)
 		)
 		(stroke
 			(width 0)
@@ -10399,7 +10365,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 74.93) (xy 101.6 74.93)
+			(xy 96.52 80.01) (xy 107.95 80.01)
 		)
 		(stroke
 			(width 0)
@@ -10479,7 +10445,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 57.15) (xy 68.58 57.15)
+			(xy 66.04 62.23) (xy 74.93 62.23)
 		)
 		(stroke
 			(width 0)
@@ -10519,7 +10485,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 74.93) (xy 87.63 74.93)
+			(xy 86.36 80.01) (xy 93.98 80.01)
 		)
 		(stroke
 			(width 0)
@@ -10539,7 +10505,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 82.55) (xy 101.6 82.55)
+			(xy 96.52 87.63) (xy 107.95 87.63)
 		)
 		(stroke
 			(width 0)
@@ -12156,7 +12122,7 @@
 		)
 	)
 	(global_label "POWERBANK_BTN"
-		(shape input)
+		(shape output)
 		(at 52.07 171.45 180)
 		(fields_autoplaced yes)
 		(effects
@@ -12496,7 +12462,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "046372e3-0ac1-4bf7-aedf-edd6d77ebbdb")
-		(property "Reference" "R21"
+		(property "Reference" "R6"
 			(at 133.35 129.54 90)
 			(effects
 				(font
@@ -12504,7 +12470,7 @@
 				)
 			)
 		)
-		(property "Value" "100 R"
+		(property "Value" "100"
 			(at 133.35 127 90)
 			(effects
 				(font
@@ -12548,7 +12514,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "R21")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -12630,7 +12596,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "05976d43-46d9-4b40-a5e0-f7a6a891206e")
-		(property "Reference" "R8"
+		(property "Reference" "R14"
 			(at 78.74 17.78 90)
 			(effects
 				(font
@@ -12682,7 +12648,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "R8")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -12756,7 +12722,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 59.69 57.15 0)
+		(at 66.04 62.23 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12765,7 +12731,7 @@
 		(fields_autoplaced yes)
 		(uuid "07871226-92b8-4283-8d22-bdc2669000e7")
 		(property "Reference" "#PWR037"
-			(at 59.69 60.96 0)
+			(at 66.04 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12774,7 +12740,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 59.69 52.07 0)
+			(at 66.04 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12782,7 +12748,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 57.15 0)
+			(at 66.04 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12791,7 +12757,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 57.15 0)
+			(at 66.04 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12800,7 +12766,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 59.69 57.15 0)
+			(at 66.04 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12830,7 +12796,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "08ebbed8-3d97-4e12-84f3-048204d9caf5")
-		(property "Reference" "R24"
+		(property "Reference" "R21"
 			(at 138.43 168.9099 0)
 			(effects
 				(font
@@ -12839,7 +12805,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1 kR"
+		(property "Value" "1 k"
 			(at 138.43 171.4499 0)
 			(effects
 				(font
@@ -12884,7 +12850,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "R24")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -12962,7 +12928,7 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 53.34 74.93 0)
+		(at 59.69 80.01 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12970,7 +12936,7 @@
 		(dnp no)
 		(uuid "0b88a8ab-c316-4bda-abda-26ab43863be3")
 		(property "Reference" "#PWR022"
-			(at 53.34 78.74 0)
+			(at 59.69 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12979,7 +12945,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 53.34 69.85 0)
+			(at 59.69 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12987,7 +12953,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 53.34 74.93 0)
+			(at 59.69 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12996,7 +12962,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 74.93 0)
+			(at 59.69 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13005,7 +12971,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 53.34 74.93 0)
+			(at 59.69 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13027,7 +12993,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 90.17 82.55 0)
+		(at 96.52 87.63 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13036,7 +13002,7 @@
 		(fields_autoplaced yes)
 		(uuid "10295b7b-bb27-46c9-bb74-81831357085a")
 		(property "Reference" "#PWR029"
-			(at 90.17 88.9 0)
+			(at 96.52 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13045,7 +13011,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 90.17 87.63 0)
+			(at 96.52 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13053,7 +13019,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 90.17 82.55 0)
+			(at 96.52 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13062,7 +13028,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 82.55 0)
+			(at 96.52 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13071,7 +13037,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 90.17 82.55 0)
+			(at 96.52 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13109,7 +13075,7 @@
 				)
 			)
 		)
-		(property "Value" "10 kR"
+		(property "Value" "10 k"
 			(at 71.12 167.64 90)
 			(effects
 				(font
@@ -13236,7 +13202,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "17a32921-58b9-4ee8-b33e-ea67d24a8228")
-		(property "Reference" "R19"
+		(property "Reference" "R16"
 			(at 140.97 33.02 90)
 			(effects
 				(font
@@ -13288,7 +13254,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "R19")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -13528,7 +13494,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1e1b2611-1f63-410f-b44f-1b3c6ab6a0a8")
-		(property "Reference" "R1"
+		(property "Reference" "R19"
 			(at 125.73 78.74 90)
 			(effects
 				(font
@@ -13580,7 +13546,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "R1")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -13596,7 +13562,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "204bb2c0-c2df-4dca-ab33-3fcd80d78852")
-		(property "Reference" "R6"
+		(property "Reference" "R1"
 			(at 205.74 130.8099 0)
 			(effects
 				(font
@@ -13605,7 +13571,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "50 kR"
+		(property "Value" "50 k"
 			(at 205.74 133.3499 0)
 			(effects
 				(font
@@ -13650,7 +13616,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "R6")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -13734,7 +13700,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "266e4398-2207-40fd-831a-191ca8d11e68")
-		(property "Reference" "J8"
+		(property "Reference" "J2"
 			(at -100.584 100.838 0)
 			(effects
 				(font
@@ -13792,7 +13758,7 @@
 		(instances
 			(project ""
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "J8")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -13808,7 +13774,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2747cd13-2e90-41cd-88c6-7d4a781946ce")
-		(property "Reference" "C3"
+		(property "Reference" "C9"
 			(at 256.54 48.2599 0)
 			(effects
 				(font
@@ -13862,7 +13828,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "C3")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -13944,7 +13910,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2cee30b7-ab3a-476b-9791-88092262417b")
-		(property "Reference" "D4"
+		(property "Reference" "D7"
 			(at 183.8325 39.37 0)
 			(effects
 				(font
@@ -14005,7 +13971,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "D4")
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -14021,7 +13987,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "30c770bb-cabb-4117-a733-b46b01ee8576")
-		(property "Reference" "R7"
+		(property "Reference" "R15"
 			(at 78.74 15.24 90)
 			(effects
 				(font
@@ -14073,7 +14039,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "R7")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -14089,7 +14055,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3132b6c4-0ccf-4ff7-ae80-2834d2a9e47b")
-		(property "Reference" "SW1"
+		(property "Reference" "SW2"
 			(at 142.24 157.48 0)
 			(effects
 				(font
@@ -14141,7 +14107,7 @@
 		(instances
 			(project ""
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "SW1")
+					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -14224,7 +14190,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "34550cae-d606-4f32-b4e4-ca2fa1f56a9e")
-		(property "Reference" "R23"
+		(property "Reference" "R9"
 			(at 63.5 162.56 90)
 			(effects
 				(font
@@ -14232,7 +14198,7 @@
 				)
 			)
 		)
-		(property "Value" "330 R"
+		(property "Value" "330"
 			(at 63.5 165.1 90)
 			(effects
 				(font
@@ -14276,7 +14242,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "R23")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -14292,7 +14258,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "370571da-7ccf-4b72-ac75-526ea25488cb")
-		(property "Reference" "NT2"
+		(property "Reference" "NT1"
 			(at 144.78 43.18 0)
 			(effects
 				(font
@@ -14344,7 +14310,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "NT2")
+					(reference "NT1")
 					(unit 1)
 				)
 			)
@@ -14418,7 +14384,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 72.39 88.9 0)
+		(at 78.74 90.17 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14427,7 +14393,7 @@
 		(fields_autoplaced yes)
 		(uuid "3bd65061-4586-47c3-b47f-f8c3e1b5afa5")
 		(property "Reference" "#PWR024"
-			(at 72.39 95.25 0)
+			(at 78.74 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14436,7 +14402,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 72.39 93.98 0)
+			(at 78.74 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14444,7 +14410,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 88.9 0)
+			(at 78.74 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14453,7 +14419,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 88.9 0)
+			(at 78.74 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14462,7 +14428,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 72.39 88.9 0)
+			(at 78.74 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14492,7 +14458,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3cf2a052-0d64-4bd9-9831-291a280480ca")
-		(property "Reference" "J2"
+		(property "Reference" "J10"
 			(at 201.93 97.7899 0)
 			(effects
 				(font
@@ -14543,7 +14509,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "J2")
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -14558,7 +14524,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3d10bcf1-514e-44fe-a652-20aaea63608d")
-		(property "Reference" "J4"
+		(property "Reference" "J8"
 			(at -67.818 43.688 0)
 			(effects
 				(font
@@ -14660,7 +14626,7 @@
 		(instances
 			(project ""
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "J4")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -14668,7 +14634,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 90.17 78.74 0)
+		(at 96.52 83.82 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14677,7 +14643,7 @@
 		(fields_autoplaced yes)
 		(uuid "402b6190-af46-4b42-af8f-05f29f37378d")
 		(property "Reference" "C5"
-			(at 93.98 77.4699 0)
+			(at 100.33 82.5499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14686,7 +14652,7 @@
 			)
 		)
 		(property "Value" "1 uF"
-			(at 93.98 80.0099 0)
+			(at 100.33 85.0899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14695,7 +14661,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 91.1352 82.55 0)
+			(at 97.4852 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14704,7 +14670,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 90.17 78.74 0)
+			(at 96.52 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14713,7 +14679,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 90.17 78.74 0)
+			(at 96.52 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14738,7 +14704,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 53.34 78.74 0)
+		(at 59.69 83.82 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14747,7 +14713,7 @@
 		(fields_autoplaced yes)
 		(uuid "41ddd3f8-cb1a-4886-80e4-d861d016818a")
 		(property "Reference" "C6"
-			(at 57.15 77.4699 0)
+			(at 63.5 82.5499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14756,7 +14722,7 @@
 			)
 		)
 		(property "Value" "1 uF"
-			(at 57.15 80.0099 0)
+			(at 63.5 85.0899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14765,7 +14731,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 54.3052 82.55 0)
+			(at 60.6552 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14774,7 +14740,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 53.34 78.74 0)
+			(at 59.69 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14783,7 +14749,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 53.34 78.74 0)
+			(at 59.69 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14816,7 +14782,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "431c440c-32dc-4cd1-b443-2657c8b0c935")
-		(property "Reference" "R25"
+		(property "Reference" "R5"
 			(at 168.91 156.2099 0)
 			(effects
 				(font
@@ -14825,7 +14791,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1 kR"
+		(property "Value" "1 k"
 			(at 168.91 158.7499 0)
 			(effects
 				(font
@@ -14870,7 +14836,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "R25")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -14886,7 +14852,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "46ac7719-a479-40e1-85ab-b3e830eefbc1")
-		(property "Reference" "R3"
+		(property "Reference" "R4"
 			(at 237.49 128.2699 0)
 			(effects
 				(font
@@ -14895,7 +14861,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5 kR"
+		(property "Value" "5 k"
 			(at 237.49 130.8099 0)
 			(effects
 				(font
@@ -14940,7 +14906,7 @@
 		(instances
 			(project ""
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "R3")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -14956,7 +14922,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "47670ac6-67c1-4dae-9ab7-d760496c8dcf")
-		(property "Reference" "D3"
+		(property "Reference" "D1"
 			(at 205.74 138.1124 90)
 			(effects
 				(font
@@ -15010,7 +14976,7 @@
 		(instances
 			(project ""
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "D3")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -15026,7 +14992,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "47a0ff58-2a5a-42a7-a169-1f9979623de7")
-		(property "Reference" "J10"
+		(property "Reference" "J3"
 			(at -70.485 97.79 0)
 			(effects
 				(font
@@ -15096,7 +15062,7 @@
 		(instances
 			(project ""
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "J10")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -15112,7 +15078,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "485f3371-bcec-496f-9914-d0e0ce933335")
-		(property "Reference" "D2"
+		(property "Reference" "D4"
 			(at 131.7625 78.74 0)
 			(effects
 				(font
@@ -15173,7 +15139,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "D2")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -15189,7 +15155,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "48a5b216-4d67-4bf5-ae66-e160aa581bcd")
-		(property "Reference" "R17"
+		(property "Reference" "R7"
 			(at 130.81 57.1499 0)
 			(effects
 				(font
@@ -15198,7 +15164,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1 M"
+		(property "Value" "500 k"
 			(at 130.81 59.6899 0)
 			(effects
 				(font
@@ -15243,7 +15209,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "R17")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -15259,7 +15225,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4ab398fb-6e43-48b2-b33d-dde7ceb20673")
-		(property "Reference" "C10"
+		(property "Reference" "C7"
 			(at 288.29 105.4099 0)
 			(effects
 				(font
@@ -15313,7 +15279,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "C10")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -15461,7 +15427,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "574c6ed3-3c91-4fe9-9468-e8d2d2995339")
-		(property "Reference" "J7"
+		(property "Reference" "J5"
 			(at -70.485 92.71 0)
 			(effects
 				(font
@@ -15513,7 +15479,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "J7")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -15529,7 +15495,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5ac82a6b-cacf-4e8e-870d-b266730a867a")
-		(property "Reference" "R4"
+		(property "Reference" "R12"
 			(at 279.4 128.2699 0)
 			(effects
 				(font
@@ -15538,7 +15504,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1 MR"
+		(property "Value" "1 M"
 			(at 279.4 130.8099 0)
 			(effects
 				(font
@@ -15583,7 +15549,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "R4")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -15753,7 +15719,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "618cf7e8-3400-48a8-8358-f4912f2903fd")
-		(property "Reference" "U1"
+		(property "Reference" "U4"
 			(at 107.0767 21.59 0)
 			(effects
 				(font
@@ -15837,7 +15803,7 @@
 		(instances
 			(project ""
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "U1")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -15995,7 +15961,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "STM32L052C8Ux"
+		(property "Value" "STM32L053C8U6"
 			(at 99.9333 189.23 0)
 			(effects
 				(font
@@ -16014,7 +15980,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32l052c8.pdf"
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32l053c8.pdf"
 			(at 95.25 146.05 0)
 			(effects
 				(font
@@ -16529,7 +16495,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7993ae4b-b1c9-405f-b8ed-4515f023cf06")
-		(property "Reference" "SW2"
+		(property "Reference" "SW1"
 			(at 172.72 144.78 0)
 			(effects
 				(font
@@ -16581,7 +16547,7 @@
 		(instances
 			(project ""
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "SW2")
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -16800,7 +16766,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "86b5aad8-7354-482e-8f45-85abc966d209")
-		(property "Reference" "J6"
+		(property "Reference" "J4"
 			(at -88.265 92.71 0)
 			(effects
 				(font
@@ -16852,7 +16818,7 @@
 		(instances
 			(project ""
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "J6")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -16868,7 +16834,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "87f17da6-4b53-4c3e-be26-6c0687cacfd9")
-		(property "Reference" "J1"
+		(property "Reference" "J9"
 			(at 201.93 90.1699 0)
 			(effects
 				(font
@@ -16919,7 +16885,7 @@
 		(instances
 			(project ""
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "J1")
+					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -17068,16 +17034,16 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9285ae96-d9d7-4668-bfb9-40f87291f846")
-		(property "Reference" "R20"
-			(at 133.35 139.7 90)
+		(property "Reference" "R8"
+			(at 133.35 127 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "100 R"
-			(at 133.35 137.16 90)
+		(property "Value" "100"
+			(at 133.35 129.54 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17120,7 +17086,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "R20")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -17136,7 +17102,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9784fa6e-fab0-4d4f-b6b5-5d19a06382f4")
-		(property "Reference" "C2"
+		(property "Reference" "C10"
 			(at 245.11 55.8799 0)
 			(effects
 				(font
@@ -17190,7 +17156,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "C2")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -17206,7 +17172,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9a894c7e-380d-4161-a14d-32b17e1697cf")
-		(property "Reference" "R12"
+		(property "Reference" "R13"
 			(at 92.71 22.8599 0)
 			(effects
 				(font
@@ -17215,7 +17181,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1 MR"
+		(property "Value" "1 M"
 			(at 92.71 25.3999 0)
 			(effects
 				(font
@@ -17260,7 +17226,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "R12")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -17276,7 +17242,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9ae1aa99-29e7-4627-b765-a91e6a8303d8")
-		(property "Reference" "R2"
+		(property "Reference" "R20"
 			(at 125.73 88.9 90)
 			(effects
 				(font
@@ -17328,7 +17294,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "R2")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -17477,7 +17443,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a112c04c-5272-40b4-add3-2281b8bf102a")
-		(property "Reference" "D5"
+		(property "Reference" "D6"
 			(at 188.9125 46.99 0)
 			(effects
 				(font
@@ -17538,7 +17504,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "D5")
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -17554,7 +17520,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a21882b2-6840-4396-b66f-39a8d67a3604")
-		(property "Reference" "C11"
+		(property "Reference" "C8"
 			(at 292.1 96.9009 0)
 			(effects
 				(font
@@ -17608,7 +17574,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "C11")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -17616,7 +17582,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 90.17 74.93 0)
+		(at 96.52 80.01 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17625,7 +17591,7 @@
 		(fields_autoplaced yes)
 		(uuid "a6788a36-09a4-4041-8406-b71b5e5a93b7")
 		(property "Reference" "#PWR023"
-			(at 90.17 78.74 0)
+			(at 96.52 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17634,7 +17600,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 90.17 69.85 0)
+			(at 96.52 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17642,7 +17608,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 90.17 74.93 0)
+			(at 96.52 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17651,7 +17617,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 74.93 0)
+			(at 96.52 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17660,7 +17626,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 90.17 74.93 0)
+			(at 96.52 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17814,7 +17780,7 @@
 	)
 	(symbol
 		(lib_id "Regulator_Linear:TPS79333-EP")
-		(at 76.2 59.69 0)
+		(at 82.55 64.77 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17822,8 +17788,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b0ffe4c3-7d49-43dc-a0ac-f1795c760e0f")
-		(property "Reference" "U5"
-			(at 76.2 50.8 0)
+		(property "Reference" "U1"
+			(at 82.55 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17831,7 +17797,7 @@
 			)
 		)
 		(property "Value" "TPS79933DBVR/TPS7A0533PDBV"
-			(at 76.2 53.34 0)
+			(at 82.55 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17839,7 +17805,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 76.2 51.435 0)
+			(at 82.55 56.515 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17849,7 +17815,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps79333-ep.pdf"
-			(at 76.2 58.42 0)
+			(at 82.55 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17858,7 +17824,7 @@
 			)
 		)
 		(property "Description" "200mA UltraLow-Noise, High-Precision, Fast RF, Low Drop-out Voltage Regulator, Fixed Output 3.3V, SOT-23"
-			(at 76.2 59.69 0)
+			(at 82.55 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17884,7 +17850,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "U5")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -18159,7 +18125,7 @@
 	)
 	(symbol
 		(lib_id "Regulator_Linear:TPS79333-EP")
-		(at 72.39 77.47 0)
+		(at 78.74 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18167,8 +18133,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b7c4c906-e79a-4c03-bb1d-3ed472b038cd")
-		(property "Reference" "U4"
-			(at 72.39 68.58 0)
+		(property "Reference" "U2"
+			(at 78.74 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18176,7 +18142,7 @@
 			)
 		)
 		(property "Value" "TPS79933DBVR/TPS7A0533PDBV"
-			(at 72.39 71.12 0)
+			(at 78.74 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18184,7 +18150,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 72.39 69.215 0)
+			(at 78.74 74.295 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18194,7 +18160,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps79333-ep.pdf"
-			(at 72.39 76.2 0)
+			(at 78.74 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18203,7 +18169,7 @@
 			)
 		)
 		(property "Description" "200mA UltraLow-Noise, High-Precision, Fast RF, Low Drop-out Voltage Regulator, Fixed Output 3.3V, SOT-23"
-			(at 72.39 77.47 0)
+			(at 78.74 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18229,7 +18195,7 @@
 		(instances
 			(project ""
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "U4")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -18502,7 +18468,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 59.69 67.31 0)
+		(at 66.04 72.39 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18511,7 +18477,7 @@
 		(fields_autoplaced yes)
 		(uuid "bbe1ffd4-0c89-4bc0-9d8d-dfc2aad4471e")
 		(property "Reference" "#PWR040"
-			(at 59.69 73.66 0)
+			(at 66.04 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18520,7 +18486,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 59.69 72.39 0)
+			(at 66.04 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18528,7 +18494,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 67.31 0)
+			(at 66.04 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18537,7 +18503,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 67.31 0)
+			(at 66.04 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18546,7 +18512,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 59.69 67.31 0)
+			(at 66.04 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18568,7 +18534,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 59.69 60.96 0)
+		(at 66.04 66.04 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18576,8 +18542,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c235a8cd-45ab-40b8-955d-4f07d8bae15e")
-		(property "Reference" "C8"
-			(at 63.5 59.6899 0)
+		(property "Reference" "C2"
+			(at 69.85 64.7699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18586,7 +18552,7 @@
 			)
 		)
 		(property "Value" "1 uF"
-			(at 63.5 62.2299 0)
+			(at 69.85 67.3099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18595,7 +18561,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 60.6552 64.77 0)
+			(at 67.0052 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18604,7 +18570,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 59.69 60.96 0)
+			(at 66.04 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18613,7 +18579,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 59.69 60.96 0)
+			(at 66.04 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18630,7 +18596,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "C8")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -18712,7 +18678,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c63ad4b2-8895-4eb1-b57f-fd5f3998e8cb")
-		(property "Reference" "D1"
+		(property "Reference" "D2"
 			(at 281.94 93.9799 90)
 			(effects
 				(font
@@ -18769,7 +18735,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "D1")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -18785,7 +18751,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ce8017c5-d2b7-4ac0-a478-08c9cd117eff")
-		(property "Reference" "R9"
+		(property "Reference" "R17"
 			(at 243.84 48.2599 0)
 			(effects
 				(font
@@ -18794,7 +18760,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "50 kR"
+		(property "Value" "50 k"
 			(at 243.84 50.7999 0)
 			(effects
 				(font
@@ -18839,7 +18805,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "R9")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -18856,7 +18822,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cf458da5-83d8-4f50-832d-b17ba90324c6")
-		(property "Reference" "R22"
+		(property "Reference" "R10"
 			(at 57.15 160.02 90)
 			(effects
 				(font
@@ -18864,7 +18830,7 @@
 				)
 			)
 		)
-		(property "Value" "330 R"
+		(property "Value" "330"
 			(at 57.15 162.56 90)
 			(effects
 				(font
@@ -18908,7 +18874,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "R22")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -18990,7 +18956,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d20656c6-0c4a-44a4-8ce6-d7f0ca9fecc1")
-		(property "Reference" "R5"
+		(property "Reference" "R2"
 			(at 279.4 135.8899 0)
 			(effects
 				(font
@@ -18999,7 +18965,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1 MR"
+		(property "Value" "1 M"
 			(at 279.4 138.4299 0)
 			(effects
 				(font
@@ -19044,7 +19010,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "R5")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -19060,7 +19026,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d255c06b-e6c4-4cb7-be7f-140268f2bdb1")
-		(property "Reference" "J5"
+		(property "Reference" "J6"
 			(at -52.705 33.02 0)
 			(effects
 				(font
@@ -19160,7 +19126,7 @@
 		(instances
 			(project ""
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "J5")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -19309,7 +19275,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dea1c19d-ba8f-49a2-a124-0850a634b63b")
-		(property "Reference" "U2"
+		(property "Reference" "U5"
 			(at 214.63 34.29 0)
 			(effects
 				(font
@@ -19382,7 +19348,7 @@
 		(instances
 			(project ""
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "U2")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -19398,7 +19364,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e25dd484-01c8-420a-9fb7-d82ad3d6b8df")
-		(property "Reference" "R18"
+		(property "Reference" "R3"
 			(at 130.81 64.7699 0)
 			(effects
 				(font
@@ -19452,7 +19418,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "R18")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -19468,7 +19434,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e2be9371-c0b5-418d-95c2-d4efbb05067d")
-		(property "Reference" "D6"
+		(property "Reference" "D5"
 			(at 131.7625 88.9 0)
 			(effects
 				(font
@@ -19529,7 +19495,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "D6")
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -19608,15 +19574,15 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 101.6 78.74 0)
+		(at 107.95 83.82 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "e5571703-c302-42dd-b723-f9a5ac361c28")
-		(property "Reference" "C7"
-			(at 105.41 77.4699 0)
+		(property "Reference" "C3"
+			(at 111.76 82.5499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19625,7 +19591,7 @@
 			)
 		)
 		(property "Value" "100 nF"
-			(at 105.41 80.0099 0)
+			(at 111.76 85.0899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19634,7 +19600,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 102.5652 82.55 0)
+			(at 108.9152 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19643,7 +19609,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 101.6 78.74 0)
+			(at 107.95 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19652,7 +19618,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 101.6 78.74 0)
+			(at 107.95 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19669,7 +19635,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "C7")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -19818,7 +19784,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e8aa88c1-a1e8-42ed-87b7-b6897fa31f7d")
-		(property "Reference" "J3"
+		(property "Reference" "J7"
 			(at 38.1 8.89 0)
 			(effects
 				(font
@@ -19915,7 +19881,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "J3")
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -20077,7 +20043,7 @@
 				)
 			)
 		)
-		(property "Value" "100 kR"
+		(property "Value" "1 k"
 			(at 153.67 40.64 90)
 			(effects
 				(font
@@ -20487,7 +20453,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fa268675-9e37-4517-88eb-7d6eefde0f03")
-		(property "Reference" "J9"
+		(property "Reference" "J1"
 			(at -98.806 114.046 0)
 			(effects
 				(font
@@ -20545,7 +20511,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "J9")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -20628,7 +20594,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fb01c915-bf93-4291-99ef-0ac322fe3a02")
-		(property "Reference" "D7"
+		(property "Reference" "D3"
 			(at 242.57 91.4399 90)
 			(effects
 				(font
@@ -20685,7 +20651,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "D7")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -20701,7 +20667,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fe9b50e4-07eb-490e-a748-835ef49cc806")
-		(property "Reference" "R10"
+		(property "Reference" "R18"
 			(at 203.2 29.2099 0)
 			(effects
 				(font
@@ -20710,7 +20676,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1 kR"
+		(property "Value" "1 k"
 			(at 203.2 31.7499 0)
 			(effects
 				(font
@@ -20755,7 +20721,7 @@
 		(instances
 			(project "headlight_5"
 				(path "/a2bae742-64f6-4004-89dd-76a6ad0ec0d8"
-					(reference "R10")
+					(reference "R18")
 					(unit 1)
 				)
 			)
