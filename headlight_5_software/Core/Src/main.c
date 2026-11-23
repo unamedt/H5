@@ -20,6 +20,7 @@
 #include "main.h"
 #include "fatfs.h"
 #include "usb_device.h"
+#include "usbd_cdc_if.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
@@ -61,10 +62,55 @@ static void MX_TIM21_Init(void);
 static void MX_TIM22_Init(void);
 /* USER CODE BEGIN PFP */
 
+static void USB_SendHelloCounter(void);
+
 /* USER CODE END PFP */
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
+
+static void USB_SendHelloCounter(void)
+{
+  static uint8_t tx_buffer[20];
+  static uint32_t counter;
+  uint32_t value;
+  uint8_t digits[10];
+  uint8_t digit_count = 0U;
+  uint8_t length = 0U;
+
+  /* The buffer must not be changed while the USB endpoint is sending it. */
+  if (CDC_IsTxBusy_FS() != 0U)
+  {
+    return;
+  }
+
+  tx_buffer[length++] = 'h';
+  tx_buffer[length++] = 'e';
+  tx_buffer[length++] = 'l';
+  tx_buffer[length++] = 'l';
+  tx_buffer[length++] = 'o';
+  tx_buffer[length++] = ' ';
+
+  value = counter;
+  do
+  {
+    digits[digit_count++] = (uint8_t)('0' + (value % 10U));
+    value /= 10U;
+  } while (value != 0U);
+
+  while (digit_count != 0U)
+  {
+    tx_buffer[length++] = digits[--digit_count];
+  }
+
+  tx_buffer[length++] = '\r';
+  tx_buffer[length++] = '\n';
+
+  if (CDC_Transmit_FS(tx_buffer, length) == USBD_OK)
+  {
+    counter++;
+  }
+}
 
 /* USER CODE END 0 */
 
@@ -92,6 +138,7 @@ int main(void)
   SystemClock_Config();
 
   /* USER CODE BEGIN SysInit */
+  HAL_Delay(2000U);
 
   /* USER CODE END SysInit */
 
@@ -102,8 +149,16 @@ int main(void)
   MX_TIM21_Init();
   MX_TIM22_Init();
   MX_FATFS_Init();
-  MX_USB_DEVICE_Init();
+  //MX_USB_DEVICE_Init();
   /* USER CODE BEGIN 2 */
+
+  uint32_t hello_last_tick = HAL_GetTick();
+
+  TIM2->CCR3 = 200U;
+  //TIM2->CCR4 = 319U;
+  HAL_TIM_Base_Start(&htim2);
+  HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_3);
+//HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_4);
 
   /* USER CODE END 2 */
 
@@ -114,6 +169,15 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
+    HAL_GPIO_TogglePin(LED_RED_GPIO_Port, LED_RED_Pin);
+
+
+    if ((HAL_GetTick() - hello_last_tick) >= 1000U)
+    {
+      HAL_GPIO_TogglePin(LED_RED_GPIO_Port, LED_RED_Pin);
+      //hello_last_tick += 1000U;
+      //USB_SendHelloCounter();
+    }
   }
   /* USER CODE END 3 */
 }

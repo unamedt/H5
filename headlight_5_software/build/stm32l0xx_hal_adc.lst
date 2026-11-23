@@ -1,4 +1,4 @@
-ARM GAS  /tmp/ccyQCxmg.s 			page 1
+ARM GAS  /tmp/cc800WW8.s 			page 1
 
 
    1              		.cpu cortex-m0plus
@@ -58,7 +58,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
   29:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   (+) 12-bit, 10-bit, 8-bit or 6-bit configurable resolution.
   30:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
   31:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   (+) Interrupt generation at the end of regular conversion and in case of
-ARM GAS  /tmp/ccyQCxmg.s 			page 2
+ARM GAS  /tmp/cc800WW8.s 			page 2
 
 
   32:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****       analog watchdog or overrun events.
@@ -118,7 +118,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
   86:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                (+++) __HAL_RCC_ADC1_CLK_ENABLE();                 (mandatory)
   87:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
   88:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                HSI enable                                         (optional: if asynchronous clock 
-ARM GAS  /tmp/ccyQCxmg.s 			page 3
+ARM GAS  /tmp/cc800WW8.s 			page 3
 
 
   89:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                (+++) RCC_OscInitTypeDef   RCC_OscInitStructure;
@@ -178,7 +178,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  143:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****         using function HAL_ADCEx_Calibration_Start().
  144:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
  145:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     (#) ADC driver can be used among three modes: polling, interruption,
-ARM GAS  /tmp/ccyQCxmg.s 			page 4
+ARM GAS  /tmp/cc800WW8.s 			page 4
 
 
  146:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****         transfer by DMA.
@@ -238,7 +238,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  200:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                    other device clock parameters configuration:
  201:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                (+++) RCC_OscInitStructure.OscillatorType = RCC_OSCILLATORTYPE_HSI;
  202:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                (+++) RCC_OscInitStructure.HSIState = RCC_HSI_OFF; (if not used for system clock)
-ARM GAS  /tmp/ccyQCxmg.s 			page 5
+ARM GAS  /tmp/cc800WW8.s 			page 5
 
 
  203:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                (+++) HAL_RCC_OscConfig(&RCC_OscInitStructure);
@@ -298,7 +298,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  257:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****      By default, after the HAL_ADC_Init() and when the state is HAL_ADC_STATE_RESET
  258:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****      all callbacks are set to the corresponding weak functions:
  259:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****      examples HAL_ADC_ConvCpltCallback(), HAL_ADC_ErrorCallback().
-ARM GAS  /tmp/ccyQCxmg.s 			page 6
+ARM GAS  /tmp/cc800WW8.s 			page 6
 
 
  260:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****      Exception done for MspInit and MspDeInit functions that are
@@ -358,7 +358,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  314:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** /* Delay for temperature sensor stabilization time. */
  315:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** /* Maximum delay is 10us (refer to device datasheet, parameter tSTART). */
  316:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** /* Unit: us */
-ARM GAS  /tmp/ccyQCxmg.s 			page 7
+ARM GAS  /tmp/cc800WW8.s 			page 7
 
 
  317:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** #define ADC_TEMPSENSOR_DELAY_US (10U)
@@ -418,7 +418,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  371:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   *         MSP has to be modified again, HAL_ADC_DeInit() must be called
  372:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   *         before HAL_ADC_Init().
  373:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   *         The setting of these parameters is conditioned to ADC state.
-ARM GAS  /tmp/ccyQCxmg.s 			page 8
+ARM GAS  /tmp/cc800WW8.s 			page 8
 
 
  374:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   *         For parameters constraints, see comments of structure
@@ -478,7 +478,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  428:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     hadc->ConvCpltCallback              = HAL_ADC_ConvCpltCallback;                 /* Legacy weak 
  429:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     hadc->ConvHalfCpltCallback          = HAL_ADC_ConvHalfCpltCallback;             /* Legacy weak 
  430:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     hadc->LevelOutOfWindowCallback      = HAL_ADC_LevelOutOfWindowCallback;         /* Legacy weak 
-ARM GAS  /tmp/ccyQCxmg.s 			page 9
+ARM GAS  /tmp/cc800WW8.s 			page 9
 
 
  431:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     hadc->ErrorCallback                 = HAL_ADC_ErrorCallback;                    /* Legacy weak 
@@ -538,7 +538,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  485:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
  486:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     /* Configuration of ADC:                                                */
  487:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     /*  - Resolution                                                        */
-ARM GAS  /tmp/ccyQCxmg.s 			page 10
+ARM GAS  /tmp/cc800WW8.s 			page 10
 
 
  488:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     hadc->Instance->CFGR1 &= ~(ADC_CFGR1_RES);
@@ -598,7 +598,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  542:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   }
  543:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
  544:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   /* Enable discontinuous mode only if continuous mode is disabled */
-ARM GAS  /tmp/ccyQCxmg.s 			page 11
+ARM GAS  /tmp/cc800WW8.s 			page 11
 
 
  545:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   if (hadc->Init.DiscontinuousConvMode == ENABLE)
@@ -658,7 +658,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  599:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
  600:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   /* Set the new sample time */
  601:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   hadc->Instance->SMPR |= hadc->Init.SamplingTime;
-ARM GAS  /tmp/ccyQCxmg.s 			page 12
+ARM GAS  /tmp/cc800WW8.s 			page 12
 
 
  602:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
@@ -718,7 +718,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  656:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****       /* Change ADC state */
  657:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****       hadc->State = HAL_ADC_STATE_READY;
  658:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
-ARM GAS  /tmp/ccyQCxmg.s 			page 13
+ARM GAS  /tmp/cc800WW8.s 			page 13
 
 
  659:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   }
@@ -778,7 +778,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  713:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     /* bits in access mode read only, no direct reset applicable*/
  714:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
  715:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     /* Reset register CALFACT */
-ARM GAS  /tmp/ccyQCxmg.s 			page 14
+ARM GAS  /tmp/cc800WW8.s 			page 14
 
 
  716:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     hadc->Instance->CALFACT &= ~(ADC_CALFACT_CALFACT);
@@ -838,7 +838,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  770:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   * @brief  DeInitialize the ADC MSP.
  771:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   * @param  hadc ADC handle
  772:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   * @retval None
-ARM GAS  /tmp/ccyQCxmg.s 			page 15
+ARM GAS  /tmp/cc800WW8.s 			page 15
 
 
  773:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   */
@@ -898,7 +898,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  827:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
  828:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****       case HAL_ADC_LEVEL_OUT_OF_WINDOW_1_CB_ID :
  829:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****         hadc->LevelOutOfWindowCallback = pCallback;
-ARM GAS  /tmp/ccyQCxmg.s 			page 16
+ARM GAS  /tmp/cc800WW8.s 			page 16
 
 
  830:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****         break;
@@ -958,7 +958,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  884:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** }
  885:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
  886:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** /**
-ARM GAS  /tmp/ccyQCxmg.s 			page 17
+ARM GAS  /tmp/cc800WW8.s 			page 17
 
 
  887:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   * @brief  Unregister a ADC Callback
@@ -1018,7 +1018,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  941:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****         status =  HAL_ERROR;
  942:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****         break;
  943:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
-ARM GAS  /tmp/ccyQCxmg.s 			page 18
+ARM GAS  /tmp/cc800WW8.s 			page 18
 
 
  944:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   }
@@ -1078,7 +1078,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  998:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****       (+) Stop conversion of regular group and disable interruptions.
  999:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****       (+) Handle ADC interrupt request
 1000:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****       (+) Start conversion of regular group and enable DMA transfer.
-ARM GAS  /tmp/ccyQCxmg.s 			page 19
+ARM GAS  /tmp/cc800WW8.s 			page 19
 
 
 1001:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****       (+) Stop conversion of regular group and disable ADC DMA transfer.
@@ -1138,7 +1138,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1055:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
 1056:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****       /* Enable conversion of regular group.                                  */
 1057:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****       /* If software start has been selected, conversion starts immediately.  */
-ARM GAS  /tmp/ccyQCxmg.s 			page 20
+ARM GAS  /tmp/cc800WW8.s 			page 20
 
 
 1058:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****       /* If external trigger has been selected, conversion will start at next */
@@ -1198,7 +1198,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1112:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** }
 1113:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
 1114:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** /**
-ARM GAS  /tmp/ccyQCxmg.s 			page 21
+ARM GAS  /tmp/cc800WW8.s 			page 21
 
 
 1115:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   * @brief  Wait for regular group conversion to be completed.
@@ -1258,7 +1258,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1169:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
 1170:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   /* Get tick count */
 1171:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   tickstart = HAL_GetTick();
-ARM GAS  /tmp/ccyQCxmg.s 			page 22
+ARM GAS  /tmp/cc800WW8.s 			page 22
 
 
 1172:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
@@ -1318,7 +1318,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1226:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
 1227:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****         /* Set ADC error code to ADC peripheral internal error */
 1228:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****         SET_BIT(hadc->ErrorCode, HAL_ADC_ERROR_INTERNAL);
-ARM GAS  /tmp/ccyQCxmg.s 			page 23
+ARM GAS  /tmp/cc800WW8.s 			page 23
 
 
 1229:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****       }
@@ -1378,7 +1378,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1283:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****         {
 1284:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****           /* Update ADC state machine to timeout */
 1285:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****           SET_BIT(hadc->State, HAL_ADC_STATE_TIMEOUT);
-ARM GAS  /tmp/ccyQCxmg.s 			page 24
+ARM GAS  /tmp/cc800WW8.s 			page 24
 
 
 1286:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
@@ -1438,7 +1438,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1340:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   * @note   By default, HAL_ADC_Start_IT() doesn't enable the End Of Sampling
 1341:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   *         interruption. If required (e.g. in case of oversampling with trigger
 1342:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   *         mode), the user must:
-ARM GAS  /tmp/ccyQCxmg.s 			page 25
+ARM GAS  /tmp/cc800WW8.s 			page 25
 
 
 1343:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   *          1. first clear the EOSMP flag if set with macro __HAL_ADC_CLEAR_FLAG(hadc, ADC_FLAG_EO
@@ -1498,7 +1498,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1397:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****         case ADC_EOC_SEQ_CONV:
 1398:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****           __HAL_ADC_DISABLE_IT(hadc, ADC_IT_EOC);
 1399:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****           __HAL_ADC_ENABLE_IT(hadc, (ADC_IT_EOS | ADC_IT_OVR));
-ARM GAS  /tmp/ccyQCxmg.s 			page 26
+ARM GAS  /tmp/cc800WW8.s 			page 26
 
 
 1400:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****           break;
@@ -1558,7 +1558,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1454:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     if (tmp_hal_status == HAL_OK)
 1455:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     {
 1456:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****       /* Set ADC state */
-ARM GAS  /tmp/ccyQCxmg.s 			page 27
+ARM GAS  /tmp/cc800WW8.s 			page 27
 
 
 1457:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****       ADC_STATE_CLR_SET(hadc->State,
@@ -1618,7 +1618,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1511:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                         HAL_ADC_STATE_READY | HAL_ADC_STATE_REG_EOC | HAL_ADC_STATE_REG_OVR | HAL_A
 1512:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                         HAL_ADC_STATE_REG_BUSY);
 1513:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
-ARM GAS  /tmp/ccyQCxmg.s 			page 28
+ARM GAS  /tmp/cc800WW8.s 			page 28
 
 
 1514:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****       /* Reset ADC all error code fields */
@@ -1678,7 +1678,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1568:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   * @retval HAL status.
 1569:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   */
 1570:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** HAL_StatusTypeDef HAL_ADC_Stop_DMA(ADC_HandleTypeDef *hadc)
-ARM GAS  /tmp/ccyQCxmg.s 			page 29
+ARM GAS  /tmp/cc800WW8.s 			page 29
 
 
 1571:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** {
@@ -1738,7 +1738,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1625:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
 1626:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
 1627:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   }
-ARM GAS  /tmp/ccyQCxmg.s 			page 30
+ARM GAS  /tmp/cc800WW8.s 			page 30
 
 
 1628:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
@@ -1798,7 +1798,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1682:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   /* ========== Check End of Conversion flag for regular group ========== */
 1683:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   if ((((tmp_isr & ADC_FLAG_EOC) == ADC_FLAG_EOC) && ((tmp_ier & ADC_IT_EOC) == ADC_IT_EOC)) ||
 1684:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****       (((tmp_isr & ADC_FLAG_EOS) == ADC_FLAG_EOS) && ((tmp_ier & ADC_IT_EOS) == ADC_IT_EOS)))
-ARM GAS  /tmp/ccyQCxmg.s 			page 31
+ARM GAS  /tmp/cc800WW8.s 			page 31
 
 
 1685:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   {
@@ -1858,7 +1858,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1739:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     /*       Therefore, if the preserved data value is needed, it must be     */
 1740:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     /*       read preliminarily into HAL_ADC_ConvCpltCallback().              */
 1741:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     /* Note: Management of low power auto-wait enabled: flags must be cleared */
-ARM GAS  /tmp/ccyQCxmg.s 			page 32
+ARM GAS  /tmp/cc800WW8.s 			page 32
 
 
 1742:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     /*       by user when fetching ADC conversion data.                       */
@@ -1918,7 +1918,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1796:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     __HAL_ADC_CLEAR_FLAG(hadc, ADC_FLAG_OVR);
 1797:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   }
 1798:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
-ARM GAS  /tmp/ccyQCxmg.s 			page 33
+ARM GAS  /tmp/cc800WW8.s 			page 33
 
 
 1799:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** }
@@ -1978,7 +1978,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1853:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   *           "HAL_ADC_Start_DMA()"
 1854:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   *           (this function is also clearing overrun flag)
 1855:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   * @param  hadc ADC handle
-ARM GAS  /tmp/ccyQCxmg.s 			page 34
+ARM GAS  /tmp/cc800WW8.s 			page 34
 
 
 1856:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   * @retval None
@@ -2038,7 +2038,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1910:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** {
 1911:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   /* Check the parameters */
 1912:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   assert_param(IS_ADC_ALL_INSTANCE(hadc->Instance));
-ARM GAS  /tmp/ccyQCxmg.s 			page 35
+ARM GAS  /tmp/cc800WW8.s 			page 35
 
 
 1913:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   assert_param(IS_ADC_CHANNEL(sConfig->Channel));
@@ -2098,7 +2098,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1967:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   }
 1968:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   else
 1969:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   {
-ARM GAS  /tmp/ccyQCxmg.s 			page 36
+ARM GAS  /tmp/cc800WW8.s 			page 36
 
 
 1970:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     /* Regular sequence configuration */
@@ -2158,7 +2158,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 2024:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   * @param  hadc ADC handle
 2025:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   * @param  AnalogWDGConfig Structure of ADC analog watchdog configuration
 2026:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   * @retval HAL status
-ARM GAS  /tmp/ccyQCxmg.s 			page 37
+ARM GAS  /tmp/cc800WW8.s 			page 37
 
 
 2027:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   */
@@ -2218,7 +2218,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 2081:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
 2082:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
 2083:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     /* Shift the offset in function of the selected ADC resolution: Thresholds  */
-ARM GAS  /tmp/ccyQCxmg.s 			page 38
+ARM GAS  /tmp/cc800WW8.s 			page 38
 
 
 2084:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     /* have to be left-aligned on bit 11, the LSB (right bits) are set to 0     */
@@ -2278,7 +2278,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 2138:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   *         compared with states bits.
 2139:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   *         For example:
 2140:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   *           " if (HAL_IS_BIT_SET(HAL_ADC_GetState(hadc1), HAL_ADC_STATE_REG_BUSY)) "
-ARM GAS  /tmp/ccyQCxmg.s 			page 39
+ARM GAS  /tmp/cc800WW8.s 			page 39
 
 
 2141:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   *           " if (HAL_IS_BIT_SET(HAL_ADC_GetState(hadc1), HAL_ADC_STATE_AWD1)    ) "
@@ -2338,7 +2338,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 2195:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
 2196:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   /* ADC enable and wait for ADC ready (in case of ADC is disabled or         */
 2197:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   /* enabling phase not yet completed: flag ADC ready not yet set).           */
-ARM GAS  /tmp/ccyQCxmg.s 			page 40
+ARM GAS  /tmp/cc800WW8.s 			page 40
 
 
 2198:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   /* Timeout implemented to not be stuck if ADC cannot be enabled (possible   */
@@ -2398,7 +2398,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 2252:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   * @retval HAL status.
 2253:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   */
 2254:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** static HAL_StatusTypeDef ADC_Disable(ADC_HandleTypeDef *hadc)
-ARM GAS  /tmp/ccyQCxmg.s 			page 41
+ARM GAS  /tmp/cc800WW8.s 			page 41
 
 
 2255:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** {
@@ -2458,7 +2458,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 2309:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   * @brief  Stop ADC conversion.
 2310:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   * @note   Prerequisite condition to use this function: ADC conversions must be
 2311:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   *         stopped to disable the ADC.
-ARM GAS  /tmp/ccyQCxmg.s 			page 42
+ARM GAS  /tmp/cc800WW8.s 			page 42
 
 
 2312:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   * @param  hadc ADC handle
@@ -2518,7 +2518,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 2366:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   * @param  hdma pointer to DMA handle.
 2367:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   * @retval None
 2368:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   */
-ARM GAS  /tmp/ccyQCxmg.s 			page 43
+ARM GAS  /tmp/cc800WW8.s 			page 43
 
 
 2369:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** static void ADC_DMAConvCplt(DMA_HandleTypeDef *hdma)
@@ -2578,7 +2578,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 2423:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     /* Call DMA error callback */
 2424:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     hadc->DMA_Handle->XferErrorCallback(hdma);
 2425:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   }
-ARM GAS  /tmp/ccyQCxmg.s 			page 44
+ARM GAS  /tmp/cc800WW8.s 			page 44
 
 
 2426:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** }
@@ -2638,7 +2638,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
   31              		@ frame_needed = 0, uses_anonymous_args = 0
   32              		.loc 1 2476 1 is_stmt 0 view .LVU1
   33 0000 10B5     		push	{r4, lr}
-ARM GAS  /tmp/ccyQCxmg.s 			page 45
+ARM GAS  /tmp/cc800WW8.s 			page 45
 
 
   34              	.LCFI0:
@@ -2698,7 +2698,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
   79              		.cfi_endproc
   80              	.LFE75:
   82              		.section	.text.ADC_ConversionStop,"ax",%progbits
-ARM GAS  /tmp/ccyQCxmg.s 			page 46
+ARM GAS  /tmp/cc800WW8.s 			page 46
 
 
   83              		.align	1
@@ -2758,7 +2758,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  125              		.loc 1 2333 7 is_stmt 1 view .LVU25
 2333:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
  126              		.loc 1 2333 21 is_stmt 0 view .LVU26
-ARM GAS  /tmp/ccyQCxmg.s 			page 47
+ARM GAS  /tmp/cc800WW8.s 			page 47
 
 
  127 0018 9368     		ldr	r3, [r2, #8]
@@ -2818,7 +2818,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  164              		.loc 1 2345 12 view .LVU43
  165 003c 5B07     		lsls	r3, r3, #29
  166 003e F2D5     		bpl	.L9
-ARM GAS  /tmp/ccyQCxmg.s 			page 48
+ARM GAS  /tmp/cc800WW8.s 			page 48
 
 
 2348:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
@@ -2878,7 +2878,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  213 0000 70B5     		push	{r4, r5, r6, lr}
  214              	.LCFI3:
  215              		.cfi_def_cfa_offset 16
-ARM GAS  /tmp/ccyQCxmg.s 			page 49
+ARM GAS  /tmp/cc800WW8.s 			page 49
 
 
  216              		.cfi_offset 4, -16
@@ -2938,7 +2938,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 2275:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
  259              		.loc 1 2275 7 view .LVU65
  260 002c 836D     		ldr	r3, [r0, #88]
-ARM GAS  /tmp/ccyQCxmg.s 			page 50
+ARM GAS  /tmp/cc800WW8.s 			page 50
 
 
  261 002e 0F3A     		subs	r2, r2, #15
@@ -2998,7 +2998,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 2286:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****       {
  301              		.loc 1 2286 26 discriminator 1 view .LVU80
  302 0058 401B     		subs	r0, r0, r5
-ARM GAS  /tmp/ccyQCxmg.s 			page 51
+ARM GAS  /tmp/cc800WW8.s 			page 51
 
 
 2286:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****       {
@@ -3058,7 +3058,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  348              	.LVL24:
  349              	.LFB69:
 2193:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   uint32_t tickstart = 0U;
-ARM GAS  /tmp/ccyQCxmg.s 			page 52
+ARM GAS  /tmp/cc800WW8.s 			page 52
 
 
  350              		.loc 1 2193 1 is_stmt 1 view -0
@@ -3118,7 +3118,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  393 0028 0120     		movs	r0, #1
  394              	.LVL26:
  395              	.L29:
-ARM GAS  /tmp/ccyQCxmg.s 			page 53
+ARM GAS  /tmp/cc800WW8.s 			page 53
 
 
 2245:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
@@ -3178,7 +3178,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 2224:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     {
  437              		.loc 1 2224 51 view .LVU117
  438 004e DB07     		lsls	r3, r3, #31
-ARM GAS  /tmp/ccyQCxmg.s 			page 54
+ARM GAS  /tmp/cc800WW8.s 			page 54
 
 
  439 0050 12D4     		bmi	.L36
@@ -3238,7 +3238,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  482              		.align	1
  483              		.weak	HAL_ADC_MspInit
  484              		.syntax unified
-ARM GAS  /tmp/ccyQCxmg.s 			page 55
+ARM GAS  /tmp/cc800WW8.s 			page 55
 
 
  485              		.code	16
@@ -3298,7 +3298,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  394:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   assert_param(IS_ADC_DATA_ALIGN(hadc->Init.DataAlign));
  533              		.loc 1 394 3 view .LVU139
  395:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   assert_param(IS_ADC_SCAN_MODE(hadc->Init.ScanConvMode));
-ARM GAS  /tmp/ccyQCxmg.s 			page 56
+ARM GAS  /tmp/cc800WW8.s 			page 56
 
 
  534              		.loc 1 395 3 view .LVU140
@@ -3358,7 +3358,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  451:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****       (ADC_IS_CONVERSION_ONGOING_REGULAR(hadc) != RESET))
  568              		.loc 1 451 65 discriminator 1 view .LVU161
  569 001e 1142     		tst	r1, r2
-ARM GAS  /tmp/ccyQCxmg.s 			page 57
+ARM GAS  /tmp/cc800WW8.s 			page 57
 
 
  570 0020 2CD1     		bne	.L43
@@ -3418,7 +3418,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  484:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
  615              		.loc 1 484 5 discriminator 6 view .LVU171
  616 0066 1A68     		ldr	r2, [r3]
-ARM GAS  /tmp/ccyQCxmg.s 			page 58
+ARM GAS  /tmp/cc800WW8.s 			page 58
 
 
  617 0068 6168     		ldr	r1, [r4, #4]
@@ -3478,7 +3478,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  657              		.loc 1 472 7 discriminator 1 view .LVU185
  658 008e 1A68     		ldr	r2, [r3]
  659 0090 D207     		lsls	r2, r2, #31
-ARM GAS  /tmp/ccyQCxmg.s 			page 59
+ARM GAS  /tmp/cc800WW8.s 			page 59
 
 
  660 0092 13D4     		bmi	.L46
@@ -3538,7 +3538,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  493:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   ADC->CCR |= __HAL_ADC_CCR_LOWFREQUENCY(hadc->Init.LowPowerFrequencyMode);
  700              		.loc 1 493 12 view .LVU200
  701 00c0 4749     		ldr	r1, .L67+12
-ARM GAS  /tmp/ccyQCxmg.s 			page 60
+ARM GAS  /tmp/cc800WW8.s 			page 60
 
 
  702 00c2 0A40     		ands	r2, r1
@@ -3598,7 +3598,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  740 00ec 2068     		ldr	r0, [r4]
  525:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                             ADC_SCANDIR(hadc->Init.ScanConvMode)             |
  741              		.loc 1 525 17 view .LVU217
-ARM GAS  /tmp/ccyQCxmg.s 			page 61
+ARM GAS  /tmp/cc800WW8.s 			page 61
 
 
  742 00ee C268     		ldr	r2, [r0, #12]
@@ -3658,7 +3658,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  781              		.loc 1 538 3 is_stmt 1 view .LVU232
  538:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   {
  782              		.loc 1 538 17 is_stmt 0 view .LVU233
-ARM GAS  /tmp/ccyQCxmg.s 			page 62
+ARM GAS  /tmp/cc800WW8.s 			page 62
 
 
  783 011e 636A     		ldr	r3, [r4, #36]
@@ -3718,7 +3718,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  821 0146 DB07     		lsls	r3, r3, #31
  822 0148 2DD5     		bpl	.L56
  593:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
-ARM GAS  /tmp/ccyQCxmg.s 			page 63
+ARM GAS  /tmp/cc800WW8.s 			page 63
 
 
  823              		.loc 1 593 7 is_stmt 1 view .LVU250
@@ -3778,7 +3778,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  865 017e DDE7     		b	.L53
  866              	.L66:
  568:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     assert_param(IS_ADC_RIGHT_BIT_SHIFT(hadc->Init.Oversample.RightBitShift));
-ARM GAS  /tmp/ccyQCxmg.s 			page 64
+ARM GAS  /tmp/cc800WW8.s 			page 64
 
 
  867              		.loc 1 568 5 view .LVU263
@@ -3838,7 +3838,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  902              		.loc 1 586 27 view .LVU282
  903 01a0 0121     		movs	r1, #1
  904 01a2 0B43     		orrs	r3, r1
-ARM GAS  /tmp/ccyQCxmg.s 			page 65
+ARM GAS  /tmp/cc800WW8.s 			page 65
 
 
  905 01a4 1361     		str	r3, [r2, #16]
@@ -3898,7 +3898,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  388:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   }
  945              		.loc 1 388 12 view .LVU297
  946 01d0 5CE7     		b	.L41
-ARM GAS  /tmp/ccyQCxmg.s 			page 66
+ARM GAS  /tmp/cc800WW8.s 			page 66
 
 
  947              	.L68:
@@ -3958,7 +3958,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  1000              		.cfi_offset 5, -12
  1001              		.cfi_offset 6, -8
  1002              		.cfi_offset 14, -4
-ARM GAS  /tmp/ccyQCxmg.s 			page 67
+ARM GAS  /tmp/cc800WW8.s 			page 67
 
 
  1003 0002 041E     		subs	r4, r0, #0
@@ -4018,7 +4018,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  682:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
  1042              		.loc 1 682 9 is_stmt 0 view .LVU318
  1043 002a 2268     		ldr	r2, [r4]
-ARM GAS  /tmp/ccyQCxmg.s 			page 68
+ARM GAS  /tmp/cc800WW8.s 			page 68
 
 
  682:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
@@ -4078,7 +4078,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  1081 0054 136A     		ldr	r3, [r2, #32]
  703:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
  1082              		.loc 1 703 24 view .LVU336
-ARM GAS  /tmp/ccyQCxmg.s 			page 69
+ARM GAS  /tmp/cc800WW8.s 			page 69
 
 
  1083 0056 1649     		ldr	r1, .L77+20
@@ -4138,7 +4138,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  1121              		.loc 1 751 3 view .LVU352
  1122              	.L71:
  752:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
-ARM GAS  /tmp/ccyQCxmg.s 			page 70
+ARM GAS  /tmp/cc800WW8.s 			page 70
 
 
  1123              		.loc 1 752 1 is_stmt 0 view .LVU353
@@ -4198,7 +4198,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  1168              		.section	.text.HAL_ADC_Start,"ax",%progbits
  1169              		.align	1
  1170              		.global	HAL_ADC_Start
-ARM GAS  /tmp/ccyQCxmg.s 			page 71
+ARM GAS  /tmp/cc800WW8.s 			page 71
 
 
  1171              		.syntax unified
@@ -4258,7 +4258,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1028:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     {
  1213              		.loc 1 1028 8 view .LVU377
  1214 001c 012B     		cmp	r3, #1
-ARM GAS  /tmp/ccyQCxmg.s 			page 72
+ARM GAS  /tmp/cc800WW8.s 			page 72
 
 
  1215 001e 14D1     		bne	.L85
@@ -4318,7 +4318,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  1256              	.L85:
 1030:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
  1257              		.loc 1 1030 7 is_stmt 1 view .LVU391
-ARM GAS  /tmp/ccyQCxmg.s 			page 73
+ARM GAS  /tmp/cc800WW8.s 			page 73
 
 
 1030:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
@@ -4378,7 +4378,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  1305              		.cfi_offset 4, -8
  1306              		.cfi_offset 14, -4
  1307 0002 0400     		movs	r4, r0
-ARM GAS  /tmp/ccyQCxmg.s 			page 74
+ARM GAS  /tmp/cc800WW8.s 			page 74
 
 
 1080:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
@@ -4438,7 +4438,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  1346              	.LVL75:
  1347              	.L92:
 1095:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
-ARM GAS  /tmp/ccyQCxmg.s 			page 75
+ARM GAS  /tmp/cc800WW8.s 			page 75
 
 
  1348              		.loc 1 1095 5 is_stmt 1 view .LVU417
@@ -4498,7 +4498,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1133:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   uint32_t tickstart = 0;
  1396              		.loc 1 1133 1 is_stmt 0 view .LVU426
  1397 0000 F8B5     		push	{r3, r4, r5, r6, r7, lr}
-ARM GAS  /tmp/ccyQCxmg.s 			page 76
+ARM GAS  /tmp/cc800WW8.s 			page 76
 
 
  1398              	.LCFI9:
@@ -4558,7 +4558,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1174:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   {
  1438              		.loc 1 1174 10 view .LVU441
  1439 001c 2368     		ldr	r3, [r4]
-ARM GAS  /tmp/ccyQCxmg.s 			page 77
+ARM GAS  /tmp/cc800WW8.s 			page 77
 
 
  1440 001e 1A68     		ldr	r2, [r3]
@@ -4618,7 +4618,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  1480 004c 4365     		str	r3, [r0, #84]
 1160:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
  1481              		.loc 1 1160 7 view .LVU456
-ARM GAS  /tmp/ccyQCxmg.s 			page 78
+ARM GAS  /tmp/cc800WW8.s 			page 78
 
 
 1160:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
@@ -4678,7 +4678,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  1522              		.loc 1 1201 50 discriminator 1 view .LVU470
  1523 007c 002A     		cmp	r2, #0
  1524 007e 10D1     		bne	.L103
-ARM GAS  /tmp/ccyQCxmg.s 			page 79
+ARM GAS  /tmp/cc800WW8.s 			page 79
 
 
 1205:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     {
@@ -4738,7 +4738,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  1565              		.loc 1 1244 1 view .LVU484
  1566              		@ sp needed
  1567              	.LVL90:
-ARM GAS  /tmp/ccyQCxmg.s 			page 80
+ARM GAS  /tmp/cc800WW8.s 			page 80
 
 
  1568              	.LVL91:
@@ -4798,7 +4798,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  1618              		.cfi_offset 14, -4
  1619 0002 0600     		movs	r6, r0
  1620 0004 0C00     		movs	r4, r1
-ARM GAS  /tmp/ccyQCxmg.s 			page 81
+ARM GAS  /tmp/cc800WW8.s 			page 81
 
 
  1621 0006 1700     		movs	r7, r2
@@ -4858,7 +4858,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  1658 0026 A342     		cmp	r3, r4
  1659 0028 F1D0     		beq	.L116
 1285:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
-ARM GAS  /tmp/ccyQCxmg.s 			page 82
+ARM GAS  /tmp/cc800WW8.s 			page 82
 
 
  1660              		.loc 1 1285 11 is_stmt 1 view .LVU508
@@ -4918,7 +4918,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1319:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****       }
  1701              		.loc 1 1319 9 view .LVU522
  1702 005c B36D     		ldr	r3, [r6, #88]
-ARM GAS  /tmp/ccyQCxmg.s 			page 83
+ARM GAS  /tmp/cc800WW8.s 			page 83
 
 
  1703 005e 0222     		movs	r2, #2
@@ -4978,7 +4978,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  1749              	.LVL103:
  1750              	.LFB55:
 1350:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   HAL_StatusTypeDef tmp_hal_status = HAL_OK;
-ARM GAS  /tmp/ccyQCxmg.s 			page 84
+ARM GAS  /tmp/cc800WW8.s 			page 84
 
 
  1751              		.loc 1 1350 1 is_stmt 1 view -0
@@ -5038,7 +5038,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  1791              	.LVL105:
  1792              	.L129:
 1376:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                         HAL_ADC_STATE_READY | HAL_ADC_STATE_REG_EOC | HAL_ADC_STATE_REG_OVR | HAL_A
-ARM GAS  /tmp/ccyQCxmg.s 			page 85
+ARM GAS  /tmp/cc800WW8.s 			page 85
 
 
  1793              		.loc 1 1376 7 is_stmt 1 view .LVU548
@@ -5098,7 +5098,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  1833 0052 0421     		movs	r1, #4
  1834 0054 0B43     		orrs	r3, r1
  1835 0056 9360     		str	r3, [r2, #8]
-ARM GAS  /tmp/ccyQCxmg.s 			page 86
+ARM GAS  /tmp/cc800WW8.s 			page 86
 
 
  1836              	.L128:
@@ -5158,7 +5158,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  1878              		.loc 1 1360 5 discriminator 1 view .LVU574
  1879 007e 0220     		movs	r0, #2
  1880              	.LVL113:
-ARM GAS  /tmp/ccyQCxmg.s 			page 87
+ARM GAS  /tmp/cc800WW8.s 			page 87
 
 
 1360:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
@@ -5218,7 +5218,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  1926              		.loc 1 1441 20 is_stmt 0 view .LVU585
  1927 0012 FFF7FEFF 		bl	ADC_ConversionStop
  1928              	.LVL116:
-ARM GAS  /tmp/ccyQCxmg.s 			page 88
+ARM GAS  /tmp/cc800WW8.s 			page 88
 
 
 1444:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   {
@@ -5278,7 +5278,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  1968              		.loc 1 1457 7 is_stmt 1 view .LVU600
  1969 0036 636D     		ldr	r3, [r4, #84]
  1970 0038 044A     		ldr	r2, .L144
-ARM GAS  /tmp/ccyQCxmg.s 			page 89
+ARM GAS  /tmp/cc800WW8.s 			page 89
 
 
  1971 003a 1340     		ands	r3, r2
@@ -5338,7 +5338,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1488:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   {
  2020              		.loc 1 1488 7 is_stmt 0 view .LVU608
  2021 0008 0368     		ldr	r3, [r0]
-ARM GAS  /tmp/ccyQCxmg.s 			page 90
+ARM GAS  /tmp/cc800WW8.s 			page 90
 
 
  2022 000a 9A68     		ldr	r2, [r3, #8]
@@ -5398,7 +5398,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  2060              	.LVL130:
  2061              	.L148:
 1510:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                         HAL_ADC_STATE_READY | HAL_ADC_STATE_REG_EOC | HAL_ADC_STATE_REG_OVR | HAL_A
-ARM GAS  /tmp/ccyQCxmg.s 			page 91
+ARM GAS  /tmp/cc800WW8.s 			page 91
 
 
  2062              		.loc 1 1510 7 is_stmt 1 view .LVU625
@@ -5458,7 +5458,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  2101 0060 2268     		ldr	r2, [r4]
  2102 0062 5368     		ldr	r3, [r2, #4]
  2103 0064 1021     		movs	r1, #16
-ARM GAS  /tmp/ccyQCxmg.s 			page 92
+ARM GAS  /tmp/cc800WW8.s 			page 92
 
 
  2104 0066 0B43     		orrs	r3, r1
@@ -5518,7 +5518,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  2145 0088 0220     		movs	r0, #2
  2146              	.LVL139:
 1491:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
-ARM GAS  /tmp/ccyQCxmg.s 			page 93
+ARM GAS  /tmp/cc800WW8.s 			page 93
 
 
  2147              		.loc 1 1491 5 discriminator 1 view .LVU654
@@ -5578,7 +5578,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  2195              		.loc 1 1578 3 discriminator 2 view .LVU662
 1581:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
  2196              		.loc 1 1581 3 view .LVU663
-ARM GAS  /tmp/ccyQCxmg.s 			page 94
+ARM GAS  /tmp/cc800WW8.s 			page 94
 
 
 1581:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
@@ -5638,7 +5638,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  2237 003e FFF7FEFF 		bl	ADC_Disable
  2238              	.LVL146:
  2239 0042 0500     		movs	r5, r0
-ARM GAS  /tmp/ccyQCxmg.s 			page 95
+ARM GAS  /tmp/cc800WW8.s 			page 95
 
 
  2240              	.LVL147:
@@ -5698,7 +5698,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  2281 0066 E2D0     		beq	.L156
 1599:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****       }
  2282              		.loc 1 1599 9 is_stmt 1 view .LVU691
-ARM GAS  /tmp/ccyQCxmg.s 			page 96
+ARM GAS  /tmp/cc800WW8.s 			page 96
 
 
  2283 0068 636D     		ldr	r3, [r4, #84]
@@ -5758,7 +5758,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  2331 0004 7047     		bx	lr
  2332              		.cfi_endproc
  2333              	.LFE59:
-ARM GAS  /tmp/ccyQCxmg.s 			page 97
+ARM GAS  /tmp/cc800WW8.s 			page 97
 
 
  2335              		.section	.text.HAL_ADC_ConvCpltCallback,"ax",%progbits
@@ -5818,7 +5818,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  2383 0006 5021     		movs	r1, #80
 2375:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   {
  2384              		.loc 1 2375 6 view .LVU709
-ARM GAS  /tmp/ccyQCxmg.s 			page 98
+ARM GAS  /tmp/cc800WW8.s 			page 98
 
 
  2385 0008 1142     		tst	r1, r2
@@ -5878,7 +5878,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  2425 003a 8143     		bics	r1, r0
  2426 003c 5160     		str	r1, [r2, #4]
 2399:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                             HAL_ADC_STATE_REG_BUSY,
-ARM GAS  /tmp/ccyQCxmg.s 			page 99
+ARM GAS  /tmp/cc800WW8.s 			page 99
 
 
  2427              		.loc 1 2399 11 view .LVU724
@@ -5938,7 +5938,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  2472              	.L171:
  2473 0070 FEFEFFFF 		.word	-258
  2474              		.cfi_endproc
-ARM GAS  /tmp/ccyQCxmg.s 			page 100
+ARM GAS  /tmp/cc800WW8.s 			page 100
 
 
  2475              	.LFE72:
@@ -5998,7 +5998,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 2444:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
  2525              		.loc 1 2444 1 is_stmt 0 view .LVU742
  2526              		@ sp needed
-ARM GAS  /tmp/ccyQCxmg.s 			page 101
+ARM GAS  /tmp/cc800WW8.s 			page 101
 
 
  2527 0008 10BD     		pop	{r4, pc}
@@ -6058,7 +6058,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  2581              	ADC_DMAError:
  2582              	.LVL174:
  2583              	.LFB74:
-ARM GAS  /tmp/ccyQCxmg.s 			page 102
+ARM GAS  /tmp/cc800WW8.s 			page 102
 
 
 2452:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   /* Retrieve ADC handle corresponding to current DMA handle */
@@ -6118,7 +6118,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1673:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   uint32_t tmp_isr = hadc->Instance->ISR;
  2631              		.loc 1 1673 1 is_stmt 0 view .LVU758
  2632 0000 70B5     		push	{r4, r5, r6, lr}
-ARM GAS  /tmp/ccyQCxmg.s 			page 103
+ARM GAS  /tmp/cc800WW8.s 			page 103
 
 
  2633              	.LCFI18:
@@ -6178,7 +6178,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  2671              		.loc 1 1687 8 view .LVU774
  2672 001c D206     		lsls	r2, r2, #27
  2673 001e 04D4     		bmi	.L182
-ARM GAS  /tmp/ccyQCxmg.s 			page 104
+ARM GAS  /tmp/cc800WW8.s 			page 104
 
 
 1690:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
@@ -6238,7 +6238,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  2715 0056 FF32     		adds	r2, r2, #255
  2716 0058 1343     		orrs	r3, r2
  2717 005a 6365     		str	r3, [r4, #84]
-ARM GAS  /tmp/ccyQCxmg.s 			page 105
+ARM GAS  /tmp/cc800WW8.s 			page 105
 
 
  2718              	.L183:
@@ -6298,7 +6298,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  2757 0080 002B     		cmp	r3, #0
  2758 0082 03D0     		beq	.L187
 1780:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     {
-ARM GAS  /tmp/ccyQCxmg.s 			page 106
+ARM GAS  /tmp/cc800WW8.s 			page 106
 
 
  2759              		.loc 1 1780 9 view .LVU803
@@ -6358,7 +6358,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  2804              	.L200:
 1756:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
  2805              		.loc 1 1756 5 view .LVU813
-ARM GAS  /tmp/ccyQCxmg.s 			page 107
+ARM GAS  /tmp/cc800WW8.s 			page 107
 
 
  2806 00ba 626D     		ldr	r2, [r4, #84]
@@ -6418,13 +6418,13 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  2854              		.loc 1 1917 3 view .LVU821
 1917:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
  2855              		.loc 1 1917 3 view .LVU822
-ARM GAS  /tmp/ccyQCxmg.s 			page 108
+ARM GAS  /tmp/cc800WW8.s 			page 108
 
 
  2856 0006 5023     		movs	r3, #80
  2857 0008 C35C     		ldrb	r3, [r0, r3]
  2858 000a 012B     		cmp	r3, #1
- 2859 000c 4BD0     		beq	.L210
+ 2859 000c 5CD0     		beq	.L212
 1917:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
  2860              		.loc 1 1917 3 discriminator 2 view .LVU823
  2861 000e 5023     		movs	r3, #80
@@ -6441,7 +6441,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1924:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   {
  2869              		.loc 1 1924 6 view .LVU827
  2870 0018 5207     		lsls	r2, r2, #29
- 2871 001a 1AD4     		bmi	.L215
+ 2871 001a 23D4     		bmi	.L219
 1933:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   {
  2872              		.loc 1 1933 3 is_stmt 1 view .LVU828
 1933:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   {
@@ -6450,9 +6450,9 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  2875              	.LVL190:
 1933:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   {
  2876              		.loc 1 1933 6 view .LVU830
- 2877 001e 234A     		ldr	r2, .L217
+ 2877 001e 2B4A     		ldr	r2, .L221
  2878 0020 9142     		cmp	r1, r2
- 2879 0022 29D0     		beq	.L206
+ 2879 0022 32D0     		beq	.L206
 1936:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
  2880              		.loc 1 1936 5 is_stmt 1 view .LVU831
 1936:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
@@ -6477,8 +6477,8 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
 1945:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     {
  2894              		.loc 1 1945 8 view .LVU838
  2895 0032 5B03     		lsls	r3, r3, #13
- 2896 0034 16D4     		bmi	.L216
-ARM GAS  /tmp/ccyQCxmg.s 			page 109
+ 2896 0034 1FD4     		bmi	.L220
+ARM GAS  /tmp/cc800WW8.s 			page 109
 
 
  2897              	.LVL191:
@@ -6496,7 +6496,7 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  2905              		.loc 1 1957 7 is_stmt 1 view .LVU842
 1957:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
  2906              		.loc 1 1957 10 is_stmt 0 view .LVU843
- 2907 003c 1C4A     		ldr	r2, .L217+4
+ 2907 003c 244A     		ldr	r2, .L221+4
  2908 003e 1168     		ldr	r1, [r2]
 1957:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
  2909              		.loc 1 1957 16 view .LVU844
@@ -6505,587 +6505,634 @@ ARM GAS  /tmp/ccyQCxmg.s 			page 1
  2912 0044 0B43     		orrs	r3, r1
  2913 0046 1360     		str	r3, [r2]
  2914              	.L208:
+1962:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     {
+ 2915              		.loc 1 1962 5 is_stmt 1 view .LVU845
+1962:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     {
+ 2916              		.loc 1 1962 18 is_stmt 0 view .LVU846
+ 2917 0048 2B68     		ldr	r3, [r5]
+1962:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     {
+ 2918              		.loc 1 1962 8 view .LVU847
+ 2919 004a DB03     		lsls	r3, r3, #15
+ 2920 004c 05D5     		bpl	.L209
+1964:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
+ 2921              		.loc 1 1964 7 is_stmt 1 view .LVU848
+1964:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
+ 2922              		.loc 1 1964 10 is_stmt 0 view .LVU849
+ 2923 004e 204A     		ldr	r2, .L221+4
+ 2924 0050 1168     		ldr	r1, [r2]
+1964:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
+ 2925              		.loc 1 1964 16 view .LVU850
+ 2926 0052 8023     		movs	r3, #128
+ 2927 0054 5B04     		lsls	r3, r3, #17
+ 2928 0056 0B43     		orrs	r3, r1
+ 2929 0058 1360     		str	r3, [r2]
+ 2930              	.L209:
 2000:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 2915              		.loc 1 2000 3 is_stmt 1 view .LVU845
+ 2931              		.loc 1 2000 3 is_stmt 1 view .LVU851
 2000:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 2916              		.loc 1 2000 3 view .LVU846
- 2917 0048 5023     		movs	r3, #80
- 2918 004a 0022     		movs	r2, #0
- 2919 004c E254     		strb	r2, [r4, r3]
+ 2932              		.loc 1 2000 3 view .LVU852
+ 2933 005a 5023     		movs	r3, #80
+ 2934 005c 0022     		movs	r2, #0
+ 2935 005e E254     		strb	r2, [r4, r3]
 2000:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 2920              		.loc 1 2000 3 view .LVU847
+ 2936              		.loc 1 2000 3 view .LVU853
 2003:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** }
- 2921              		.loc 1 2003 3 view .LVU848
+ 2937              		.loc 1 2003 3 view .LVU854
+ARM GAS  /tmp/cc800WW8.s 			page 110
+
+
 2003:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** }
- 2922              		.loc 1 2003 10 is_stmt 0 view .LVU849
- 2923 004e 0020     		movs	r0, #0
- 2924              	.L204:
+ 2938              		.loc 1 2003 10 is_stmt 0 view .LVU855
+ 2939 0060 0020     		movs	r0, #0
+ 2940              	.L204:
 2004:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 2925              		.loc 1 2004 1 view .LVU850
- 2926              		@ sp needed
- 2927              	.LVL192:
- 2928              	.LVL193:
+ 2941              		.loc 1 2004 1 view .LVU856
+ 2942              		@ sp needed
+ 2943              	.LVL192:
+ 2944              	.LVL193:
 2004:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 2929              		.loc 1 2004 1 view .LVU851
- 2930 0050 70BD     		pop	{r4, r5, r6, pc}
- 2931              	.LVL194:
- 2932              	.L215:
+ 2945              		.loc 1 2004 1 view .LVU857
+ 2946 0062 70BD     		pop	{r4, r5, r6, pc}
+ 2947              	.LVL194:
+ 2948              	.L219:
 1927:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     /* Process unlocked */
- 2933              		.loc 1 1927 5 is_stmt 1 view .LVU852
- 2934 0052 436D     		ldr	r3, [r0, #84]
- 2935 0054 2022     		movs	r2, #32
- 2936 0056 1343     		orrs	r3, r2
- 2937 0058 4365     		str	r3, [r0, #84]
+ 2949              		.loc 1 1927 5 is_stmt 1 view .LVU858
+ 2950 0064 436D     		ldr	r3, [r0, #84]
+ 2951 0066 2022     		movs	r2, #32
+ 2952 0068 1343     		orrs	r3, r2
+ 2953 006a 4365     		str	r3, [r0, #84]
 1929:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     return HAL_ERROR;
- 2938              		.loc 1 1929 5 view .LVU853
-ARM GAS  /tmp/ccyQCxmg.s 			page 110
-
-
+ 2954              		.loc 1 1929 5 view .LVU859
 1929:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     return HAL_ERROR;
- 2939              		.loc 1 1929 5 view .LVU854
- 2940 005a 5023     		movs	r3, #80
- 2941 005c 0022     		movs	r2, #0
- 2942 005e C254     		strb	r2, [r0, r3]
+ 2955              		.loc 1 1929 5 view .LVU860
+ 2956 006c 5023     		movs	r3, #80
+ 2957 006e 0022     		movs	r2, #0
+ 2958 0070 C254     		strb	r2, [r0, r3]
 1929:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     return HAL_ERROR;
- 2943              		.loc 1 1929 5 view .LVU855
+ 2959              		.loc 1 1929 5 view .LVU861
 1930:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   }
- 2944              		.loc 1 1930 5 view .LVU856
+ 2960              		.loc 1 1930 5 view .LVU862
 1930:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   }
- 2945              		.loc 1 1930 12 is_stmt 0 view .LVU857
- 2946 0060 0120     		movs	r0, #1
- 2947              	.LVL195:
+ 2961              		.loc 1 1930 12 is_stmt 0 view .LVU863
+ 2962 0072 0120     		movs	r0, #1
+ 2963              	.LVL195:
 1930:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   }
- 2948              		.loc 1 1930 12 view .LVU858
- 2949 0062 F5E7     		b	.L204
- 2950              	.LVL196:
- 2951              	.L216:
+ 2964              		.loc 1 1930 12 view .LVU864
+ 2965 0074 F5E7     		b	.L204
+ 2966              	.LVL196:
+ 2967              	.L220:
 1947:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 2952              		.loc 1 1947 7 is_stmt 1 view .LVU859
+ 2968              		.loc 1 1947 7 is_stmt 1 view .LVU865
 1947:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 2953              		.loc 1 1947 10 is_stmt 0 view .LVU860
- 2954 0064 124A     		ldr	r2, .L217+4
- 2955 0066 1168     		ldr	r1, [r2]
+ 2969              		.loc 1 1947 10 is_stmt 0 view .LVU866
+ 2970 0076 164A     		ldr	r2, .L221+4
+ 2971 0078 1168     		ldr	r1, [r2]
 1947:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 2956              		.loc 1 1947 16 view .LVU861
- 2957 0068 8023     		movs	r3, #128
- 2958 006a 1B04     		lsls	r3, r3, #16
- 2959 006c 0B43     		orrs	r3, r1
- 2960 006e 1360     		str	r3, [r2]
+ 2972              		.loc 1 1947 16 view .LVU867
+ 2973 007a 8023     		movs	r3, #128
+ 2974 007c 1B04     		lsls	r3, r3, #16
+ 2975 007e 0B43     		orrs	r3, r1
+ 2976 0080 1360     		str	r3, [r2]
 1950:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
- 2961              		.loc 1 1950 7 is_stmt 1 view .LVU862
- 2962 0070 0A20     		movs	r0, #10
- 2963              	.LVL197:
+ 2977              		.loc 1 1950 7 is_stmt 1 view .LVU868
+ 2978 0082 0A20     		movs	r0, #10
+ 2979              	.LVL197:
 1950:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
- 2964              		.loc 1 1950 7 is_stmt 0 view .LVU863
- 2965 0072 FFF7FEFF 		bl	ADC_DelayMicroSecond
- 2966              	.LVL198:
- 2967 0076 DEE7     		b	.L207
- 2968              	.LVL199:
- 2969              	.L206:
-1972:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 2970              		.loc 1 1972 5 is_stmt 1 view .LVU864
-1972:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 2971              		.loc 1 1972 19 is_stmt 0 view .LVU865
- 2972 0078 996A     		ldr	r1, [r3, #40]
-1972:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 2973              		.loc 1 1972 51 view .LVU866
- 2974 007a 2A68     		ldr	r2, [r5]
-1972:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 2975              		.loc 1 1972 33 view .LVU867
- 2976 007c 5203     		lsls	r2, r2, #13
- 2977 007e 520B     		lsrs	r2, r2, #13
-1972:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 2978              		.loc 1 1972 28 view .LVU868
- 2979 0080 9143     		bics	r1, r2
- 2980 0082 9962     		str	r1, [r3, #40]
-ARM GAS  /tmp/ccyQCxmg.s 			page 111
+ARM GAS  /tmp/cc800WW8.s 			page 111
 
 
+ 2980              		.loc 1 1950 7 is_stmt 0 view .LVU869
+ 2981 0084 FFF7FEFF 		bl	ADC_DelayMicroSecond
+ 2982              	.LVL198:
+ 2983 0088 D5E7     		b	.L207
+ 2984              	.LVL199:
+ 2985              	.L206:
+1972:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
+ 2986              		.loc 1 1972 5 is_stmt 1 view .LVU870
+1972:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
+ 2987              		.loc 1 1972 19 is_stmt 0 view .LVU871
+ 2988 008a 996A     		ldr	r1, [r3, #40]
+1972:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
+ 2989              		.loc 1 1972 51 view .LVU872
+ 2990 008c 2A68     		ldr	r2, [r5]
+1972:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
+ 2991              		.loc 1 1972 33 view .LVU873
+ 2992 008e 5203     		lsls	r2, r2, #13
+ 2993 0090 520B     		lsrs	r2, r2, #13
+1972:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
+ 2994              		.loc 1 1972 28 view .LVU874
+ 2995 0092 9143     		bics	r1, r2
+ 2996 0094 9962     		str	r1, [r3, #40]
 1978:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     {
- 2981              		.loc 1 1978 5 is_stmt 1 view .LVU869
+ 2997              		.loc 1 1978 5 is_stmt 1 view .LVU875
 1978:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     {
- 2982              		.loc 1 1978 18 is_stmt 0 view .LVU870
- 2983 0084 2B68     		ldr	r3, [r5]
+ 2998              		.loc 1 1978 18 is_stmt 0 view .LVU876
+ 2999 0096 2B68     		ldr	r3, [r5]
 1978:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     {
- 2984              		.loc 1 1978 8 view .LVU871
- 2985 0086 5B03     		lsls	r3, r3, #13
- 2986 0088 04D5     		bpl	.L209
+ 3000              		.loc 1 1978 8 view .LVU877
+ 3001 0098 5B03     		lsls	r3, r3, #13
+ 3002 009a 04D5     		bpl	.L210
 1980:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
- 2987              		.loc 1 1980 7 is_stmt 1 view .LVU872
+ 3003              		.loc 1 1980 7 is_stmt 1 view .LVU878
 1980:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
- 2988              		.loc 1 1980 10 is_stmt 0 view .LVU873
- 2989 008a 094A     		ldr	r2, .L217+4
- 2990 008c 1368     		ldr	r3, [r2]
+ 3004              		.loc 1 1980 10 is_stmt 0 view .LVU879
+ 3005 009c 0C4A     		ldr	r2, .L221+4
+ 3006 009e 1368     		ldr	r3, [r2]
 1980:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
- 2991              		.loc 1 1980 16 view .LVU874
- 2992 008e 0949     		ldr	r1, .L217+8
- 2993 0090 0B40     		ands	r3, r1
- 2994 0092 1360     		str	r3, [r2]
- 2995              	.L209:
+ 3007              		.loc 1 1980 16 view .LVU880
+ 3008 00a0 0C49     		ldr	r1, .L221+8
+ 3009 00a2 0B40     		ands	r3, r1
+ 3010 00a4 1360     		str	r3, [r2]
+ 3011              	.L210:
 1985:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     {
- 2996              		.loc 1 1985 5 is_stmt 1 view .LVU875
+ 3012              		.loc 1 1985 5 is_stmt 1 view .LVU881
 1985:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     {
- 2997              		.loc 1 1985 18 is_stmt 0 view .LVU876
- 2998 0094 2B68     		ldr	r3, [r5]
+ 3013              		.loc 1 1985 18 is_stmt 0 view .LVU882
+ 3014 00a6 2B68     		ldr	r3, [r5]
 1985:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     {
- 2999              		.loc 1 1985 8 view .LVU877
- 3000 0096 9B03     		lsls	r3, r3, #14
- 3001 0098 D6D5     		bpl	.L208
+ 3015              		.loc 1 1985 8 view .LVU883
+ 3016 00a8 9B03     		lsls	r3, r3, #14
+ 3017 00aa 04D5     		bpl	.L211
 1987:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
- 3002              		.loc 1 1987 7 is_stmt 1 view .LVU878
+ 3018              		.loc 1 1987 7 is_stmt 1 view .LVU884
 1987:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
- 3003              		.loc 1 1987 10 is_stmt 0 view .LVU879
- 3004 009a 054A     		ldr	r2, .L217+4
- 3005 009c 1368     		ldr	r3, [r2]
+ 3019              		.loc 1 1987 10 is_stmt 0 view .LVU885
+ 3020 00ac 084A     		ldr	r2, .L221+4
+ARM GAS  /tmp/cc800WW8.s 			page 112
+
+
+ 3021 00ae 1368     		ldr	r3, [r2]
 1987:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
- 3006              		.loc 1 1987 16 view .LVU880
- 3007 009e 0649     		ldr	r1, .L217+12
- 3008 00a0 0B40     		ands	r3, r1
- 3009 00a2 1360     		str	r3, [r2]
- 3010 00a4 D0E7     		b	.L208
- 3011              	.LVL200:
- 3012              	.L210:
+ 3022              		.loc 1 1987 16 view .LVU886
+ 3023 00b0 0949     		ldr	r1, .L221+12
+ 3024 00b2 0B40     		ands	r3, r1
+ 3025 00b4 1360     		str	r3, [r2]
+ 3026              	.L211:
+1992:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     {
+ 3027              		.loc 1 1992 5 is_stmt 1 view .LVU887
+1992:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     {
+ 3028              		.loc 1 1992 18 is_stmt 0 view .LVU888
+ 3029 00b6 2B68     		ldr	r3, [r5]
+1992:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     {
+ 3030              		.loc 1 1992 8 view .LVU889
+ 3031 00b8 DB03     		lsls	r3, r3, #15
+ 3032 00ba CED5     		bpl	.L209
+1994:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
+ 3033              		.loc 1 1994 7 is_stmt 1 view .LVU890
+1994:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
+ 3034              		.loc 1 1994 10 is_stmt 0 view .LVU891
+ 3035 00bc 044A     		ldr	r2, .L221+4
+ 3036 00be 1368     		ldr	r3, [r2]
+1994:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
+ 3037              		.loc 1 1994 16 view .LVU892
+ 3038 00c0 0649     		ldr	r1, .L221+16
+ 3039 00c2 0B40     		ands	r3, r1
+ 3040 00c4 1360     		str	r3, [r2]
+ 3041 00c6 C8E7     		b	.L209
+ 3042              	.LVL200:
+ 3043              	.L212:
 1917:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3013              		.loc 1 1917 3 discriminator 1 view .LVU881
- 3014 00a6 0220     		movs	r0, #2
- 3015              	.LVL201:
+ 3044              		.loc 1 1917 3 discriminator 1 view .LVU893
+ 3045 00c8 0220     		movs	r0, #2
+ 3046              	.LVL201:
 1917:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3016              		.loc 1 1917 3 discriminator 1 view .LVU882
- 3017 00a8 D2E7     		b	.L204
- 3018              	.L218:
- 3019 00aa C046     		.align	2
- 3020              	.L217:
- 3021 00ac 01100000 		.word	4097
- 3022 00b0 08270140 		.word	1073817352
- 3023 00b4 FFFF7FFF 		.word	-8388609
-ARM GAS  /tmp/ccyQCxmg.s 			page 112
+ 3047              		.loc 1 1917 3 discriminator 1 view .LVU894
+ 3048 00ca CAE7     		b	.L204
+ 3049              	.L222:
+ 3050              		.align	2
+ 3051              	.L221:
+ 3052 00cc 01100000 		.word	4097
+ 3053 00d0 08270140 		.word	1073817352
+ 3054 00d4 FFFF7FFF 		.word	-8388609
+ 3055 00d8 FFFFBFFF 		.word	-4194305
+ 3056 00dc FFFFFFFE 		.word	-16777217
+ 3057              		.cfi_endproc
+ 3058              	.LFE65:
+ 3060              		.section	.text.HAL_ADC_AnalogWDGConfig,"ax",%progbits
+ 3061              		.align	1
+ 3062              		.global	HAL_ADC_AnalogWDGConfig
+ 3063              		.syntax unified
+ 3064              		.code	16
+ 3065              		.thumb_func
+ 3067              	HAL_ADC_AnalogWDGConfig:
+ 3068              	.LVL202:
+ 3069              	.LFB66:
+2029:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   HAL_StatusTypeDef tmp_hal_status = HAL_OK;
+ARM GAS  /tmp/cc800WW8.s 			page 113
 
 
- 3024 00b8 FFFFBFFF 		.word	-4194305
- 3025              		.cfi_endproc
- 3026              	.LFE65:
- 3028              		.section	.text.HAL_ADC_AnalogWDGConfig,"ax",%progbits
- 3029              		.align	1
- 3030              		.global	HAL_ADC_AnalogWDGConfig
- 3031              		.syntax unified
- 3032              		.code	16
- 3033              		.thumb_func
- 3035              	HAL_ADC_AnalogWDGConfig:
- 3036              	.LVL202:
- 3037              	.LFB66:
+ 3070              		.loc 1 2029 1 is_stmt 1 view -0
+ 3071              		.cfi_startproc
+ 3072              		@ args = 0, pretend = 0, frame = 0
+ 3073              		@ frame_needed = 0, uses_anonymous_args = 0
 2029:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   HAL_StatusTypeDef tmp_hal_status = HAL_OK;
- 3038              		.loc 1 2029 1 is_stmt 1 view -0
- 3039              		.cfi_startproc
- 3040              		@ args = 0, pretend = 0, frame = 0
- 3041              		@ frame_needed = 0, uses_anonymous_args = 0
-2029:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   HAL_StatusTypeDef tmp_hal_status = HAL_OK;
- 3042              		.loc 1 2029 1 is_stmt 0 view .LVU884
- 3043 0000 70B5     		push	{r4, r5, r6, lr}
- 3044              	.LCFI20:
- 3045              		.cfi_def_cfa_offset 16
- 3046              		.cfi_offset 4, -16
- 3047              		.cfi_offset 5, -12
- 3048              		.cfi_offset 6, -8
- 3049              		.cfi_offset 14, -4
- 3050 0002 0300     		movs	r3, r0
+ 3074              		.loc 1 2029 1 is_stmt 0 view .LVU896
+ 3075 0000 70B5     		push	{r4, r5, r6, lr}
+ 3076              	.LCFI20:
+ 3077              		.cfi_def_cfa_offset 16
+ 3078              		.cfi_offset 4, -16
+ 3079              		.cfi_offset 5, -12
+ 3080              		.cfi_offset 6, -8
+ 3081              		.cfi_offset 14, -4
+ 3082 0002 0300     		movs	r3, r0
 2030:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3051              		.loc 1 2030 3 is_stmt 1 view .LVU885
- 3052              	.LVL203:
+ 3083              		.loc 1 2030 3 is_stmt 1 view .LVU897
+ 3084              	.LVL203:
 2032:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   uint32_t tmpAWDLowThresholdShifted;
- 3053              		.loc 1 2032 3 view .LVU886
+ 3085              		.loc 1 2032 3 view .LVU898
 2033:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3054              		.loc 1 2033 3 view .LVU887
+ 3086              		.loc 1 2033 3 view .LVU899
 2036:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   assert_param(IS_ADC_ANALOG_WATCHDOG_MODE(AnalogWDGConfig->WatchdogMode));
- 3055              		.loc 1 2036 3 view .LVU888
+ 3087              		.loc 1 2036 3 view .LVU900
 2037:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   assert_param(IS_FUNCTIONAL_STATE(AnalogWDGConfig->ITMode));
- 3056              		.loc 1 2037 3 view .LVU889
+ 3088              		.loc 1 2037 3 view .LVU901
 2038:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3057              		.loc 1 2038 3 view .LVU890
+ 3089              		.loc 1 2038 3 view .LVU902
 2040:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   {
- 3058              		.loc 1 2040 3 view .LVU891
+ 3090              		.loc 1 2040 3 view .LVU903
 2042:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   }
- 3059              		.loc 1 2042 5 view .LVU892
+ 3091              		.loc 1 2042 5 view .LVU904
 2046:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   assert_param(IS_ADC_RANGE(ADC_GET_RESOLUTION(hadc), AnalogWDGConfig->LowThreshold));
- 3060              		.loc 1 2046 3 view .LVU893
+ 3092              		.loc 1 2046 3 view .LVU905
 2047:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3061              		.loc 1 2047 3 view .LVU894
+ 3093              		.loc 1 2047 3 view .LVU906
 2050:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3062              		.loc 1 2050 3 view .LVU895
+ 3094              		.loc 1 2050 3 view .LVU907
 2050:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3063              		.loc 1 2050 3 view .LVU896
- 3064 0004 5022     		movs	r2, #80
- 3065 0006 825C     		ldrb	r2, [r0, r2]
- 3066 0008 012A     		cmp	r2, #1
- 3067 000a 46D0     		beq	.L225
+ 3095              		.loc 1 2050 3 view .LVU908
+ 3096 0004 5022     		movs	r2, #80
+ 3097 0006 825C     		ldrb	r2, [r0, r2]
+ 3098 0008 012A     		cmp	r2, #1
+ 3099 000a 46D0     		beq	.L229
 2050:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
-ARM GAS  /tmp/ccyQCxmg.s 			page 113
+ 3100              		.loc 1 2050 3 discriminator 2 view .LVU909
+ 3101 000c 5022     		movs	r2, #80
+ 3102 000e 0120     		movs	r0, #1
+ 3103              	.LVL204:
+2050:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
+ 3104              		.loc 1 2050 3 is_stmt 0 discriminator 2 view .LVU910
+ 3105 0010 9854     		strb	r0, [r3, r2]
+2050:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
+ 3106              		.loc 1 2050 3 is_stmt 1 discriminator 2 view .LVU911
+2057:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   {
+ 3107              		.loc 1 2057 3 view .LVU912
+2057:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   {
+ 3108              		.loc 1 2057 7 is_stmt 0 view .LVU913
+ARM GAS  /tmp/cc800WW8.s 			page 114
 
 
- 3068              		.loc 1 2050 3 discriminator 2 view .LVU897
- 3069 000c 5022     		movs	r2, #80
- 3070 000e 0120     		movs	r0, #1
- 3071              	.LVL204:
-2050:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3072              		.loc 1 2050 3 is_stmt 0 discriminator 2 view .LVU898
- 3073 0010 9854     		strb	r0, [r3, r2]
-2050:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3074              		.loc 1 2050 3 is_stmt 1 discriminator 2 view .LVU899
+ 3109 0012 1868     		ldr	r0, [r3]
+ 3110 0014 8268     		ldr	r2, [r0, #8]
 2057:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   {
- 3075              		.loc 1 2057 3 view .LVU900
-2057:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   {
- 3076              		.loc 1 2057 7 is_stmt 0 view .LVU901
- 3077 0012 1868     		ldr	r0, [r3]
- 3078 0014 8268     		ldr	r2, [r0, #8]
-2057:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   {
- 3079              		.loc 1 2057 6 view .LVU902
- 3080 0016 5207     		lsls	r2, r2, #29
- 3081 0018 39D4     		bmi	.L221
+ 3111              		.loc 1 2057 6 view .LVU914
+ 3112 0016 5207     		lsls	r2, r2, #29
+ 3113 0018 39D4     		bmi	.L225
 2060:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     {
- 3082              		.loc 1 2060 5 is_stmt 1 view .LVU903
+ 3114              		.loc 1 2060 5 is_stmt 1 view .LVU915
 2060:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     {
- 3083              		.loc 1 2060 24 is_stmt 0 view .LVU904
- 3084 001a 0A7A     		ldrb	r2, [r1, #8]
+ 3115              		.loc 1 2060 24 is_stmt 0 view .LVU916
+ 3116 001a 0A7A     		ldrb	r2, [r1, #8]
 2060:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     {
- 3085              		.loc 1 2060 8 view .LVU905
- 3086 001c 012A     		cmp	r2, #1
- 3087 001e 31D0     		beq	.L226
+ 3117              		.loc 1 2060 8 view .LVU917
+ 3118 001c 012A     		cmp	r2, #1
+ 3119 001e 31D0     		beq	.L230
 2068:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
- 3088              		.loc 1 2068 7 is_stmt 1 view .LVU906
- 3089 0020 4268     		ldr	r2, [r0, #4]
- 3090 0022 8024     		movs	r4, #128
- 3091 0024 A243     		bics	r2, r4
- 3092 0026 4260     		str	r2, [r0, #4]
- 3093              	.L223:
+ 3120              		.loc 1 2068 7 is_stmt 1 view .LVU918
+ 3121 0020 4268     		ldr	r2, [r0, #4]
+ 3122 0022 8024     		movs	r4, #128
+ 3123 0024 A243     		bics	r2, r4
+ 3124 0026 4260     		str	r2, [r0, #4]
+ 3125              	.L227:
 2075:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                                ADC_CFGR1_AWDEN  |
- 3094              		.loc 1 2075 5 view .LVU907
+ 3126              		.loc 1 2075 5 view .LVU919
 2075:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                                ADC_CFGR1_AWDEN  |
- 3095              		.loc 1 2075 9 is_stmt 0 view .LVU908
- 3096 0028 1868     		ldr	r0, [r3]
+ 3127              		.loc 1 2075 9 is_stmt 0 view .LVU920
+ 3128 0028 1868     		ldr	r0, [r3]
 2075:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                                ADC_CFGR1_AWDEN  |
- 3097              		.loc 1 2075 19 view .LVU909
- 3098 002a C268     		ldr	r2, [r0, #12]
+ 3129              		.loc 1 2075 19 view .LVU921
+ 3130 002a C268     		ldr	r2, [r0, #12]
 2075:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                                ADC_CFGR1_AWDEN  |
- 3099              		.loc 1 2075 27 view .LVU910
- 3100 002c 1C4C     		ldr	r4, .L227
- 3101 002e 2240     		ands	r2, r4
- 3102 0030 C260     		str	r2, [r0, #12]
+ 3131              		.loc 1 2075 27 view .LVU922
+ 3132 002c 1C4C     		ldr	r4, .L231
+ 3133 002e 2240     		ands	r2, r4
+ 3134 0030 C260     		str	r2, [r0, #12]
 2079:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                               (AnalogWDGConfig->Channel & ADC_CHANNEL_AWD_MASK));
- 3103              		.loc 1 2079 5 is_stmt 1 view .LVU911
+ 3135              		.loc 1 2079 5 is_stmt 1 view .LVU923
 2079:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                               (AnalogWDGConfig->Channel & ADC_CHANNEL_AWD_MASK));
- 3104              		.loc 1 2079 9 is_stmt 0 view .LVU912
- 3105 0032 1D68     		ldr	r5, [r3]
+ 3136              		.loc 1 2079 9 is_stmt 0 view .LVU924
+ 3137 0032 1D68     		ldr	r5, [r3]
 2079:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                               (AnalogWDGConfig->Channel & ADC_CHANNEL_AWD_MASK));
- 3106              		.loc 1 2079 19 view .LVU913
- 3107 0034 EA68     		ldr	r2, [r5, #12]
+ 3138              		.loc 1 2079 19 view .LVU925
+ 3139 0034 EA68     		ldr	r2, [r5, #12]
 2079:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                               (AnalogWDGConfig->Channel & ADC_CHANNEL_AWD_MASK));
-ARM GAS  /tmp/ccyQCxmg.s 			page 114
-
-
- 3108              		.loc 1 2079 46 view .LVU914
- 3109 0036 0868     		ldr	r0, [r1]
+ 3140              		.loc 1 2079 46 view .LVU926
+ 3141 0036 0868     		ldr	r0, [r1]
 2080:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3110              		.loc 1 2080 47 view .LVU915
- 3111 0038 4C68     		ldr	r4, [r1, #4]
+ 3142              		.loc 1 2080 47 view .LVU927
+ 3143 0038 4C68     		ldr	r4, [r1, #4]
 2080:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3112              		.loc 1 2080 57 view .LVU916
- 3113 003a F826     		movs	r6, #248
- 3114 003c F605     		lsls	r6, r6, #23
- 3115 003e 3440     		ands	r4, r6
+ 3144              		.loc 1 2080 57 view .LVU928
+ 3145 003a F826     		movs	r6, #248
+ 3146 003c F605     		lsls	r6, r6, #23
+ 3147 003e 3440     		ands	r4, r6
 2079:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                               (AnalogWDGConfig->Channel & ADC_CHANNEL_AWD_MASK));
- 3116              		.loc 1 2079 61 view .LVU917
- 3117 0040 2043     		orrs	r0, r4
-2079:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                               (AnalogWDGConfig->Channel & ADC_CHANNEL_AWD_MASK));
- 3118              		.loc 1 2079 27 view .LVU918
- 3119 0042 0243     		orrs	r2, r0
- 3120 0044 EA60     		str	r2, [r5, #12]
-2085:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     tmpAWDLowThresholdShifted  = ADC_AWD1THRESHOLD_SHIFT_RESOLUTION(hadc, AnalogWDGConfig->LowThres
- 3121              		.loc 1 2085 5 is_stmt 1 view .LVU919
-2085:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     tmpAWDLowThresholdShifted  = ADC_AWD1THRESHOLD_SHIFT_RESOLUTION(hadc, AnalogWDGConfig->LowThres
- 3122              		.loc 1 2085 34 is_stmt 0 view .LVU920
- 3123 0046 CD68     		ldr	r5, [r1, #12]
- 3124 0048 1C68     		ldr	r4, [r3]
- 3125 004a E268     		ldr	r2, [r4, #12]
- 3126 004c D208     		lsrs	r2, r2, #3
- 3127 004e 0320     		movs	r0, #3
- 3128 0050 0240     		ands	r2, r0
- 3129 0052 5200     		lsls	r2, r2, #1
-2085:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     tmpAWDLowThresholdShifted  = ADC_AWD1THRESHOLD_SHIFT_RESOLUTION(hadc, AnalogWDGConfig->LowThres
- 3130              		.loc 1 2085 32 view .LVU921
- 3131 0054 9540     		lsls	r5, r5, r2
- 3132 0056 2A00     		movs	r2, r5
- 3133              	.LVL205:
-2086:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3134              		.loc 1 2086 5 is_stmt 1 view .LVU922
-2086:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3135              		.loc 1 2086 34 is_stmt 0 view .LVU923
- 3136 0058 0969     		ldr	r1, [r1, #16]
- 3137              	.LVL206:
-2086:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3138              		.loc 1 2086 34 view .LVU924
- 3139 005a E568     		ldr	r5, [r4, #12]
- 3140 005c ED08     		lsrs	r5, r5, #3
- 3141 005e 2840     		ands	r0, r5
- 3142 0060 4000     		lsls	r0, r0, #1
-2086:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3143              		.loc 1 2086 32 view .LVU925
- 3144 0062 8140     		lsls	r1, r1, r0
- 3145              	.LVL207:
-2089:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3146              		.loc 1 2089 5 is_stmt 1 view .LVU926
-2089:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3147              		.loc 1 2089 19 is_stmt 0 view .LVU927
- 3148 0064 206A     		ldr	r0, [r4, #32]
-2089:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3149              		.loc 1 2089 24 view .LVU928
- 3150 0066 0F4D     		ldr	r5, .L227+4
-ARM GAS  /tmp/ccyQCxmg.s 			page 115
+ 3148              		.loc 1 2079 61 view .LVU929
+ 3149 0040 2043     		orrs	r0, r4
+ARM GAS  /tmp/cc800WW8.s 			page 115
 
 
- 3151 0068 2840     		ands	r0, r5
- 3152 006a 2062     		str	r0, [r4, #32]
+2079:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****                               (AnalogWDGConfig->Channel & ADC_CHANNEL_AWD_MASK));
+ 3150              		.loc 1 2079 27 view .LVU930
+ 3151 0042 0243     		orrs	r2, r0
+ 3152 0044 EA60     		str	r2, [r5, #12]
+2085:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     tmpAWDLowThresholdShifted  = ADC_AWD1THRESHOLD_SHIFT_RESOLUTION(hadc, AnalogWDGConfig->LowThres
+ 3153              		.loc 1 2085 5 is_stmt 1 view .LVU931
+2085:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     tmpAWDLowThresholdShifted  = ADC_AWD1THRESHOLD_SHIFT_RESOLUTION(hadc, AnalogWDGConfig->LowThres
+ 3154              		.loc 1 2085 34 is_stmt 0 view .LVU932
+ 3155 0046 CD68     		ldr	r5, [r1, #12]
+ 3156 0048 1C68     		ldr	r4, [r3]
+ 3157 004a E268     		ldr	r2, [r4, #12]
+ 3158 004c D208     		lsrs	r2, r2, #3
+ 3159 004e 0320     		movs	r0, #3
+ 3160 0050 0240     		ands	r2, r0
+ 3161 0052 5200     		lsls	r2, r2, #1
+2085:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     tmpAWDLowThresholdShifted  = ADC_AWD1THRESHOLD_SHIFT_RESOLUTION(hadc, AnalogWDGConfig->LowThres
+ 3162              		.loc 1 2085 32 view .LVU933
+ 3163 0054 9540     		lsls	r5, r5, r2
+ 3164 0056 2A00     		movs	r2, r5
+ 3165              	.LVL205:
+2086:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
+ 3166              		.loc 1 2086 5 is_stmt 1 view .LVU934
+2086:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
+ 3167              		.loc 1 2086 34 is_stmt 0 view .LVU935
+ 3168 0058 0969     		ldr	r1, [r1, #16]
+ 3169              	.LVL206:
+2086:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
+ 3170              		.loc 1 2086 34 view .LVU936
+ 3171 005a E568     		ldr	r5, [r4, #12]
+ 3172 005c ED08     		lsrs	r5, r5, #3
+ 3173 005e 2840     		ands	r0, r5
+ 3174 0060 4000     		lsls	r0, r0, #1
+2086:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
+ 3175              		.loc 1 2086 32 view .LVU937
+ 3176 0062 8140     		lsls	r1, r1, r0
+ 3177              	.LVL207:
+2089:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
+ 3178              		.loc 1 2089 5 is_stmt 1 view .LVU938
+2089:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
+ 3179              		.loc 1 2089 19 is_stmt 0 view .LVU939
+ 3180 0064 206A     		ldr	r0, [r4, #32]
+2089:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
+ 3181              		.loc 1 2089 24 view .LVU940
+ 3182 0066 0F4D     		ldr	r5, .L231+4
+ 3183 0068 2840     		ands	r0, r5
+ 3184 006a 2062     		str	r0, [r4, #32]
 2092:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     /* Set the low threshold */
- 3153              		.loc 1 2092 5 is_stmt 1 view .LVU929
+ 3185              		.loc 1 2092 5 is_stmt 1 view .LVU941
 2092:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     /* Set the low threshold */
- 3154              		.loc 1 2092 9 is_stmt 0 view .LVU930
- 3155 006c 1868     		ldr	r0, [r3]
+ 3186              		.loc 1 2092 9 is_stmt 0 view .LVU942
+ 3187 006c 1868     		ldr	r0, [r3]
 2092:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     /* Set the low threshold */
- 3156              		.loc 1 2092 26 view .LVU931
- 3157 006e 1204     		lsls	r2, r2, #16
- 3158              	.LVL208:
+ 3188              		.loc 1 2092 26 view .LVU943
+ 3189 006e 1204     		lsls	r2, r2, #16
+ 3190              	.LVL208:
 2092:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     /* Set the low threshold */
- 3159              		.loc 1 2092 24 view .LVU932
- 3160 0070 0262     		str	r2, [r0, #32]
+ 3191              		.loc 1 2092 24 view .LVU944
+ARM GAS  /tmp/cc800WW8.s 			page 116
+
+
+ 3192 0070 0262     		str	r2, [r0, #32]
 2094:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   }
- 3161              		.loc 1 2094 5 is_stmt 1 view .LVU933
+ 3193              		.loc 1 2094 5 is_stmt 1 view .LVU945
 2094:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   }
- 3162              		.loc 1 2094 9 is_stmt 0 view .LVU934
- 3163 0072 1868     		ldr	r0, [r3]
+ 3194              		.loc 1 2094 9 is_stmt 0 view .LVU946
+ 3195 0072 1868     		ldr	r0, [r3]
 2094:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   }
- 3164              		.loc 1 2094 19 view .LVU935
- 3165 0074 026A     		ldr	r2, [r0, #32]
+ 3196              		.loc 1 2094 19 view .LVU947
+ 3197 0074 026A     		ldr	r2, [r0, #32]
 2094:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   }
- 3166              		.loc 1 2094 24 view .LVU936
- 3167 0076 0A43     		orrs	r2, r1
- 3168 0078 0262     		str	r2, [r0, #32]
+ 3198              		.loc 1 2094 24 view .LVU948
+ 3199 0076 0A43     		orrs	r2, r1
+ 3200 0078 0262     		str	r2, [r0, #32]
 2030:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3169              		.loc 1 2030 21 view .LVU937
- 3170 007a 0020     		movs	r0, #0
- 3171              	.LVL209:
- 3172              	.L224:
+ 3201              		.loc 1 2030 21 view .LVU949
+ 3202 007a 0020     		movs	r0, #0
+ 3203              	.LVL209:
+ 3204              	.L228:
 2107:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3173              		.loc 1 2107 3 is_stmt 1 view .LVU938
+ 3205              		.loc 1 2107 3 is_stmt 1 view .LVU950
 2107:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3174              		.loc 1 2107 3 view .LVU939
- 3175 007c 5022     		movs	r2, #80
- 3176 007e 0021     		movs	r1, #0
- 3177 0080 9954     		strb	r1, [r3, r2]
+ 3206              		.loc 1 2107 3 view .LVU951
+ 3207 007c 5022     		movs	r2, #80
+ 3208 007e 0021     		movs	r1, #0
+ 3209 0080 9954     		strb	r1, [r3, r2]
 2107:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3178              		.loc 1 2107 3 view .LVU940
+ 3210              		.loc 1 2107 3 view .LVU952
 2110:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** }
- 3179              		.loc 1 2110 3 view .LVU941
- 3180              	.LVL210:
- 3181              	.L220:
+ 3211              		.loc 1 2110 3 view .LVU953
+ 3212              	.LVL210:
+ 3213              	.L224:
 2111:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3182              		.loc 1 2111 1 is_stmt 0 view .LVU942
- 3183              		@ sp needed
- 3184 0082 70BD     		pop	{r4, r5, r6, pc}
- 3185              	.LVL211:
- 3186              	.L226:
+ 3214              		.loc 1 2111 1 is_stmt 0 view .LVU954
+ 3215              		@ sp needed
+ 3216 0082 70BD     		pop	{r4, r5, r6, pc}
+ 3217              	.LVL211:
+ 3218              	.L230:
 2063:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****     }
- 3187              		.loc 1 2063 7 is_stmt 1 view .LVU943
- 3188 0084 4268     		ldr	r2, [r0, #4]
- 3189 0086 8024     		movs	r4, #128
- 3190 0088 2243     		orrs	r2, r4
- 3191 008a 4260     		str	r2, [r0, #4]
- 3192 008c CCE7     		b	.L223
-ARM GAS  /tmp/ccyQCxmg.s 			page 116
+ 3219              		.loc 1 2063 7 is_stmt 1 view .LVU955
+ 3220 0084 4268     		ldr	r2, [r0, #4]
+ 3221 0086 8024     		movs	r4, #128
+ 3222 0088 2243     		orrs	r2, r4
+ 3223 008a 4260     		str	r2, [r0, #4]
+ 3224 008c CCE7     		b	.L227
+ 3225              	.L225:
+2101:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
+ 3226              		.loc 1 2101 5 view .LVU956
+ 3227 008e 5A6D     		ldr	r2, [r3, #84]
+ 3228 0090 2021     		movs	r1, #32
+ 3229              	.LVL212:
+2101:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
+ 3230              		.loc 1 2101 5 is_stmt 0 view .LVU957
+ 3231 0092 0A43     		orrs	r2, r1
+ 3232 0094 5A65     		str	r2, [r3, #84]
+2103:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   }
+ 3233              		.loc 1 2103 5 is_stmt 1 view .LVU958
+ 3234              	.LVL213:
+ARM GAS  /tmp/cc800WW8.s 			page 117
 
 
- 3193              	.L221:
-2101:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3194              		.loc 1 2101 5 view .LVU944
- 3195 008e 5A6D     		ldr	r2, [r3, #84]
- 3196 0090 2021     		movs	r1, #32
- 3197              	.LVL212:
-2101:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3198              		.loc 1 2101 5 is_stmt 0 view .LVU945
- 3199 0092 0A43     		orrs	r2, r1
- 3200 0094 5A65     		str	r2, [r3, #84]
 2103:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   }
- 3201              		.loc 1 2103 5 is_stmt 1 view .LVU946
- 3202              	.LVL213:
-2103:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   }
- 3203              		.loc 1 2103 20 is_stmt 0 view .LVU947
- 3204 0096 0120     		movs	r0, #1
- 3205 0098 F0E7     		b	.L224
- 3206              	.LVL214:
- 3207              	.L225:
+ 3235              		.loc 1 2103 20 is_stmt 0 view .LVU959
+ 3236 0096 0120     		movs	r0, #1
+ 3237 0098 F0E7     		b	.L228
+ 3238              	.LVL214:
+ 3239              	.L229:
 2050:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3208              		.loc 1 2050 3 discriminator 1 view .LVU948
- 3209 009a 0220     		movs	r0, #2
- 3210              	.LVL215:
+ 3240              		.loc 1 2050 3 discriminator 1 view .LVU960
+ 3241 009a 0220     		movs	r0, #2
+ 3242              	.LVL215:
 2050:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3211              		.loc 1 2050 3 discriminator 1 view .LVU949
- 3212 009c F1E7     		b	.L220
- 3213              	.L228:
- 3214 009e C046     		.align	2
- 3215              	.L227:
- 3216 00a0 FFFF3F83 		.word	-2092957697
- 3217 00a4 00F000F0 		.word	-268374016
- 3218              		.cfi_endproc
- 3219              	.LFE66:
- 3221              		.section	.text.HAL_ADC_GetState,"ax",%progbits
- 3222              		.align	1
- 3223              		.global	HAL_ADC_GetState
- 3224              		.syntax unified
- 3225              		.code	16
- 3226              		.thumb_func
- 3228              	HAL_ADC_GetState:
- 3229              	.LVL216:
- 3230              	.LFB67:
+ 3243              		.loc 1 2050 3 discriminator 1 view .LVU961
+ 3244 009c F1E7     		b	.L224
+ 3245              	.L232:
+ 3246 009e C046     		.align	2
+ 3247              	.L231:
+ 3248 00a0 FFFF3F83 		.word	-2092957697
+ 3249 00a4 00F000F0 		.word	-268374016
+ 3250              		.cfi_endproc
+ 3251              	.LFE66:
+ 3253              		.section	.text.HAL_ADC_GetState,"ax",%progbits
+ 3254              		.align	1
+ 3255              		.global	HAL_ADC_GetState
+ 3256              		.syntax unified
+ 3257              		.code	16
+ 3258              		.thumb_func
+ 3260              	HAL_ADC_GetState:
+ 3261              	.LVL216:
+ 3262              	.LFB67:
 2146:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   /* Check the parameters */
- 3231              		.loc 1 2146 1 is_stmt 1 view -0
- 3232              		.cfi_startproc
- 3233              		@ args = 0, pretend = 0, frame = 0
- 3234              		@ frame_needed = 0, uses_anonymous_args = 0
- 3235              		@ link register save eliminated.
+ 3263              		.loc 1 2146 1 is_stmt 1 view -0
+ 3264              		.cfi_startproc
+ 3265              		@ args = 0, pretend = 0, frame = 0
+ 3266              		@ frame_needed = 0, uses_anonymous_args = 0
+ 3267              		@ link register save eliminated.
 2148:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3236              		.loc 1 2148 3 view .LVU951
+ 3268              		.loc 1 2148 3 view .LVU963
 2151:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** }
- 3237              		.loc 1 2151 3 view .LVU952
+ 3269              		.loc 1 2151 3 view .LVU964
 2151:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** }
- 3238              		.loc 1 2151 14 is_stmt 0 view .LVU953
- 3239 0000 406D     		ldr	r0, [r0, #84]
- 3240              	.LVL217:
+ 3270              		.loc 1 2151 14 is_stmt 0 view .LVU965
+ 3271 0000 406D     		ldr	r0, [r0, #84]
+ 3272              	.LVL217:
 2152:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
-ARM GAS  /tmp/ccyQCxmg.s 			page 117
+ 3273              		.loc 1 2152 1 view .LVU966
+ 3274              		@ sp needed
+ 3275 0002 7047     		bx	lr
+ 3276              		.cfi_endproc
+ 3277              	.LFE67:
+ 3279              		.section	.text.HAL_ADC_GetError,"ax",%progbits
+ 3280              		.align	1
+ 3281              		.global	HAL_ADC_GetError
+ 3282              		.syntax unified
+ 3283              		.code	16
+ 3284              		.thumb_func
+ 3286              	HAL_ADC_GetError:
+ 3287              	.LVL218:
+ARM GAS  /tmp/cc800WW8.s 			page 118
 
 
- 3241              		.loc 1 2152 1 view .LVU954
- 3242              		@ sp needed
- 3243 0002 7047     		bx	lr
- 3244              		.cfi_endproc
- 3245              	.LFE67:
- 3247              		.section	.text.HAL_ADC_GetError,"ax",%progbits
- 3248              		.align	1
- 3249              		.global	HAL_ADC_GetError
- 3250              		.syntax unified
- 3251              		.code	16
- 3252              		.thumb_func
- 3254              	HAL_ADC_GetError:
- 3255              	.LVL218:
- 3256              	.LFB68:
+ 3288              	.LFB68:
 2160:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c ****   /* Check the parameters */
- 3257              		.loc 1 2160 1 is_stmt 1 view -0
- 3258              		.cfi_startproc
- 3259              		@ args = 0, pretend = 0, frame = 0
- 3260              		@ frame_needed = 0, uses_anonymous_args = 0
- 3261              		@ link register save eliminated.
+ 3289              		.loc 1 2160 1 is_stmt 1 view -0
+ 3290              		.cfi_startproc
+ 3291              		@ args = 0, pretend = 0, frame = 0
+ 3292              		@ frame_needed = 0, uses_anonymous_args = 0
+ 3293              		@ link register save eliminated.
 2162:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3262              		.loc 1 2162 3 view .LVU956
+ 3294              		.loc 1 2162 3 view .LVU968
 2164:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** }
- 3263              		.loc 1 2164 3 view .LVU957
+ 3295              		.loc 1 2164 3 view .LVU969
 2164:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** }
- 3264              		.loc 1 2164 14 is_stmt 0 view .LVU958
- 3265 0000 806D     		ldr	r0, [r0, #88]
- 3266              	.LVL219:
+ 3296              		.loc 1 2164 14 is_stmt 0 view .LVU970
+ 3297 0000 806D     		ldr	r0, [r0, #88]
+ 3298              	.LVL219:
 2165:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c **** 
- 3267              		.loc 1 2165 1 view .LVU959
- 3268              		@ sp needed
- 3269 0002 7047     		bx	lr
- 3270              		.cfi_endproc
- 3271              	.LFE68:
- 3273              		.text
- 3274              	.Letext0:
- 3275              		.file 2 "Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l052xx.h"
- 3276              		.file 3 "/usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h"
- 3277              		.file 4 "Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l0xx.h"
- 3278              		.file 5 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_def.h"
- 3279              		.file 6 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_dma.h"
- 3280              		.file 7 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_adc.h"
- 3281              		.file 8 "Drivers/CMSIS/Device/ST/STM32L0xx/Include/system_stm32l0xx.h"
- 3282              		.file 9 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal.h"
-ARM GAS  /tmp/ccyQCxmg.s 			page 118
+ 3299              		.loc 1 2165 1 view .LVU971
+ 3300              		@ sp needed
+ 3301 0002 7047     		bx	lr
+ 3302              		.cfi_endproc
+ 3303              	.LFE68:
+ 3305              		.text
+ 3306              	.Letext0:
+ 3307              		.file 2 "Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l053xx.h"
+ 3308              		.file 3 "/usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h"
+ 3309              		.file 4 "Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l0xx.h"
+ 3310              		.file 5 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_def.h"
+ 3311              		.file 6 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_dma.h"
+ 3312              		.file 7 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_adc.h"
+ 3313              		.file 8 "Drivers/CMSIS/Device/ST/STM32L0xx/Include/system_stm32l0xx.h"
+ 3314              		.file 9 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal.h"
+ARM GAS  /tmp/cc800WW8.s 			page 119
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32l0xx_hal_adc.c
-     /tmp/ccyQCxmg.s:20     .text.ADC_DelayMicroSecond:00000000 $t
-     /tmp/ccyQCxmg.s:25     .text.ADC_DelayMicroSecond:00000000 ADC_DelayMicroSecond
-     /tmp/ccyQCxmg.s:77     .text.ADC_DelayMicroSecond:00000028 $d
-     /tmp/ccyQCxmg.s:83     .text.ADC_ConversionStop:00000000 $t
-     /tmp/ccyQCxmg.s:88     .text.ADC_ConversionStop:00000000 ADC_ConversionStop
-     /tmp/ccyQCxmg.s:200    .text.ADC_Disable:00000000 $t
-     /tmp/ccyQCxmg.s:205    .text.ADC_Disable:00000000 ADC_Disable
-     /tmp/ccyQCxmg.s:342    .text.ADC_Enable:00000000 $t
-     /tmp/ccyQCxmg.s:347    .text.ADC_Enable:00000000 ADC_Enable
-     /tmp/ccyQCxmg.s:477    .text.ADC_Enable:0000007c $d
-     /tmp/ccyQCxmg.s:482    .text.HAL_ADC_MspInit:00000000 $t
-     /tmp/ccyQCxmg.s:488    .text.HAL_ADC_MspInit:00000000 HAL_ADC_MspInit
-     /tmp/ccyQCxmg.s:504    .text.HAL_ADC_Init:00000000 $t
-     /tmp/ccyQCxmg.s:510    .text.HAL_ADC_Init:00000000 HAL_ADC_Init
-     /tmp/ccyQCxmg.s:950    .text.HAL_ADC_Init:000001d4 $d
-     /tmp/ccyQCxmg.s:960    .text.HAL_ADC_MspDeInit:00000000 $t
-     /tmp/ccyQCxmg.s:966    .text.HAL_ADC_MspDeInit:00000000 HAL_ADC_MspDeInit
-     /tmp/ccyQCxmg.s:982    .text.HAL_ADC_DeInit:00000000 $t
-     /tmp/ccyQCxmg.s:988    .text.HAL_ADC_DeInit:00000000 HAL_ADC_DeInit
-     /tmp/ccyQCxmg.s:1159   .text.HAL_ADC_DeInit:0000009c $d
-     /tmp/ccyQCxmg.s:1169   .text.HAL_ADC_Start:00000000 $t
-     /tmp/ccyQCxmg.s:1175   .text.HAL_ADC_Start:00000000 HAL_ADC_Start
-     /tmp/ccyQCxmg.s:1283   .text.HAL_ADC_Start:0000005c $d
-     /tmp/ccyQCxmg.s:1288   .text.HAL_ADC_Stop:00000000 $t
-     /tmp/ccyQCxmg.s:1294   .text.HAL_ADC_Stop:00000000 HAL_ADC_Stop
-     /tmp/ccyQCxmg.s:1378   .text.HAL_ADC_Stop:00000040 $d
-     /tmp/ccyQCxmg.s:1383   .text.HAL_ADC_PollForConversion:00000000 $t
-     /tmp/ccyQCxmg.s:1389   .text.HAL_ADC_PollForConversion:00000000 HAL_ADC_PollForConversion
-     /tmp/ccyQCxmg.s:1591   .text.HAL_ADC_PollForConversion:000000c8 $d
-     /tmp/ccyQCxmg.s:1596   .text.HAL_ADC_PollForEvent:00000000 $t
-     /tmp/ccyQCxmg.s:1602   .text.HAL_ADC_PollForEvent:00000000 HAL_ADC_PollForEvent
-     /tmp/ccyQCxmg.s:1742   .text.HAL_ADC_Start_IT:00000000 $t
-     /tmp/ccyQCxmg.s:1748   .text.HAL_ADC_Start_IT:00000000 HAL_ADC_Start_IT
-     /tmp/ccyQCxmg.s:1886   .text.HAL_ADC_Start_IT:00000084 $d
-     /tmp/ccyQCxmg.s:1891   .text.HAL_ADC_Stop_IT:00000000 $t
-     /tmp/ccyQCxmg.s:1897   .text.HAL_ADC_Stop_IT:00000000 HAL_ADC_Stop_IT
-     /tmp/ccyQCxmg.s:1987   .text.HAL_ADC_Stop_IT:0000004c $d
-     /tmp/ccyQCxmg.s:1992   .text.HAL_ADC_Start_DMA:00000000 $t
-     /tmp/ccyQCxmg.s:1998   .text.HAL_ADC_Start_DMA:00000000 HAL_ADC_Start_DMA
-     /tmp/ccyQCxmg.s:2152   .text.HAL_ADC_Start_DMA:0000008c $d
-     /tmp/ccyQCxmg.s:2363   .text.ADC_DMAConvCplt:00000000 ADC_DMAConvCplt
-     /tmp/ccyQCxmg.s:2505   .text.ADC_DMAHalfConvCplt:00000000 ADC_DMAHalfConvCplt
-     /tmp/ccyQCxmg.s:2581   .text.ADC_DMAError:00000000 ADC_DMAError
-     /tmp/ccyQCxmg.s:2160   .text.HAL_ADC_Stop_DMA:00000000 $t
-     /tmp/ccyQCxmg.s:2166   .text.HAL_ADC_Stop_DMA:00000000 HAL_ADC_Stop_DMA
-     /tmp/ccyQCxmg.s:2303   .text.HAL_ADC_Stop_DMA:00000080 $d
-     /tmp/ccyQCxmg.s:2308   .text.HAL_ADC_GetValue:00000000 $t
-     /tmp/ccyQCxmg.s:2314   .text.HAL_ADC_GetValue:00000000 HAL_ADC_GetValue
-     /tmp/ccyQCxmg.s:2336   .text.HAL_ADC_ConvCpltCallback:00000000 $t
-     /tmp/ccyQCxmg.s:2342   .text.HAL_ADC_ConvCpltCallback:00000000 HAL_ADC_ConvCpltCallback
-     /tmp/ccyQCxmg.s:2358   .text.ADC_DMAConvCplt:00000000 $t
-     /tmp/ccyQCxmg.s:2473   .text.ADC_DMAConvCplt:00000070 $d
-     /tmp/ccyQCxmg.s:2478   .text.HAL_ADC_ConvHalfCpltCallback:00000000 $t
-     /tmp/ccyQCxmg.s:2484   .text.HAL_ADC_ConvHalfCpltCallback:00000000 HAL_ADC_ConvHalfCpltCallback
-     /tmp/ccyQCxmg.s:2500   .text.ADC_DMAHalfConvCplt:00000000 $t
-ARM GAS  /tmp/ccyQCxmg.s 			page 119
+     /tmp/cc800WW8.s:20     .text.ADC_DelayMicroSecond:00000000 $t
+     /tmp/cc800WW8.s:25     .text.ADC_DelayMicroSecond:00000000 ADC_DelayMicroSecond
+     /tmp/cc800WW8.s:77     .text.ADC_DelayMicroSecond:00000028 $d
+     /tmp/cc800WW8.s:83     .text.ADC_ConversionStop:00000000 $t
+     /tmp/cc800WW8.s:88     .text.ADC_ConversionStop:00000000 ADC_ConversionStop
+     /tmp/cc800WW8.s:200    .text.ADC_Disable:00000000 $t
+     /tmp/cc800WW8.s:205    .text.ADC_Disable:00000000 ADC_Disable
+     /tmp/cc800WW8.s:342    .text.ADC_Enable:00000000 $t
+     /tmp/cc800WW8.s:347    .text.ADC_Enable:00000000 ADC_Enable
+     /tmp/cc800WW8.s:477    .text.ADC_Enable:0000007c $d
+     /tmp/cc800WW8.s:482    .text.HAL_ADC_MspInit:00000000 $t
+     /tmp/cc800WW8.s:488    .text.HAL_ADC_MspInit:00000000 HAL_ADC_MspInit
+     /tmp/cc800WW8.s:504    .text.HAL_ADC_Init:00000000 $t
+     /tmp/cc800WW8.s:510    .text.HAL_ADC_Init:00000000 HAL_ADC_Init
+     /tmp/cc800WW8.s:950    .text.HAL_ADC_Init:000001d4 $d
+     /tmp/cc800WW8.s:960    .text.HAL_ADC_MspDeInit:00000000 $t
+     /tmp/cc800WW8.s:966    .text.HAL_ADC_MspDeInit:00000000 HAL_ADC_MspDeInit
+     /tmp/cc800WW8.s:982    .text.HAL_ADC_DeInit:00000000 $t
+     /tmp/cc800WW8.s:988    .text.HAL_ADC_DeInit:00000000 HAL_ADC_DeInit
+     /tmp/cc800WW8.s:1159   .text.HAL_ADC_DeInit:0000009c $d
+     /tmp/cc800WW8.s:1169   .text.HAL_ADC_Start:00000000 $t
+     /tmp/cc800WW8.s:1175   .text.HAL_ADC_Start:00000000 HAL_ADC_Start
+     /tmp/cc800WW8.s:1283   .text.HAL_ADC_Start:0000005c $d
+     /tmp/cc800WW8.s:1288   .text.HAL_ADC_Stop:00000000 $t
+     /tmp/cc800WW8.s:1294   .text.HAL_ADC_Stop:00000000 HAL_ADC_Stop
+     /tmp/cc800WW8.s:1378   .text.HAL_ADC_Stop:00000040 $d
+     /tmp/cc800WW8.s:1383   .text.HAL_ADC_PollForConversion:00000000 $t
+     /tmp/cc800WW8.s:1389   .text.HAL_ADC_PollForConversion:00000000 HAL_ADC_PollForConversion
+     /tmp/cc800WW8.s:1591   .text.HAL_ADC_PollForConversion:000000c8 $d
+     /tmp/cc800WW8.s:1596   .text.HAL_ADC_PollForEvent:00000000 $t
+     /tmp/cc800WW8.s:1602   .text.HAL_ADC_PollForEvent:00000000 HAL_ADC_PollForEvent
+     /tmp/cc800WW8.s:1742   .text.HAL_ADC_Start_IT:00000000 $t
+     /tmp/cc800WW8.s:1748   .text.HAL_ADC_Start_IT:00000000 HAL_ADC_Start_IT
+     /tmp/cc800WW8.s:1886   .text.HAL_ADC_Start_IT:00000084 $d
+     /tmp/cc800WW8.s:1891   .text.HAL_ADC_Stop_IT:00000000 $t
+     /tmp/cc800WW8.s:1897   .text.HAL_ADC_Stop_IT:00000000 HAL_ADC_Stop_IT
+     /tmp/cc800WW8.s:1987   .text.HAL_ADC_Stop_IT:0000004c $d
+     /tmp/cc800WW8.s:1992   .text.HAL_ADC_Start_DMA:00000000 $t
+     /tmp/cc800WW8.s:1998   .text.HAL_ADC_Start_DMA:00000000 HAL_ADC_Start_DMA
+     /tmp/cc800WW8.s:2152   .text.HAL_ADC_Start_DMA:0000008c $d
+     /tmp/cc800WW8.s:2363   .text.ADC_DMAConvCplt:00000000 ADC_DMAConvCplt
+     /tmp/cc800WW8.s:2505   .text.ADC_DMAHalfConvCplt:00000000 ADC_DMAHalfConvCplt
+     /tmp/cc800WW8.s:2581   .text.ADC_DMAError:00000000 ADC_DMAError
+     /tmp/cc800WW8.s:2160   .text.HAL_ADC_Stop_DMA:00000000 $t
+     /tmp/cc800WW8.s:2166   .text.HAL_ADC_Stop_DMA:00000000 HAL_ADC_Stop_DMA
+     /tmp/cc800WW8.s:2303   .text.HAL_ADC_Stop_DMA:00000080 $d
+     /tmp/cc800WW8.s:2308   .text.HAL_ADC_GetValue:00000000 $t
+     /tmp/cc800WW8.s:2314   .text.HAL_ADC_GetValue:00000000 HAL_ADC_GetValue
+     /tmp/cc800WW8.s:2336   .text.HAL_ADC_ConvCpltCallback:00000000 $t
+     /tmp/cc800WW8.s:2342   .text.HAL_ADC_ConvCpltCallback:00000000 HAL_ADC_ConvCpltCallback
+     /tmp/cc800WW8.s:2358   .text.ADC_DMAConvCplt:00000000 $t
+     /tmp/cc800WW8.s:2473   .text.ADC_DMAConvCplt:00000070 $d
+     /tmp/cc800WW8.s:2478   .text.HAL_ADC_ConvHalfCpltCallback:00000000 $t
+     /tmp/cc800WW8.s:2484   .text.HAL_ADC_ConvHalfCpltCallback:00000000 HAL_ADC_ConvHalfCpltCallback
+     /tmp/cc800WW8.s:2500   .text.ADC_DMAHalfConvCplt:00000000 $t
+ARM GAS  /tmp/cc800WW8.s 			page 120
 
 
-     /tmp/ccyQCxmg.s:2532   .text.HAL_ADC_LevelOutOfWindowCallback:00000000 $t
-     /tmp/ccyQCxmg.s:2538   .text.HAL_ADC_LevelOutOfWindowCallback:00000000 HAL_ADC_LevelOutOfWindowCallback
-     /tmp/ccyQCxmg.s:2554   .text.HAL_ADC_ErrorCallback:00000000 $t
-     /tmp/ccyQCxmg.s:2560   .text.HAL_ADC_ErrorCallback:00000000 HAL_ADC_ErrorCallback
-     /tmp/ccyQCxmg.s:2576   .text.ADC_DMAError:00000000 $t
-     /tmp/ccyQCxmg.s:2618   .text.HAL_ADC_IRQHandler:00000000 $t
-     /tmp/ccyQCxmg.s:2624   .text.HAL_ADC_IRQHandler:00000000 HAL_ADC_IRQHandler
-     /tmp/ccyQCxmg.s:2823   .text.HAL_ADC_IRQHandler:000000d4 $d
-     /tmp/ccyQCxmg.s:2828   .text.HAL_ADC_ConfigChannel:00000000 $t
-     /tmp/ccyQCxmg.s:2834   .text.HAL_ADC_ConfigChannel:00000000 HAL_ADC_ConfigChannel
-     /tmp/ccyQCxmg.s:3021   .text.HAL_ADC_ConfigChannel:000000ac $d
-     /tmp/ccyQCxmg.s:3029   .text.HAL_ADC_AnalogWDGConfig:00000000 $t
-     /tmp/ccyQCxmg.s:3035   .text.HAL_ADC_AnalogWDGConfig:00000000 HAL_ADC_AnalogWDGConfig
-     /tmp/ccyQCxmg.s:3216   .text.HAL_ADC_AnalogWDGConfig:000000a0 $d
-     /tmp/ccyQCxmg.s:3222   .text.HAL_ADC_GetState:00000000 $t
-     /tmp/ccyQCxmg.s:3228   .text.HAL_ADC_GetState:00000000 HAL_ADC_GetState
-     /tmp/ccyQCxmg.s:3248   .text.HAL_ADC_GetError:00000000 $t
-     /tmp/ccyQCxmg.s:3254   .text.HAL_ADC_GetError:00000000 HAL_ADC_GetError
+     /tmp/cc800WW8.s:2532   .text.HAL_ADC_LevelOutOfWindowCallback:00000000 $t
+     /tmp/cc800WW8.s:2538   .text.HAL_ADC_LevelOutOfWindowCallback:00000000 HAL_ADC_LevelOutOfWindowCallback
+     /tmp/cc800WW8.s:2554   .text.HAL_ADC_ErrorCallback:00000000 $t
+     /tmp/cc800WW8.s:2560   .text.HAL_ADC_ErrorCallback:00000000 HAL_ADC_ErrorCallback
+     /tmp/cc800WW8.s:2576   .text.ADC_DMAError:00000000 $t
+     /tmp/cc800WW8.s:2618   .text.HAL_ADC_IRQHandler:00000000 $t
+     /tmp/cc800WW8.s:2624   .text.HAL_ADC_IRQHandler:00000000 HAL_ADC_IRQHandler
+     /tmp/cc800WW8.s:2823   .text.HAL_ADC_IRQHandler:000000d4 $d
+     /tmp/cc800WW8.s:2828   .text.HAL_ADC_ConfigChannel:00000000 $t
+     /tmp/cc800WW8.s:2834   .text.HAL_ADC_ConfigChannel:00000000 HAL_ADC_ConfigChannel
+     /tmp/cc800WW8.s:3052   .text.HAL_ADC_ConfigChannel:000000cc $d
+     /tmp/cc800WW8.s:3061   .text.HAL_ADC_AnalogWDGConfig:00000000 $t
+     /tmp/cc800WW8.s:3067   .text.HAL_ADC_AnalogWDGConfig:00000000 HAL_ADC_AnalogWDGConfig
+     /tmp/cc800WW8.s:3248   .text.HAL_ADC_AnalogWDGConfig:000000a0 $d
+     /tmp/cc800WW8.s:3254   .text.HAL_ADC_GetState:00000000 $t
+     /tmp/cc800WW8.s:3260   .text.HAL_ADC_GetState:00000000 HAL_ADC_GetState
+     /tmp/cc800WW8.s:3280   .text.HAL_ADC_GetError:00000000 $t
+     /tmp/cc800WW8.s:3286   .text.HAL_ADC_GetError:00000000 HAL_ADC_GetError
 
 UNDEFINED SYMBOLS
 __aeabi_uidiv

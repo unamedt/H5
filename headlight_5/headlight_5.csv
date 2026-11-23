@@ -1,0 +1,42 @@
+Reference,Qty,Value,in cart,notes,DNP,Exclude from BOM,Exclude from Board,Footprint,Datasheet
+"C1,C4",2,1 nF,50,,,,,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,~
+"C2,C5,C6,C7",4,1 uF,50,,,,,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,~
+C3,1,100 nF,100,,,,,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,~
+C8,1,330 uF,3,may be replaced by 47 uF X5R,,,,Capacitor_Tantalum_SMD:CP_EIA-2012-15_AVX-P,~
+"C9,C10",2,22 uF,100,,,,,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,~
+D1,1,D_Photo,10,,,,,LED_SMD:LED_Cree-XQ,https://www.chipdip.ru/product/pd204-6c-fotodiod-32v-940nm-400nm-1100nm-10na-everlight-8015851853
+"D2,D3",2,LED_Pad,3,OZON,,,,LED_SMD:LED_Cree-XHP50_6V,~
+D4,1,LED_RED,10,,,,,LED_SMD:LED_0603_1608Metric,~
+"D5,D7",2,LED_GRN,10,,,,,LED_SMD:LED_0603_1608Metric,~
+D6,1,LED_BLUE,,,,,,LED_SMD:LED_0603_1608Metric,~
+"J1,J2",2,Conn_01x04_Pin,X,,,,,Connector_PinHeader_1.27mm:PinHeader_2x02_P1.27mm_Vertical,~
+J3,1,Conn_01x08_Pin,X,,,,,Connector_PinHeader_1.00mm:PinHeader_1x08_P1.00mm_Vertical,~
+"J4,J5",2,Conn_01x02_Pin,X,,,,,Connector_PinHeader_2.00mm:PinHeader_1x02_P2.00mm_Vertical,~
+J6,1,Conn_01x18_Pin,X,,,,,Library:PinHeader_1x18_P1.00mm_Vertical_round,~
+J7,1,USB_C_Receptacle_USB2.0,???,may be in H6 box?,,,,Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12,https://www.usb.org/sites/default/files/documents/usb_type-c.zip
+J8,1,Conn_01x18_Socket,X,,,,,Library:PinHeader_1x18_P1.00mm_Vertical_round,~
+J9,1,BATT+,X,,,,,TestPoint:TestPoint_Pad_D4.0mm,~
+J10,1,BATT-,X,,,,,TestPoint:TestPoint_Pad_1.0x1.0mm,~
+"L1,L2,L3",3,1 uH,10,,,,,Inductor_SMD:L_KOHERelec_MDA5030,"https://www.chipdip.ru/product/spm5030t-1r0m-1uh-8.5a-chip-induktivnost-silovaya-tdk-8023330583  SPM5030T-1R0M, (1uH 8.5A), ЧИП-индуктивность силовая проволочная экранированная 1мкГн +20% 100кГц Metal 10.1A 0.0115Ом лента на катушке"
+NT1,1,NetTie_2,X,,,Excluded from BOM,,NetTie:NetTie-2_SMD_Pad0.5mm,~
+Q1,1,AO4884,10,,,,,Package_SO:SOP-8_3.76x4.96mm_P1.27mm,https://www.chipdip.ru/product/ao4884-tranzistor-2n-mosfet-40v-10a-2vt-sop-8-umw-9001231168
+Q2,1,Q_PMOS_GSD,12,,,,,Package_TO_SOT_SMD:SOT-23-3,https://www.chipdip.ru/product/sq2310es-t1-ge3-vishay-8020172319
+Q3,1,Q_PMOS_GSD,X,,,,Excluded from board,Package_TO_SOT_SMD:SOT-23-3,~
+"R1,R17",2,50 k,50,,,,,Resistor_SMD:R_0402_1005Metric,~
+"R2,R3,R7,R12,R13",5,1 M,50,,,,,Resistor_SMD:R_0402_1005Metric,~
+R4,1,5 k,50,,,,,Resistor_SMD:R_0402_1005Metric,~
+"R5,R18,R21",3,1 k,50,,,,,Resistor_SMD:R_0402_1005Metric,~
+"R6,R8",2,100,50,,,,,Resistor_SMD:R_0402_1005Metric,~
+"R9,R10",2,330,50,,,,,Resistor_SMD:R_0402_1005Metric,~
+R11,1,10 k,50,,,,,Resistor_SMD:R_0402_1005Metric,~
+"R14,R15",2,5.1 k,50,,,,,Resistor_SMD:R_0402_1005Metric,~
+R16,1,100 k,50,,,,,Resistor_SMD:R_0402_1005Metric,~
+"R19,R20",2,3 k,50,,,,,Resistor_SMD:R_0402_1005Metric,~
+RN1,1,1 k,3,,,,,Resistor_SMD:R_Array_Concave_4x0402,~
+SW1,1,SW_Push,10,,,,,Button_Switch_SMD:SW_SPST_B3U-3000P,~
+SW2,1,SW_Push,10,,,,,Button_Switch_SMD:SW_SPST_SKQG_WithStem,~
+TH1,1,Thermistor_NTC,10,,,,,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,~
+"U1,U2",2,TPS79933DBVR/TPS7A0533PDBV,"10 x TPS79, 5x TPS7A","TPS79933 – drop 180 mV , GND curr 170 uA, TPS7A0533 – drop 200+ mV , GND curr <5 uA",,,,Package_TO_SOT_SMD:SOT-23-5,http://www.ti.com/lit/ds/symlink/tps79333-ep.pdf
+U3,1,STM32L052C8Ux,,,,,,Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm,https://www.st.com/resource/en/datasheet/stm32l052c8.pdf
+U4,1,TUSB320I,3,,,,,Package_DFN_QFN:Texas_X2QFN-12_1.6x1.6mm_P0.4mm,http://www.ti.com/lit/ds/symlink/tusb320.pdf
+U5,1,IP5306,5,,,,,Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias,https://www.lcsc.com/datasheet/lcsc_datasheet_2410121619_TOPPOWER-Nanjing-Extension-Microelectronics-TP4056-42-ESOP8_C16581.pdf

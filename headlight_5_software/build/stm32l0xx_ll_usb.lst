@@ -1,4 +1,4 @@
-ARM GAS  /tmp/ccIxUygx.s 			page 1
+ARM GAS  /tmp/ccc27nsc.s 			page 1
 
 
    1              		.cpu cortex-m0plus
@@ -58,7 +58,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
   29:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****     [..]
   30:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****       (#) Fill parameters of Init structure in USB_CfgTypeDef structure.
   31:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c **** 
-ARM GAS  /tmp/ccIxUygx.s 			page 2
+ARM GAS  /tmp/ccc27nsc.s 			page 2
 
 
   32:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****       (#) Call USB_CoreInit() API to initialize the USB Core peripheral.
@@ -118,7 +118,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
   73:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****    */
   74:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c **** 
   75:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   return HAL_OK;
-ARM GAS  /tmp/ccIxUygx.s 			page 3
+ARM GAS  /tmp/ccc27nsc.s 			page 3
 
 
   41              		.loc 1 75 3 view .LVU4
@@ -178,7 +178,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
   98:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   USBx->CNTR = (uint16_t)winterruptmask;
   75              		.loc 1 98 3 view .LVU12
   76              		.loc 1 98 14 is_stmt 0 view .LVU13
-ARM GAS  /tmp/ccIxUygx.s 			page 4
+ARM GAS  /tmp/ccc27nsc.s 			page 4
 
 
   77 0006 043B     		subs	r3, r3, #4
@@ -238,7 +238,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  111              		.loc 1 120 3 view .LVU20
  112              		.loc 1 120 7 is_stmt 0 view .LVU21
  113 0000 4022     		movs	r2, #64
-ARM GAS  /tmp/ccIxUygx.s 			page 5
+ARM GAS  /tmp/ccc27nsc.s 			page 5
 
 
  114 0002 835A     		ldrh	r3, [r0, r2]
@@ -298,7 +298,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  141:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****             - This function is added to ensure compatibility across platforms.
  142:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****    */
  143:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   return HAL_OK;
-ARM GAS  /tmp/ccIxUygx.s 			page 6
+ARM GAS  /tmp/ccc27nsc.s 			page 6
 
 
  150              		.loc 1 143 3 view .LVU29
@@ -358,7 +358,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  163:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   /* CNTR_FRES = 0 */
  164:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   USBx->CNTR = 0U;
  187              		.loc 1 164 3 is_stmt 1 view .LVU37
-ARM GAS  /tmp/ccIxUygx.s 			page 7
+ARM GAS  /tmp/ccc27nsc.s 			page 7
 
 
  188              		.loc 1 164 14 is_stmt 0 view .LVU38
@@ -418,7 +418,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  224              		@ link register save eliminated.
  185:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   /* Prevent unused argument(s) compilation warning */
  186:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   UNUSED(USBx);
-ARM GAS  /tmp/ccIxUygx.s 			page 8
+ARM GAS  /tmp/ccc27nsc.s 			page 8
 
 
  225              		.loc 1 186 3 view .LVU47
@@ -478,7 +478,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  254              		.loc 1 213 1 is_stmt 0 view .LVU55
  255 0000 0020     		movs	r0, #0
  256              	.LVL14:
-ARM GAS  /tmp/ccIxUygx.s 			page 9
+ARM GAS  /tmp/ccc27nsc.s 			page 9
 
 
  257              		.loc 1 213 1 view .LVU56
@@ -538,7 +538,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  298 000c C148     		ldr	r0, .L69
  299              	.LVL17:
  300              		.loc 1 228 13 view .LVU65
-ARM GAS  /tmp/ccIxUygx.s 			page 10
+ARM GAS  /tmp/ccc27nsc.s 			page 10
 
 
  301 000e 0240     		ands	r2, r0
@@ -598,7 +598,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  331 002e 0328     		cmp	r0, #3
  332 0030 04D1     		bne	.L65
  242:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****       break;
-ARM GAS  /tmp/ccIxUygx.s 			page 11
+ARM GAS  /tmp/ccc27nsc.s 			page 11
 
 
  333              		.loc 1 242 7 is_stmt 1 view .LVU76
@@ -658,7 +658,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  374 005a 3543     		orrs	r5, r6
  375              	.LVL23:
  376              		.loc 1 256 3 view .LVU90
-ARM GAS  /tmp/ccIxUygx.s 			page 12
+ARM GAS  /tmp/ccc27nsc.s 			page 12
 
 
  377 005c 2C43     		orrs	r4, r5
@@ -718,7 +718,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  264:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****       PCD_CLEAR_TX_DTOG(USBx, ep->num);
  424              		.loc 1 264 7 view .LVU106
  425              	.LBB4:
-ARM GAS  /tmp/ccIxUygx.s 			page 13
+ARM GAS  /tmp/ccc27nsc.s 			page 13
 
 
  426              		.loc 1 264 7 view .LVU107
@@ -778,7 +778,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  475              		.loc 1 269 9 is_stmt 0 view .LVU125
  476 00b2 9C49     		ldr	r1, .L69+16
  477              	.LVL35:
-ARM GAS  /tmp/ccIxUygx.s 			page 14
+ARM GAS  /tmp/ccc27nsc.s 			page 14
 
 
  478              		.loc 1 269 9 view .LVU126
@@ -838,7 +838,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  526 00d8 0A43     		orrs	r2, r1
  527 00da 92B2     		uxth	r2, r2
  528 00dc 1A80     		strh	r2, [r3]
-ARM GAS  /tmp/ccIxUygx.s 			page 15
+ARM GAS  /tmp/ccc27nsc.s 			page 15
 
 
  529 00de 58E1     		b	.L22
@@ -898,7 +898,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  574              		.loc 1 283 7 is_stmt 0 view .LVU158
  575 0100 D200     		lsls	r2, r2, #3
  576 0102 1219     		adds	r2, r2, r4
-ARM GAS  /tmp/ccIxUygx.s 			page 16
+ARM GAS  /tmp/ccc27nsc.s 			page 16
 
 
  577 0104 894C     		ldr	r4, .L69+24
@@ -958,7 +958,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  630              		.loc 1 284 7 discriminator 1 view .LVU176
  631 0134 7F4C     		ldr	r4, .L69+32
  632 0136 2C43     		orrs	r4, r5
-ARM GAS  /tmp/ccIxUygx.s 			page 17
+ARM GAS  /tmp/ccc27nsc.s 			page 17
 
 
  633 0138 A4B2     		uxth	r4, r4
@@ -1018,7 +1018,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  283:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****       PCD_CLEAR_RX_DTOG(USBx, ep->num);
  682              		.loc 1 283 7 discriminator 2 view .LVU194
  683 015c 3E2C     		cmp	r4, #62
-ARM GAS  /tmp/ccIxUygx.s 			page 18
+ARM GAS  /tmp/ccc27nsc.s 			page 18
 
 
  684 015e 09D8     		bhi	.L25
@@ -1078,7 +1078,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  725 0182 2543     		orrs	r5, r4
  726 0184 6A4C     		ldr	r4, .L69+28
  727 0186 2C43     		orrs	r4, r5
-ARM GAS  /tmp/ccIxUygx.s 			page 19
+ARM GAS  /tmp/ccc27nsc.s 			page 19
 
 
  728 0188 A4B2     		uxth	r4, r4
@@ -1138,7 +1138,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  768              		.loc 1 302 11 is_stmt 0 view .LVU220
  769 01a8 CA78     		ldrb	r2, [r1, #3]
  770              		.loc 1 302 8 view .LVU221
-ARM GAS  /tmp/ccIxUygx.s 			page 20
+ARM GAS  /tmp/ccc27nsc.s 			page 20
 
 
  771 01aa 022A     		cmp	r2, #2
@@ -1198,7 +1198,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  813              		.loc 1 314 5 is_stmt 0 view .LVU236
  814 01d0 E400     		lsls	r4, r4, #3
  815 01d2 A446     		mov	ip, r4
-ARM GAS  /tmp/ccIxUygx.s 			page 21
+ARM GAS  /tmp/ccc27nsc.s 			page 21
 
 
  816 01d4 6244     		add	r2, r2, ip
@@ -1258,7 +1258,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  319:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****       PCD_CLEAR_RX_DTOG(USBx, ep->num);
  866              		.loc 1 319 7 is_stmt 1 view .LVU255
  867              	.LBB20:
-ARM GAS  /tmp/ccIxUygx.s 			page 22
+ARM GAS  /tmp/ccc27nsc.s 			page 22
 
 
  868              		.loc 1 319 7 view .LVU256
@@ -1318,7 +1318,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  921 022a 3D4C     		ldr	r4, .L69+12
  922 022c 2C43     		orrs	r4, r5
  923 022e A4B2     		uxth	r4, r4
-ARM GAS  /tmp/ccIxUygx.s 			page 23
+ARM GAS  /tmp/ccc27nsc.s 			page 23
 
 
  924 0230 1480     		strh	r4, [r2]
@@ -1378,7 +1378,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  975 0260 1480     		strh	r4, [r2]
  976 0262 25E0     		b	.L37
  977              	.LVL102:
-ARM GAS  /tmp/ccIxUygx.s 			page 24
+ARM GAS  /tmp/ccc27nsc.s 			page 24
 
 
  978              	.L66:
@@ -1438,7 +1438,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  1026 028a ADB2     		uxth	r5, r5
  1027 028c 2C43     		orrs	r4, r5
  1028 028e 1480     		strh	r4, [r2]
-ARM GAS  /tmp/ccIxUygx.s 			page 25
+ARM GAS  /tmp/ccc27nsc.s 			page 25
 
 
  1029              		.loc 1 323 7 is_stmt 1 discriminator 10 view .LVU305
@@ -1498,7 +1498,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  1083 02b8 9C5A     		ldrh	r4, [r3, r2]
  1084 02ba 1C19     		adds	r4, r3, r4
  1085              	.LVL116:
-ARM GAS  /tmp/ccIxUygx.s 			page 26
+ARM GAS  /tmp/ccc27nsc.s 			page 26
 
 
  1086              		.loc 1 323 7 discriminator 19 view .LVU324
@@ -1558,7 +1558,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  1140              		.loc 1 323 7 is_stmt 1 discriminator 16 view .LVU338
  1141 02f4 0C8A     		ldrh	r4, [r1, #16]
  1142 02f6 1480     		strh	r4, [r2]
-ARM GAS  /tmp/ccIxUygx.s 			page 27
+ARM GAS  /tmp/ccc27nsc.s 			page 27
 
 
  1143 02f8 DAE7     		b	.L37
@@ -1618,7 +1618,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  1197              		.loc 1 323 7 discriminator 25 view .LVU350
  1198 034a E406     		lsls	r4, r4, #27
  1199 034c 00D1     		bne	.L46
-ARM GAS  /tmp/ccIxUygx.s 			page 28
+ARM GAS  /tmp/ccc27nsc.s 			page 28
 
 
  1200              		.loc 1 323 7 discriminator 30 view .LVU351
@@ -1678,7 +1678,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  1251 037a 2A43     		orrs	r2, r5
  1252              	.LVL135:
  1253              		.loc 1 326 7 is_stmt 0 discriminator 6 view .LVU367
-ARM GAS  /tmp/ccIxUygx.s 			page 29
+ARM GAS  /tmp/ccc27nsc.s 			page 29
 
 
  1254 037c 92B2     		uxth	r2, r2
@@ -1738,7 +1738,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  349:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c **** #endif /* (USE_USB_DOUBLE_BUFFER == 1U) */
  350:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c **** 
  351:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   return ret;
-ARM GAS  /tmp/ccIxUygx.s 			page 30
+ARM GAS  /tmp/ccc27nsc.s 			page 30
 
 
  1286              		.loc 1 351 3 view .LVU380
@@ -1798,7 +1798,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  1329              		.loc 1 332 7 discriminator 1 view .LVU391
  1330              	.LBB40:
  332:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****       PCD_CLEAR_TX_DTOG(USBx, ep->num);
-ARM GAS  /tmp/ccIxUygx.s 			page 31
+ARM GAS  /tmp/ccc27nsc.s 			page 31
 
 
  1331              		.loc 1 332 7 discriminator 1 view .LVU392
@@ -1858,7 +1858,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  1372 03da 2C43     		orrs	r4, r5
  1373 03dc A4B2     		uxth	r4, r4
  1374 03de 1480     		strh	r4, [r2]
-ARM GAS  /tmp/ccIxUygx.s 			page 32
+ARM GAS  /tmp/ccc27nsc.s 			page 32
 
 
  1375              	.LVL153:
@@ -1918,7 +1918,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  1414 03fe 2280     		strh	r2, [r4]
  1415              	.LBE43:
  338:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****       }
-ARM GAS  /tmp/ccIxUygx.s 			page 33
+ARM GAS  /tmp/ccc27nsc.s 			page 33
 
 
  1416              		.loc 1 338 9 is_stmt 1 discriminator 6 view .LVU421
@@ -1978,7 +1978,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  1457              	.LVL163:
  343:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****       }
  1458              		.loc 1 343 9 view .LVU435
-ARM GAS  /tmp/ccIxUygx.s 			page 34
+ARM GAS  /tmp/ccc27nsc.s 			page 34
 
 
  343:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****       }
@@ -2038,7 +2038,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  1503 0002 0B7B     		ldrb	r3, [r1, #12]
  1504              		.loc 1 362 6 view .LVU442
  1505 0004 002B     		cmp	r3, #0
-ARM GAS  /tmp/ccIxUygx.s 			page 35
+ARM GAS  /tmp/ccc27nsc.s 			page 35
 
 
  1506 0006 33D1     		bne	.L74
@@ -2098,7 +2098,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  1553 002e 1988     		ldrh	r1, [r3]
  1554              	.LVL169:
  1555              		.loc 1 369 7 is_stmt 0 view .LVU460
-ARM GAS  /tmp/ccIxUygx.s 			page 36
+ARM GAS  /tmp/ccc27nsc.s 			page 36
 
 
  1556 0030 4B4A     		ldr	r2, .L90+8
@@ -2158,7 +2158,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  409:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c **** 
  410:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   return HAL_OK;
  1571              		.loc 1 410 3 view .LVU466
-ARM GAS  /tmp/ccIxUygx.s 			page 37
+ARM GAS  /tmp/ccc27nsc.s 			page 37
 
 
  411:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c **** }
@@ -2218,7 +2218,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  377:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****     }
  1613              		.loc 1 377 7 view .LVU480
  377:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****     }
-ARM GAS  /tmp/ccIxUygx.s 			page 38
+ARM GAS  /tmp/ccc27nsc.s 			page 38
 
 
  1614              		.loc 1 377 7 view .LVU481
@@ -2278,7 +2278,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  1655              		.loc 1 387 7 discriminator 1 view .LVU494
  1656              	.LBB53:
  387:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****       PCD_CLEAR_TX_DTOG(USBx, ep->num);
-ARM GAS  /tmp/ccIxUygx.s 			page 39
+ARM GAS  /tmp/ccc27nsc.s 			page 39
 
 
  1657              		.loc 1 387 7 discriminator 1 view .LVU495
@@ -2338,7 +2338,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  1698 00a4 2243     		orrs	r2, r4
  1699 00a6 92B2     		uxth	r2, r2
  1700 00a8 1A80     		strh	r2, [r3]
-ARM GAS  /tmp/ccIxUygx.s 			page 40
+ARM GAS  /tmp/ccc27nsc.s 			page 40
 
 
  1701              	.LVL187:
@@ -2398,7 +2398,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  393:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****       PCD_SET_EP_TX_STATUS(USBx, ep->num, USB_EP_TX_DIS);
  1741              		.loc 1 393 7 discriminator 6 view .LVU523
  1742 00ca 264A     		ldr	r2, .L90+12
-ARM GAS  /tmp/ccIxUygx.s 			page 41
+ARM GAS  /tmp/ccc27nsc.s 			page 41
 
 
  1743 00cc 1343     		orrs	r3, r2
@@ -2458,7 +2458,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  1783 00ec 1A88     		ldrh	r2, [r3]
  1784              	.LVL196:
  399:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****       PCD_CLEAR_TX_DTOG(USBx, ep->num);
-ARM GAS  /tmp/ccIxUygx.s 			page 42
+ARM GAS  /tmp/ccc27nsc.s 			page 42
 
 
  1785              		.loc 1 399 7 view .LVU538
@@ -2518,7 +2518,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  1825              		.loc 1 400 7 discriminator 1 view .LVU552
  1826 010c 1C88     		ldrh	r4, [r3]
  1827 010e 124A     		ldr	r2, .L90
-ARM GAS  /tmp/ccIxUygx.s 			page 43
+ARM GAS  /tmp/ccc27nsc.s 			page 43
 
 
  1828 0110 1440     		ands	r4, r2
@@ -2578,7 +2578,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  1869 0134 2388     		ldrh	r3, [r4]
  1870 0136 0A4A     		ldr	r2, .L90+8
  1871 0138 1340     		ands	r3, r2
-ARM GAS  /tmp/ccIxUygx.s 			page 44
+ARM GAS  /tmp/ccc27nsc.s 			page 44
 
 
  1872              	.LVL206:
@@ -2638,7 +2638,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  1913 0168 80C0FFFF 		.word	-16256
  1914 016c 8FBFFFFF 		.word	-16497
  1915              	.LBE65:
-ARM GAS  /tmp/ccIxUygx.s 			page 45
+ARM GAS  /tmp/ccc27nsc.s 			page 45
 
 
  1916              		.cfi_endproc
@@ -2698,7 +2698,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  455:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****           PCD_SET_BULK_EP_DBUF(USBx, ep->num);
  456:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c **** 
  457:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****           /* each Time to write in PMA xfer_len_db will */
-ARM GAS  /tmp/ccIxUygx.s 			page 46
+ARM GAS  /tmp/ccc27nsc.s 			page 46
 
 
  458:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****           ep->xfer_len_db -= len;
@@ -2758,7 +2758,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  512:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****             /* Write the user buffer to USB PMA */
  513:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****             USB_WritePMA(USBx, ep->xfer_buff, pmabuffer, (uint16_t)len);
  514:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****           }
-ARM GAS  /tmp/ccIxUygx.s 			page 47
+ARM GAS  /tmp/ccc27nsc.s 			page 47
 
 
  515:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****         }
@@ -2818,7 +2818,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  569:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****         PCD_SET_OUT_STATUS(USBx, ep->num);
  570:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****       }
  571:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****       else
-ARM GAS  /tmp/ccIxUygx.s 			page 48
+ARM GAS  /tmp/ccc27nsc.s 			page 48
 
 
  572:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****       {
@@ -2878,7 +2878,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  626:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c **** 
  627:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c **** /**
  628:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   * @brief  USB_EPSetStall set a stall condition over an EP
-ARM GAS  /tmp/ccIxUygx.s 			page 49
+ARM GAS  /tmp/ccc27nsc.s 			page 49
 
 
  629:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   * @param  USBx Selected device
@@ -2938,7 +2938,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  639:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   else
  640:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   {
  641:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****     PCD_SET_EP_RX_STATUS(USBx, ep->num, USB_EP_RX_STALL);
-ARM GAS  /tmp/ccIxUygx.s 			page 50
+ARM GAS  /tmp/ccc27nsc.s 			page 50
 
 
  1973              		.loc 1 641 5 discriminator 7 view .LVU594
@@ -2998,7 +2998,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  2015              	.LFE57:
  2017              		.section	.text.USB_EPClearStall,"ax",%progbits
  2018              		.align	1
-ARM GAS  /tmp/ccIxUygx.s 			page 51
+ARM GAS  /tmp/ccc27nsc.s 			page 51
 
 
  2019              		.global	USB_EPClearStall
@@ -3058,7 +3058,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  2062 0018 1440     		ands	r4, r2
  2063              	.LVL225:
  2064              		.loc 1 657 5 discriminator 1 view .LVU617
-ARM GAS  /tmp/ccIxUygx.s 			page 52
+ARM GAS  /tmp/ccc27nsc.s 			page 52
 
 
  2065 001a 194A     		ldr	r2, .L104+4
@@ -3118,7 +3118,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  2114              		.loc 1 662 7 discriminator 6 view .LVU634
  2115              	.LBE70:
  663:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****     }
-ARM GAS  /tmp/ccIxUygx.s 			page 53
+ARM GAS  /tmp/ccc27nsc.s 			page 53
 
 
  664:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   }
@@ -3178,7 +3178,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  2163              		.loc 1 670 5 discriminator 1 view .LVU651
  2164              		.loc 1 670 5 discriminator 3 view .LVU652
  2165              		.loc 1 670 5 discriminator 4 view .LVU653
-ARM GAS  /tmp/ccIxUygx.s 			page 54
+ARM GAS  /tmp/ccc27nsc.s 			page 54
 
 
  2166 006a C022     		movs	r2, #192
@@ -3238,7 +3238,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  2209              		@ args = 0, pretend = 0, frame = 0
  2210              		@ frame_needed = 0, uses_anonymous_args = 0
  2211              		@ link register save eliminated.
-ARM GAS  /tmp/ccIxUygx.s 			page 55
+ARM GAS  /tmp/ccc27nsc.s 			page 55
 
 
  684:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   /* IN endpoint */
@@ -3298,7 +3298,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  2241 001c 0A40     		ands	r2, r1
  2242              	.LVL243:
  2243              		.loc 1 708 9 is_stmt 1 view .LVU673
-ARM GAS  /tmp/ccIxUygx.s 			page 56
+ARM GAS  /tmp/ccc27nsc.s 			page 56
 
 
  2244              		.loc 1 708 9 discriminator 3 view .LVU674
@@ -3358,7 +3358,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  2280              	.LBB75:
  692:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****       }
  2281              		.loc 1 692 9 view .LVU688
-ARM GAS  /tmp/ccIxUygx.s 			page 57
+ARM GAS  /tmp/ccc27nsc.s 			page 57
 
 
  692:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****       }
@@ -3418,7 +3418,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  2323 0060 0A4A     		ldr	r2, .L112+8
  2324 0062 1140     		ands	r1, r2
  2325              	.LVL254:
-ARM GAS  /tmp/ccIxUygx.s 			page 58
+ARM GAS  /tmp/ccc27nsc.s 			page 58
 
 
  697:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****       }
@@ -3478,7 +3478,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  2370              		.align	1
  2371              		.global	USB_StopDevice
  2372              		.syntax unified
-ARM GAS  /tmp/ccIxUygx.s 			page 59
+ARM GAS  /tmp/ccc27nsc.s 			page 59
 
 
  2373              		.code	16
@@ -3538,7 +3538,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  2409              		.align	1
  2410              		.global	USB_SetDevAddress
  2411              		.syntax unified
-ARM GAS  /tmp/ccIxUygx.s 			page 60
+ARM GAS  /tmp/ccc27nsc.s 			page 60
 
 
  2412              		.code	16
@@ -3598,7 +3598,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  2451              	.LVL262:
  2452              	.LFB62:
  758:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c **** 
-ARM GAS  /tmp/ccIxUygx.s 			page 61
+ARM GAS  /tmp/ccc27nsc.s 			page 61
 
 
  759:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c **** /**
@@ -3658,7 +3658,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  777:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c **** HAL_StatusTypeDef  USB_DevDisconnect(USB_TypeDef *USBx)
  778:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c **** {
  2491              		.loc 1 778 1 is_stmt 1 view -0
-ARM GAS  /tmp/ccIxUygx.s 			page 62
+ARM GAS  /tmp/ccc27nsc.s 			page 62
 
 
  2492              		.cfi_startproc
@@ -3718,7 +3718,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  2532 0000 4423     		movs	r3, #68
  2533 0002 C05A     		ldrh	r0, [r0, r3]
  2534              	.LVL267:
-ARM GAS  /tmp/ccIxUygx.s 			page 63
+ARM GAS  /tmp/ccc27nsc.s 			page 63
 
 
  2535              		.loc 1 794 16 view .LVU749
@@ -3778,7 +3778,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  2577              	.LFE65:
  2579              		.section	.text.USB_DeActivateRemoteWakeup,"ax",%progbits
  2580              		.align	1
-ARM GAS  /tmp/ccIxUygx.s 			page 64
+ARM GAS  /tmp/ccc27nsc.s 			page 64
 
 
  2581              		.global	USB_DeActivateRemoteWakeup
@@ -3838,7 +3838,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  825:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   * @param   pbUsrBuf pointer to user memory area.
  826:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   * @param   wPMABufAddr address into PMA.
  827:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   * @param   wNBytes no. of bytes to be copied.
-ARM GAS  /tmp/ccIxUygx.s 			page 65
+ARM GAS  /tmp/ccc27nsc.s 			page 65
 
 
  828:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   * @retval None
@@ -3898,7 +3898,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  843:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****     WrVal = pBuf[0];
  2661              		.loc 1 843 5 is_stmt 1 view .LVU782
  2662              		.loc 1 843 17 is_stmt 0 view .LVU783
-ARM GAS  /tmp/ccIxUygx.s 			page 66
+ARM GAS  /tmp/ccc27nsc.s 			page 66
 
 
  2663 0012 0C78     		ldrb	r4, [r1]
@@ -3958,7 +3958,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  2705              	.LVL285:
  2706              	.LFB56:
  420:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   uint32_t len;
-ARM GAS  /tmp/ccIxUygx.s 			page 67
+ARM GAS  /tmp/ccc27nsc.s 			page 67
 
 
  2707              		.loc 1 420 1 is_stmt 1 view -0
@@ -4018,7 +4018,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  2747 001c CB78     		ldrb	r3, [r1, #3]
  566:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****       {
  2748              		.loc 1 566 32 discriminator 1 view .LVU812
-ARM GAS  /tmp/ccIxUygx.s 			page 68
+ARM GAS  /tmp/ccc27nsc.s 			page 68
 
 
  2749 001e 002B     		cmp	r3, #0
@@ -4078,7 +4078,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  2790 0044 217B     		ldrb	r1, [r4, #12]
  2791              	.LVL290:
  441:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****     {
-ARM GAS  /tmp/ccIxUygx.s 			page 69
+ARM GAS  /tmp/ccc27nsc.s 			page 69
 
 
  2792              		.loc 1 441 8 view .LVU826
@@ -4138,7 +4138,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  2831              	.LVL292:
  541:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****           pmabuffer = ep->pmaaddr1;
  2832              		.loc 1 541 11 discriminator 1 view .LVU842
-ARM GAS  /tmp/ccIxUygx.s 			page 70
+ARM GAS  /tmp/ccc27nsc.s 			page 70
 
 
  541:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****           pmabuffer = ep->pmaaddr1;
@@ -4198,7 +4198,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  2876              		.loc 1 443 7 is_stmt 0 view .LVU853
  2877 0096 E288     		ldrh	r2, [r4, #6]
  2878 0098 6169     		ldr	r1, [r4, #20]
-ARM GAS  /tmp/ccIxUygx.s 			page 71
+ARM GAS  /tmp/ccc27nsc.s 			page 71
 
 
  2879 009a 3300     		movs	r3, r6
@@ -4258,7 +4258,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  560:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   }
  2921              		.loc 1 560 5 view .LVU866
  560:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   }
-ARM GAS  /tmp/ccIxUygx.s 			page 72
+ARM GAS  /tmp/ccc27nsc.s 			page 72
 
 
  2922              		.loc 1 560 5 discriminator 1 view .LVU867
@@ -4318,7 +4318,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  2963              	.LVL309:
  455:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c **** 
  2964              		.loc 1 455 11 view .LVU881
-ARM GAS  /tmp/ccIxUygx.s 			page 73
+ARM GAS  /tmp/ccc27nsc.s 			page 73
 
 
  2965 00e8 934A     		ldr	r2, .L205+4
@@ -4378,7 +4378,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  3004 010c AA5A     		ldrh	r2, [r5, r2]
  3005 010e AA18     		adds	r2, r5, r2
  3006              	.LVL312:
-ARM GAS  /tmp/ccIxUygx.s 			page 74
+ARM GAS  /tmp/ccc27nsc.s 			page 74
 
 
  464:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****             pmabuffer = ep->pmaaddr1;
@@ -4438,7 +4438,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  464:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****             pmabuffer = ep->pmaaddr1;
  3049              		.loc 1 464 13 discriminator 8 view .LVU909
  3050 013c 0132     		adds	r2, r2, #1
-ARM GAS  /tmp/ccIxUygx.s 			page 75
+ARM GAS  /tmp/ccc27nsc.s 			page 75
 
 
  3051              	.LVL319:
@@ -4498,7 +4498,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  3094              		.loc 1 464 13 is_stmt 1 discriminator 2 view .LVU920
  3095 0164 012A     		cmp	r2, #1
  3096 0166 26D0     		beq	.L200
-ARM GAS  /tmp/ccIxUygx.s 			page 76
+ARM GAS  /tmp/ccc27nsc.s 			page 76
 
 
  3097              	.LVL327:
@@ -4558,7 +4558,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  3134              		.loc 1 482 13 view .LVU937
  3135 0186 6378     		ldrb	r3, [r4, #1]
  3136 0188 002B     		cmp	r3, #0
-ARM GAS  /tmp/ccIxUygx.s 			page 77
+ARM GAS  /tmp/ccc27nsc.s 			page 77
 
 
  3137 018a 3CD1     		bne	.L143
@@ -4618,7 +4618,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  3179              	.LBE91:
  3180              	.LBE90:
  3181              	.LBB93:
-ARM GAS  /tmp/ccIxUygx.s 			page 78
+ARM GAS  /tmp/ccc27nsc.s 			page 78
 
 
  464:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****             pmabuffer = ep->pmaaddr1;
@@ -4678,7 +4678,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  3223              		.loc 1 482 13 discriminator 6 view .LVU962
  3224 01da F107     		lsls	r1, r6, #31
  3225 01dc 00D5     		bpl	.L147
-ARM GAS  /tmp/ccIxUygx.s 			page 79
+ARM GAS  /tmp/ccc27nsc.s 			page 79
 
 
  482:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****             pmabuffer = ep->pmaaddr0;
@@ -4738,7 +4738,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  3269              	.LBE94:
  482:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****             pmabuffer = ep->pmaaddr0;
  3270              		.loc 1 482 13 is_stmt 1 discriminator 2 view .LVU974
-ARM GAS  /tmp/ccIxUygx.s 			page 80
+ARM GAS  /tmp/ccc27nsc.s 			page 80
 
 
  3271 0206 012B     		cmp	r3, #1
@@ -4798,7 +4798,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  3312 022e ECE7     		b	.L145
  3313              	.LVL355:
  3314              	.L134:
-ARM GAS  /tmp/ccIxUygx.s 			page 81
+ARM GAS  /tmp/ccc27nsc.s 			page 81
 
 
  482:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****             pmabuffer = ep->pmaaddr0;
@@ -4858,7 +4858,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  3355              	.LVL360:
  491:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****             pmabuffer = ep->pmaaddr0;
  3356              		.loc 1 491 13 is_stmt 0 discriminator 3 view .LVU1002
-ARM GAS  /tmp/ccIxUygx.s 			page 82
+ARM GAS  /tmp/ccc27nsc.s 			page 82
 
 
  3357 0256 0B43     		orrs	r3, r1
@@ -4918,7 +4918,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  3399 027c 013B     		subs	r3, r3, #1
  3400              	.LVL369:
  3401              	.L154:
-ARM GAS  /tmp/ccIxUygx.s 			page 83
+ARM GAS  /tmp/ccc27nsc.s 			page 83
 
 
  491:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****             pmabuffer = ep->pmaaddr0;
@@ -4978,7 +4978,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  3443 02a4 6361     		str	r3, [r4, #20]
  498:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****             {
  3444              		.loc 1 498 13 is_stmt 1 view .LVU1028
-ARM GAS  /tmp/ccIxUygx.s 			page 84
+ARM GAS  /tmp/ccc27nsc.s 			page 84
 
 
  498:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****             {
@@ -5038,7 +5038,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  3484 02c8 6344     		add	r3, r3, ip
  3485              	.LVL380:
  509:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****             pmabuffer = ep->pmaaddr1;
-ARM GAS  /tmp/ccIxUygx.s 			page 85
+ARM GAS  /tmp/ccc27nsc.s 			page 85
 
 
  3486              		.loc 1 509 13 is_stmt 1 discriminator 1 view .LVU1044
@@ -5098,7 +5098,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  3528              		.loc 1 491 13 is_stmt 1 discriminator 16 view .LVU1056
  3529 02f2 B2B2     		uxth	r2, r6
  3530 02f4 1A80     		strh	r2, [r3]
-ARM GAS  /tmp/ccIxUygx.s 			page 86
+ARM GAS  /tmp/ccc27nsc.s 			page 86
 
 
  3531 02f6 CDE7     		b	.L151
@@ -5158,7 +5158,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  3572 0316 1DE0     		b	.L159
  3573              	.LVL390:
  3574              	.L160:
-ARM GAS  /tmp/ccIxUygx.s 			page 87
+ARM GAS  /tmp/ccc27nsc.s 			page 87
 
 
  509:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****             pmabuffer = ep->pmaaddr1;
@@ -5218,7 +5218,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  509:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****             pmabuffer = ep->pmaaddr1;
  3620              		.loc 1 509 13 is_stmt 1 discriminator 18 view .LVU1079
  510:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c **** 
-ARM GAS  /tmp/ccIxUygx.s 			page 88
+ARM GAS  /tmp/ccc27nsc.s 			page 88
 
 
  3621              		.loc 1 510 13 view .LVU1080
@@ -5278,7 +5278,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  3663              		.loc 1 522 11 view .LVU1092
  3664 037a 2278     		ldrb	r2, [r4]
  3665 037c 9200     		lsls	r2, r2, #2
-ARM GAS  /tmp/ccIxUygx.s 			page 89
+ARM GAS  /tmp/ccc27nsc.s 			page 89
 
 
  3666 037e AA18     		adds	r2, r5, r2
@@ -5338,7 +5338,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  3707              		.loc 1 526 11 view .LVU1105
  526:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c **** 
  3708              		.loc 1 526 21 is_stmt 0 view .LVU1106
-ARM GAS  /tmp/ccIxUygx.s 			page 90
+ARM GAS  /tmp/ccc27nsc.s 			page 90
 
 
  3709 03a4 2289     		ldrh	r2, [r4, #8]
@@ -5398,7 +5398,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  3751              		.loc 1 541 11 discriminator 7 view .LVU1118
  541:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****           pmabuffer = ep->pmaaddr1;
  3752              		.loc 1 541 11 discriminator 7 view .LVU1119
-ARM GAS  /tmp/ccIxUygx.s 			page 91
+ARM GAS  /tmp/ccc27nsc.s 			page 91
 
 
  3753 03c8 7309     		lsrs	r3, r6, #5
@@ -5458,7 +5458,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  3797              	.LVL425:
  3798              	.L166:
  541:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****           pmabuffer = ep->pmaaddr1;
-ARM GAS  /tmp/ccIxUygx.s 			page 92
+ARM GAS  /tmp/ccc27nsc.s 			page 92
 
 
  3799              		.loc 1 541 11 is_stmt 0 discriminator 16 view .LVU1130
@@ -5518,7 +5518,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  3839 0416 6244     		add	r2, r2, ip
  3840              	.LVL433:
  550:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****           pmabuffer = ep->pmaaddr0;
-ARM GAS  /tmp/ccIxUygx.s 			page 93
+ARM GAS  /tmp/ccc27nsc.s 			page 93
 
 
  3841              		.loc 1 550 11 is_stmt 1 discriminator 1 view .LVU1145
@@ -5578,7 +5578,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  3883 0446 16E0     		b	.L172
  3884              	.LVL437:
  3885              	.L173:
-ARM GAS  /tmp/ccIxUygx.s 			page 94
+ARM GAS  /tmp/ccc27nsc.s 			page 94
 
 
  550:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****           pmabuffer = ep->pmaaddr0;
@@ -5638,7 +5638,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  3927 046c 294B     		ldr	r3, .L207+12
  3928              	.LVL443:
  550:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****           pmabuffer = ep->pmaaddr0;
-ARM GAS  /tmp/ccIxUygx.s 			page 95
+ARM GAS  /tmp/ccc27nsc.s 			page 95
 
 
  3929              		.loc 1 550 11 is_stmt 0 discriminator 16 view .LVU1171
@@ -5698,7 +5698,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  3970              	.LVL451:
  573:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****       }
  3971              		.loc 1 573 9 is_stmt 1 view .LVU1185
-ARM GAS  /tmp/ccIxUygx.s 			page 96
+ARM GAS  /tmp/ccc27nsc.s 			page 96
 
 
  3972 0490 1F4A     		ldr	r2, .L207+8
@@ -5758,7 +5758,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  4011 04b4 5A40     		eors	r2, r3
  4012              	.LVL454:
  620:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****   }
-ARM GAS  /tmp/ccIxUygx.s 			page 97
+ARM GAS  /tmp/ccc27nsc.s 			page 97
 
 
  4013              		.loc 1 620 5 discriminator 6 view .LVU1201
@@ -5818,7 +5818,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  594:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****         {
  4054              		.loc 1 594 15 is_stmt 0 view .LVU1215
  4055 04d8 CB69     		ldr	r3, [r1, #28]
-ARM GAS  /tmp/ccIxUygx.s 			page 98
+ARM GAS  /tmp/ccc27nsc.s 			page 98
 
 
  594:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****         {
@@ -5878,7 +5878,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  603:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****           }
  4096              		.loc 1 603 13 discriminator 1 view .LVU1230
  4097 0500 D0E7     		b	.L181
-ARM GAS  /tmp/ccIxUygx.s 			page 99
+ARM GAS  /tmp/ccc27nsc.s 			page 99
 
 
  4098              	.LVL463:
@@ -5938,7 +5938,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  4140              		.loc 1 867 3 is_stmt 1 view .LVU1235
  4141              		.loc 1 867 34 is_stmt 0 view .LVU1236
  4142 0002 5C08     		lsrs	r4, r3, #1
-ARM GAS  /tmp/ccIxUygx.s 			page 100
+ARM GAS  /tmp/ccc27nsc.s 			page 100
 
 
  4143              	.LVL466:
@@ -5998,7 +5998,7 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  4182              	.LVL474:
  4183              		.loc 1 882 11 view .LVU1257
  4184 0018 4870     		strb	r0, [r1, #1]
-ARM GAS  /tmp/ccIxUygx.s 			page 101
+ARM GAS  /tmp/ccc27nsc.s 			page 101
 
 
  883:Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_usb.c ****     pBuf++;
@@ -6051,73 +6051,73 @@ ARM GAS  /tmp/ccIxUygx.s 			page 1
  4218              		.text
  4219              	.Letext0:
  4220              		.file 2 "/usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h"
- 4221              		.file 3 "Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l052xx.h"
+ 4221              		.file 3 "Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l053xx.h"
  4222              		.file 4 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_hal_def.h"
  4223              		.file 5 "Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_ll_usb.h"
-ARM GAS  /tmp/ccIxUygx.s 			page 102
+ARM GAS  /tmp/ccc27nsc.s 			page 102
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32l0xx_ll_usb.c
-     /tmp/ccIxUygx.s:19     .text.USB_CoreInit:00000000 $t
-     /tmp/ccIxUygx.s:25     .text.USB_CoreInit:00000000 USB_CoreInit
-     /tmp/ccIxUygx.s:53     .text.USB_EnableGlobalInt:00000000 $t
-     /tmp/ccIxUygx.s:59     .text.USB_EnableGlobalInt:00000000 USB_EnableGlobalInt
-     /tmp/ccIxUygx.s:90     .text.USB_EnableGlobalInt:00000010 $d
-     /tmp/ccIxUygx.s:95     .text.USB_DisableGlobalInt:00000000 $t
-     /tmp/ccIxUygx.s:101    .text.USB_DisableGlobalInt:00000000 USB_DisableGlobalInt
-     /tmp/ccIxUygx.s:129    .text.USB_DisableGlobalInt:00000010 $d
-     /tmp/ccIxUygx.s:134    .text.USB_SetCurrentMode:00000000 $t
-     /tmp/ccIxUygx.s:140    .text.USB_SetCurrentMode:00000000 USB_SetCurrentMode
-     /tmp/ccIxUygx.s:161    .text.USB_DevInit:00000000 $t
-     /tmp/ccIxUygx.s:167    .text.USB_DevInit:00000000 USB_DevInit
-     /tmp/ccIxUygx.s:211    .text.USB_FlushTxFifo:00000000 $t
-     /tmp/ccIxUygx.s:217    .text.USB_FlushTxFifo:00000000 USB_FlushTxFifo
-     /tmp/ccIxUygx.s:238    .text.USB_FlushRxFifo:00000000 $t
-     /tmp/ccIxUygx.s:244    .text.USB_FlushRxFifo:00000000 USB_FlushRxFifo
-     /tmp/ccIxUygx.s:264    .text.USB_ActivateEndpoint:00000000 $t
-     /tmp/ccIxUygx.s:270    .text.USB_ActivateEndpoint:00000000 USB_ActivateEndpoint
-     /tmp/ccIxUygx.s:1178   .text.USB_ActivateEndpoint:00000314 $d
-     /tmp/ccIxUygx.s:1195   .text.USB_ActivateEndpoint:00000348 $t
-     /tmp/ccIxUygx.s:1469   .text.USB_ActivateEndpoint:0000042c $d
-     /tmp/ccIxUygx.s:1482   .text.USB_DeactivateEndpoint:00000000 $t
-     /tmp/ccIxUygx.s:1488   .text.USB_DeactivateEndpoint:00000000 USB_DeactivateEndpoint
-     /tmp/ccIxUygx.s:1909   .text.USB_DeactivateEndpoint:00000158 $d
-     /tmp/ccIxUygx.s:1920   .text.USB_EPSetStall:00000000 $t
-     /tmp/ccIxUygx.s:1926   .text.USB_EPSetStall:00000000 USB_EPSetStall
-     /tmp/ccIxUygx.s:2010   .text.USB_EPSetStall:00000040 $d
-     /tmp/ccIxUygx.s:2018   .text.USB_EPClearStall:00000000 $t
-     /tmp/ccIxUygx.s:2024   .text.USB_EPClearStall:00000000 USB_EPClearStall
-     /tmp/ccIxUygx.s:2188   .text.USB_EPClearStall:0000007c $d
-     /tmp/ccIxUygx.s:2198   .text.USB_EPStopXfer:00000000 $t
-     /tmp/ccIxUygx.s:2204   .text.USB_EPStopXfer:00000000 USB_EPStopXfer
-     /tmp/ccIxUygx.s:2362   .text.USB_EPStopXfer:00000084 $d
-     /tmp/ccIxUygx.s:2370   .text.USB_StopDevice:00000000 $t
-     /tmp/ccIxUygx.s:2376   .text.USB_StopDevice:00000000 USB_StopDevice
-     /tmp/ccIxUygx.s:2409   .text.USB_SetDevAddress:00000000 $t
-     /tmp/ccIxUygx.s:2415   .text.USB_SetDevAddress:00000000 USB_SetDevAddress
-     /tmp/ccIxUygx.s:2444   .text.USB_DevConnect:00000000 $t
-     /tmp/ccIxUygx.s:2450   .text.USB_DevConnect:00000000 USB_DevConnect
-     /tmp/ccIxUygx.s:2477   .text.USB_DevConnect:00000010 $d
-     /tmp/ccIxUygx.s:2482   .text.USB_DevDisconnect:00000000 $t
-     /tmp/ccIxUygx.s:2488   .text.USB_DevDisconnect:00000000 USB_DevDisconnect
-     /tmp/ccIxUygx.s:2515   .text.USB_ReadInterrupts:00000000 $t
-     /tmp/ccIxUygx.s:2521   .text.USB_ReadInterrupts:00000000 USB_ReadInterrupts
-     /tmp/ccIxUygx.s:2546   .text.USB_ActivateRemoteWakeup:00000000 $t
-     /tmp/ccIxUygx.s:2552   .text.USB_ActivateRemoteWakeup:00000000 USB_ActivateRemoteWakeup
-     /tmp/ccIxUygx.s:2580   .text.USB_DeActivateRemoteWakeup:00000000 $t
-     /tmp/ccIxUygx.s:2586   .text.USB_DeActivateRemoteWakeup:00000000 USB_DeActivateRemoteWakeup
-     /tmp/ccIxUygx.s:2613   .text.USB_WritePMA:00000000 $t
-     /tmp/ccIxUygx.s:2619   .text.USB_WritePMA:00000000 USB_WritePMA
-     /tmp/ccIxUygx.s:2698   .text.USB_EPStartXfer:00000000 $t
-     /tmp/ccIxUygx.s:2704   .text.USB_EPStartXfer:00000000 USB_EPStartXfer
-     /tmp/ccIxUygx.s:3601   .text.USB_EPStartXfer:00000334 $d
-     /tmp/ccIxUygx.s:3614   .text.USB_EPStartXfer:00000350 $t
-     /tmp/ccIxUygx.s:4108   .text.USB_EPStartXfer:00000508 $d
-ARM GAS  /tmp/ccIxUygx.s 			page 103
+     /tmp/ccc27nsc.s:19     .text.USB_CoreInit:00000000 $t
+     /tmp/ccc27nsc.s:25     .text.USB_CoreInit:00000000 USB_CoreInit
+     /tmp/ccc27nsc.s:53     .text.USB_EnableGlobalInt:00000000 $t
+     /tmp/ccc27nsc.s:59     .text.USB_EnableGlobalInt:00000000 USB_EnableGlobalInt
+     /tmp/ccc27nsc.s:90     .text.USB_EnableGlobalInt:00000010 $d
+     /tmp/ccc27nsc.s:95     .text.USB_DisableGlobalInt:00000000 $t
+     /tmp/ccc27nsc.s:101    .text.USB_DisableGlobalInt:00000000 USB_DisableGlobalInt
+     /tmp/ccc27nsc.s:129    .text.USB_DisableGlobalInt:00000010 $d
+     /tmp/ccc27nsc.s:134    .text.USB_SetCurrentMode:00000000 $t
+     /tmp/ccc27nsc.s:140    .text.USB_SetCurrentMode:00000000 USB_SetCurrentMode
+     /tmp/ccc27nsc.s:161    .text.USB_DevInit:00000000 $t
+     /tmp/ccc27nsc.s:167    .text.USB_DevInit:00000000 USB_DevInit
+     /tmp/ccc27nsc.s:211    .text.USB_FlushTxFifo:00000000 $t
+     /tmp/ccc27nsc.s:217    .text.USB_FlushTxFifo:00000000 USB_FlushTxFifo
+     /tmp/ccc27nsc.s:238    .text.USB_FlushRxFifo:00000000 $t
+     /tmp/ccc27nsc.s:244    .text.USB_FlushRxFifo:00000000 USB_FlushRxFifo
+     /tmp/ccc27nsc.s:264    .text.USB_ActivateEndpoint:00000000 $t
+     /tmp/ccc27nsc.s:270    .text.USB_ActivateEndpoint:00000000 USB_ActivateEndpoint
+     /tmp/ccc27nsc.s:1178   .text.USB_ActivateEndpoint:00000314 $d
+     /tmp/ccc27nsc.s:1195   .text.USB_ActivateEndpoint:00000348 $t
+     /tmp/ccc27nsc.s:1469   .text.USB_ActivateEndpoint:0000042c $d
+     /tmp/ccc27nsc.s:1482   .text.USB_DeactivateEndpoint:00000000 $t
+     /tmp/ccc27nsc.s:1488   .text.USB_DeactivateEndpoint:00000000 USB_DeactivateEndpoint
+     /tmp/ccc27nsc.s:1909   .text.USB_DeactivateEndpoint:00000158 $d
+     /tmp/ccc27nsc.s:1920   .text.USB_EPSetStall:00000000 $t
+     /tmp/ccc27nsc.s:1926   .text.USB_EPSetStall:00000000 USB_EPSetStall
+     /tmp/ccc27nsc.s:2010   .text.USB_EPSetStall:00000040 $d
+     /tmp/ccc27nsc.s:2018   .text.USB_EPClearStall:00000000 $t
+     /tmp/ccc27nsc.s:2024   .text.USB_EPClearStall:00000000 USB_EPClearStall
+     /tmp/ccc27nsc.s:2188   .text.USB_EPClearStall:0000007c $d
+     /tmp/ccc27nsc.s:2198   .text.USB_EPStopXfer:00000000 $t
+     /tmp/ccc27nsc.s:2204   .text.USB_EPStopXfer:00000000 USB_EPStopXfer
+     /tmp/ccc27nsc.s:2362   .text.USB_EPStopXfer:00000084 $d
+     /tmp/ccc27nsc.s:2370   .text.USB_StopDevice:00000000 $t
+     /tmp/ccc27nsc.s:2376   .text.USB_StopDevice:00000000 USB_StopDevice
+     /tmp/ccc27nsc.s:2409   .text.USB_SetDevAddress:00000000 $t
+     /tmp/ccc27nsc.s:2415   .text.USB_SetDevAddress:00000000 USB_SetDevAddress
+     /tmp/ccc27nsc.s:2444   .text.USB_DevConnect:00000000 $t
+     /tmp/ccc27nsc.s:2450   .text.USB_DevConnect:00000000 USB_DevConnect
+     /tmp/ccc27nsc.s:2477   .text.USB_DevConnect:00000010 $d
+     /tmp/ccc27nsc.s:2482   .text.USB_DevDisconnect:00000000 $t
+     /tmp/ccc27nsc.s:2488   .text.USB_DevDisconnect:00000000 USB_DevDisconnect
+     /tmp/ccc27nsc.s:2515   .text.USB_ReadInterrupts:00000000 $t
+     /tmp/ccc27nsc.s:2521   .text.USB_ReadInterrupts:00000000 USB_ReadInterrupts
+     /tmp/ccc27nsc.s:2546   .text.USB_ActivateRemoteWakeup:00000000 $t
+     /tmp/ccc27nsc.s:2552   .text.USB_ActivateRemoteWakeup:00000000 USB_ActivateRemoteWakeup
+     /tmp/ccc27nsc.s:2580   .text.USB_DeActivateRemoteWakeup:00000000 $t
+     /tmp/ccc27nsc.s:2586   .text.USB_DeActivateRemoteWakeup:00000000 USB_DeActivateRemoteWakeup
+     /tmp/ccc27nsc.s:2613   .text.USB_WritePMA:00000000 $t
+     /tmp/ccc27nsc.s:2619   .text.USB_WritePMA:00000000 USB_WritePMA
+     /tmp/ccc27nsc.s:2698   .text.USB_EPStartXfer:00000000 $t
+     /tmp/ccc27nsc.s:2704   .text.USB_EPStartXfer:00000000 USB_EPStartXfer
+     /tmp/ccc27nsc.s:3601   .text.USB_EPStartXfer:00000334 $d
+     /tmp/ccc27nsc.s:3614   .text.USB_EPStartXfer:00000350 $t
+     /tmp/ccc27nsc.s:4108   .text.USB_EPStartXfer:00000508 $d
+ARM GAS  /tmp/ccc27nsc.s 			page 103
 
 
-     /tmp/ccIxUygx.s:4121   .text.USB_ReadPMA:00000000 $t
-     /tmp/ccIxUygx.s:4127   .text.USB_ReadPMA:00000000 USB_ReadPMA
+     /tmp/ccc27nsc.s:4121   .text.USB_ReadPMA:00000000 $t
+     /tmp/ccc27nsc.s:4127   .text.USB_ReadPMA:00000000 USB_ReadPMA
 
 NO UNDEFINED SYMBOLS

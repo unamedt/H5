@@ -1,7 +1,7 @@
 build/usb_device.o: USB_DEVICE/App/usb_device.c \
  USB_DEVICE/App/usb_device.h \
  Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l0xx.h \
- Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l052xx.h \
+ Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l053xx.h \
  Drivers/CMSIS/Include/core_cm0plus.h \
  Drivers/CMSIS/Include/cmsis_version.h \
  Drivers/CMSIS/Include/cmsis_compiler.h Drivers/CMSIS/Include/cmsis_gcc.h \
@@ -40,14 +40,12 @@ build/usb_device.o: USB_DEVICE/App/usb_device.c \
  Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_core.h \
  Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_ctlreq.h \
  USB_DEVICE/App/usbd_desc.h \
- Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc/usbd_msc.h \
- Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc/usbd_msc_bot.h \
- Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc/usbd_msc_scsi.h \
+ Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc/usbd_cdc.h \
  Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_ioreq.h \
- USB_DEVICE/App/usbd_storage_if.h
+ USB_DEVICE/App/usbd_cdc_if.h
 USB_DEVICE/App/usb_device.h:
 Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l0xx.h:
-Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l052xx.h:
+Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l053xx.h:
 Drivers/CMSIS/Include/core_cm0plus.h:
 Drivers/CMSIS/Include/cmsis_version.h:
 Drivers/CMSIS/Include/cmsis_compiler.h:
@@ -88,8 +86,6 @@ Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_ioreq.h:
 Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_core.h:
 Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_ctlreq.h:
 USB_DEVICE/App/usbd_desc.h:
-Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc/usbd_msc.h:
-Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc/usbd_msc_bot.h:
-Middlewares/ST/STM32_USB_Device_Library/Class/MSC/Inc/usbd_msc_scsi.h:
+Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc/usbd_cdc.h:
 Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_ioreq.h:
-USB_DEVICE/App/usbd_storage_if.h:
+USB_DEVICE/App/usbd_cdc_if.h:
